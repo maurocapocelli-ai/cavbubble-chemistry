@@ -9,7 +9,7 @@ authors:
     given-names: Mauro
     # orcid: "https://orcid.org/0000-0000-0000-0000"      # [ORCID to be inserted]
 # doi: "10.5281/zenodo.0000000"      # [Zenodo DOI to be inserted after the release]
-# repository-code: "https://github.com/[user]/[repository]"
+repository-code: "https://github.com/maurocapocelli-ai/cavbubble-chemistry"
 preferred-citation:
   type: article
   title: "Cavitation-driven H2 production and CO2 activation in a single-bubble model: calibration against sonochemical data and energy assessment"

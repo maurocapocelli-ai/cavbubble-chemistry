@@ -2,7 +2,7 @@
 
 Single-bubble model of cavitation-driven H2 production and CO2 activation: Keller–Miksis dynamics of an Ar/N2/H2O/CO2 bubble in water, water-vapour exchange and heat conduction through boundary layers, ideal or van der Waals gas, and GRI-Mech 3.0 chemistry (Cantera) after the collapse. The model is one file, `cavbubble.py` (SI units).
 
-This repository holds the model and the scripts that reproduce the main results and the comparisons with experiments and published models of
+This repository (https://github.com/maurocapocelli-ai/cavbubble-chemistry) holds the model and the scripts that reproduce the main results and the comparisons with experiments and published models of
 
 > M. Capocelli, M. Facchino, M. De Falco, M. Prisciandaro, *Cavitation-driven H2 production and CO2 activation in a single-bubble model: calibration against sonochemical data and energy assessment*, Chemical Engineering Journal (2026) [volume, pages and DOI to be inserted].
 
@@ -30,6 +30,17 @@ print(post_collapse(res.profile(), "frozen", density_from="V")["mol_CO"])       
 - `post_collapse(profile, mode)`: `frozen` (state of the radius minimum held for 100 ns, upper bound) or `rebound` (temperature and volume of the following expansion imposed, lower bound). `density_from="V"` starts the chemistry from the real density of the bubble. The chemistry is always an ideal-gas mixture.
 - `collapse_flags(result)`: wall Mach number, gas density against liquid density and excluded volume at the collapse, to flag states where the model is not valid.
 - `python cavbubble.py --help` lists the built-in examples (reference bubble, Table 3, Henglein scan).
+
+## Hertz–Knudsen evaporation (`cavbubble_evap.py`)
+
+`cavbubble_evap.py` is `cavbubble.py` with an optional non-equilibrium water exchange: `vapour="beta"` (default, identical bit for bit to `cavbubble.py`), `"hks"` (Hertz–Knudsen flux at the wall with accommodation coefficient `alpha_m`) or `"hksd"` (interface resistance in series with the diffusion layer).
+
+```python
+import cavbubble_evap as cb
+r = cb.Bubble(cb.mix(0.2), 4.5e-6, f_kHz=26.5, PA_atm=1.2, T_liquid=300.0, vapour="hks", alpha_m=0.13).solve(n_cycles=5)
+```
+
+In the article, β = 1 corresponds to `alpha_m` of about 0.13, and the CO/H2 ratio of Henglein selects `alpha_m` = 0.07–0.13. `python tests/test_cavbubble_evap.py` (about 1 min) checks the module.
 
 ## Reproducing the results
 

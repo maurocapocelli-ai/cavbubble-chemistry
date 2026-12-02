@@ -53,7 +53,7 @@ Post-collapse chemistry (post_collapse, from the 'einstein' trajectory; the chem
   'rebound'  : T(t) and V(t) of the following expansion imposed for 100 ns (lower bound, closed system); alias 'replay'.
 
 Install:  pip install -r requirements.txt   (or: conda env create -f environment.yml)
-Run:      python cavbubble.py                  reference case (ideal gas: T_max 5103 K, CO 2.11e-15 mol frozen, 1.29e-15 mol rebound)
+Run:      python cavbubble.py                  reference case (ideal gas: T_max 5123 K, CO 2.13e-15 mol frozen, 1.32e-15 mol rebound)
           python cavbubble.py vdw              Table 3 of the article (ideal gas vs van der Waals, three reference bubbles)
           python cavbubble.py eos              the three reference bubbles with ideal, van der Waals, Carnahan-Starling and Peng-Robinson gases
           python cavbubble.py henglein|hydro|energy|constants   other examples;  python cavbubble.py --help"""
