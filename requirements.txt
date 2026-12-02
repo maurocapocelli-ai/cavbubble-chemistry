@@ -1,0 +1,5 @@
+# Minimum versions; the versions in the comments are the ones the tests were run with (Python 3.10, Windows 11).
+numpy>=1.24          # tested: 2.2.6
+scipy>=1.10          # tested: 1.15.3
+cantera>=3.0         # tested: 3.2.0 (3.0 or later is required: ExtensibleIdealGasReactor, gri30_highT.yaml)
+# pytest             # optional: the tests also run without it (python tests/test_cavbubble.py)

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article."
+title: "cavbubble: single-bubble model for cavitation-driven H2 production and CO2 activation"
+version: "1.0.0"
+date-released: "2026-12-02"          # update at the date of the release
+license: MIT
+authors:
+  - family-names: Capocelli
+    given-names: Mauro
+    # orcid: "https://orcid.org/0000-0000-0000-0000"      # [ORCID to be inserted]
+# doi: "10.5281/zenodo.0000000"      # [Zenodo DOI to be inserted after the release]
+# repository-code: "https://github.com/[user]/[repository]"
+preferred-citation:
+  type: article
+  title: "Cavitation-driven H2 production and CO2 activation in a single-bubble model: calibration against sonochemical data and energy assessment"
+  journal: "Chemical Engineering Journal"
+  year: 2026                           # [volume, article number and DOI to be inserted when published]
+  authors:
+    - family-names: Capocelli
+      given-names: Mauro
+    - family-names: Facchino
+      given-names: Marco
+    - family-names: De Falco
+      given-names: Marcello
+    - family-names: Prisciandaro
+      given-names: Marina

@@ -1,0 +1,9 @@
+source,f_kHz,R0_um,Rmax_over_R0,Tmax_K,x_H2O_at_Rmin
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",20,7.5,15.76,6063,0.987
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",140,5.0,4.39,7045,0.603
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",213,3.9,3.8,6625,0.482
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",355,3.2,3.04,5311,0.31
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",515,3.0,2.53,3997,0.202
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",647,2.9,2.27,3259,0.153
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",1000,2.0,2.1,2584,0.111
+"Merouani et al. 2016, Ultrason. Sonochem. (ref. [44]), Tables 2-4, 1 W/cm2, Ar-saturated water, 20 C",1100,1.4,2.23,2547,0.112

@@ -1,0 +1,68 @@
+# cavbubble
+
+Single-bubble model of cavitation-driven H2 production and CO2 activation: Keller–Miksis dynamics of an Ar/N2/H2O/CO2 bubble in water, water-vapour exchange and heat conduction through boundary layers, ideal or van der Waals gas, and GRI-Mech 3.0 chemistry (Cantera) after the collapse. The model is one file, `cavbubble.py` (SI units).
+
+This repository holds the model and the scripts that reproduce the main results and the comparisons with experiments and published models of
+
+> M. Capocelli, M. Facchino, M. De Falco, M. Prisciandaro, *Cavitation-driven H2 production and CO2 activation in a single-bubble model: calibration against sonochemical data and energy assessment*, Chemical Engineering Journal (2026) [volume, pages and DOI to be inserted].
+
+The energy analysis, the parametric maps and the supplementary studies of the article are not included: they follow from the model and the equations of the article.
+
+## Install and test
+
+```bash
+conda env create -f environment.yml && conda activate cavbubble      # or: pip install -r requirements.txt
+python tests/test_cavbubble.py                                        # 13 quick tests, about 10 s to 1 min
+```
+
+Tested with Python 3.10, NumPy 2.2.6, SciPy 1.15.3 and Cantera 3.2.0 on Windows 11. Cantera 3.0 or later is required. The tests compare trajectories bit for bit, which holds for the same platform and versions; on another machine use `CAVBUBBLE_RTOL=1e-6 python tests/test_cavbubble.py`.
+
+## Use
+
+```python
+from cavbubble import Bubble, mix, post_collapse, collapse_flags
+res = Bubble(mix(0.2), 4.5e-6, f_kHz=26.5, PA_atm=1.2, eos="vdw").solve(n_cycles=5)      # Ar-CO2, y = 0.2; R0 in metres
+print(res.T.max(), res.P.max(), collapse_flags(res)["nonphysical"])
+print(post_collapse(res.profile(), "frozen", density_from="V")["mol_CO"])               # mol of CO per bubble and collapse
+```
+
+- `Bubble(comp, R0, f_kHz, PA_atm, T_liquid, beta, eos, mode)`: `comp` = mole fractions [Ar, N2, H2O, CO2] of the dry nucleus; `beta` = vapour-supply factor (1 = base value); `eos` = `ideal` (default), `hardcore`, `vdw`, `cs` or `pr`; `mode` = `einstein` (default), `nasa` or `coupled` (kinetics coupled to the dynamics).
+- `post_collapse(profile, mode)`: `frozen` (state of the radius minimum held for 100 ns, upper bound) or `rebound` (temperature and volume of the following expansion imposed, lower bound). `density_from="V"` starts the chemistry from the real density of the bubble. The chemistry is always an ideal-gas mixture.
+- `collapse_flags(result)`: wall Mach number, gas density against liquid density and excluded volume at the collapse, to flag states where the model is not valid.
+- `python cavbubble.py --help` lists the built-in examples (reference bubble, Table 3, Henglein scan).
+
+## Reproducing the results
+
+Run from this folder. Each script prints the comparison, and writes tables and a figure to `data/results/` (the files there are the output of the last run). They need only NumPy, SciPy, Cantera and Matplotlib, and use all cores but two (`CAVBUBBLE_WORKERS=n` to change).
+
+| script | content | article |
+|---|---|---|
+| `examples/fig1_reference_bubbles.py` | three reference bubbles (Ar–CO2, N2–CO2, CO2-rich; 26.5 kHz, 1.2 atm, R0 = 4.5 μm), ideal and van der Waals gas | Fig. 1, Table 3 |
+| `examples/fig3_fig4_henglein.py` | calibration on Henglein (300 kHz, 3.18 atm): CO and H2 against the CO2 fraction, and CO/H2 ratio against the vapour-supply factor β | Figs. 3 and 4b |
+| `examples/fig5_merouani.py` | first collapse against Merouani et al.: temperature and water fraction, 20–1100 kHz | Fig. 5a,b |
+| `examples/fig6_h2_comparisons.py` | optimum radius for H2 against Merouani and Hamdaoui; H2 in 50 μs against Kerboua et al. | Fig. 6 |
+
+Values of the literature used in the comparisons are in `data/literature/` (digitized from the figures and tables of the sources: cite the original works). The coupled kinetics of Figs. 3 and 4b and the panels 5c,d are not run by these scripts.
+
+Agreement of the scripts with the article (all runs on the version of this repository):
+
+- Table 3: the six cases agree in T_max (1 K), P_max (0.01 GPa) and gas density (1 kg/m3).
+- Henglein, β = 1: CO/H2 ratio 1.56 (ideal gas, frozen) and 1.72 (van der Waals, actual density) against 1.57 and 1.66–1.80 in the article, 2.5–2.8 with rebound chemistry; H2 halved at y = 0.12–0.13 (frozen) and 0.05 (rebound). The ratio of 1.72 measured by Henglein is reached for β of about 0.4–1.2 depending on the chemistry and gas law. The CO maximum is read on a grid of 0.05 in y.
+- Merouani et al.: radius ratio R_max/R0 within 3%; T_max ratio 1.02 and 0.93 at 140 and 213 kHz, 0.62–0.80 from 355 kHz, 0.65 at 20 kHz.
+- Optimum radius for H2 (frozen, rebound): 13–14, 5 and 2.25 μm at 140, 355 and 1000 kHz, against 13.25, 4.8 and 1.6 μm; H2 in 50 μs from orders of magnitude below to above Kerboua et al.
+
+## Mechanisms
+
+GRI-Mech 3.0 comes with Cantera. AramcoMech 3.0 and USC Mech II, used for checks in the article, are not redistributed (`mechanisms/README.md`).
+
+## Limits
+
+- Transport and kinetics are ideal-gas expressions whatever the equation of state of the dynamics; the van der Waals constants of radicals are estimates; none of the equations of state is validated at 5000 K and 1–2 GPa.
+- GRI-Mech 3.0 is used outside its range of validation (`mech="gri30_highT"` extends only the thermodynamics).
+- Keller–Miksis is first order in the wall Mach number; use `collapse_flags`.
+- Results at the densities of the strongest collapses are a sensitivity of the model, not a prediction.
+- `cavbubble.py` also contains the Carnahan–Starling and Peng–Robinson equations, a venturi pressure history (`coherent_profile`, exploratory, not validated) and the energy functions of the article; they are not used by the scripts above.
+
+## Citation and license
+
+Cite the article and this repository (`CITATION.cff`). MIT license (`LICENSE`).

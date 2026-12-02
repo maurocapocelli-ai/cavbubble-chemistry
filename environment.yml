@@ -1,0 +1,9 @@
+name: cavbubble
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10        # tested: 3.10.19
+  - numpy=2.2.6
+  - scipy=1.15.3
+  - cantera=3.2.0
+  - pytest             # optional
