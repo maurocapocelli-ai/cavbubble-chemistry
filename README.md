@@ -2,7 +2,7 @@
 
 Single-bubble model of cavitation-driven H2 production and CO2 activation: Keller–Miksis dynamics of an Ar/N2/H2O/CO2 bubble in water, water-vapour exchange and heat conduction through boundary layers, ideal or van der Waals gas, and GRI-Mech 3.0 chemistry (Cantera) after the collapse. The model is one file, `cavbubble.py` (SI units).
 
-This repository (https://github.com/maurocapocelli-ai/cavbubble-chemistry) holds the model and the scripts that reproduce the main results and the comparisons with experiments and published models of
+This repository (https://github.com/maurocapocelli-ai/cavbubble-chemistry; archived at Zenodo, all versions: https://doi.org/10.5281/zenodo.24786870, version 1.0.0: https://doi.org/10.5281/zenodo.24786871) holds the model and the scripts that reproduce the main results and the comparisons with experiments and published models of
 
 > M. Capocelli, M. Facchino, M. De Falco, M. Prisciandaro, *Cavitation-driven H2 production and CO2 activation in a single-bubble model: calibration against sonochemical data and energy assessment*, Chemical Engineering Journal (2026) [volume, pages and DOI to be inserted].
 

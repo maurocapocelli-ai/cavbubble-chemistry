@@ -8,7 +8,7 @@ authors:
   - family-names: Capocelli
     given-names: Mauro
     orcid: "https://orcid.org/0000-0002-6167-336X"
-# doi: "10.5281/zenodo.0000000"      # [Zenodo DOI to be inserted after the release]
+doi: "10.5281/zenodo.24786870"      # concept DOI (all versions); version 1.0.0: 10.5281/zenodo.24786871
 repository-code: "https://github.com/maurocapocelli-ai/cavbubble-chemistry"
 preferred-citation:
   type: article
