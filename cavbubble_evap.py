@@ -1,7 +1,7 @@
 """cavbubble_evap: cavbubble.py (release 1.0.0) with an optional PHYSICAL model of the water exchange (non-equilibrium evaporation and condensation).
 
 The only changes with respect to cavbubble.py are the arguments Bubble(..., vapour='beta'|'hks'|'hksd', alpha_m=, evap_opts=), the method Bubble._evap_flux and the
-constant L_VAP. With vapour='beta' (default) the code is identical, bit for bit, to cavbubble.py (tests/test_cavbubble_evap.py). Used for Supplementary Tables S5 and S11.
+constant L_VAP. With vapour='beta' (default) the code is identical, bit for bit, to cavbubble.py (tests/test_cavbubble_evap.py). Used for Supplementary Tables S6 and S8.
   vapour='hks'  : Hertz-Knudsen flux at the wall, uniform bubble, no gas-side diffusion layer:
                   Jn = alpha_eff/sqrt(2 pi m_w k) * ( Pv(T_liquid)/sqrt(T_liquid) - p_w/sqrt(T_gas) ), molecules per m2 per s, evaporation positive;
                   the interface is at the liquid temperature (latent heat not charged to the bubble), p_w = x_w Pb (default) or N_w k T/V,
