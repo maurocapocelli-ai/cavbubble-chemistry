@@ -1,0 +1,25 @@
+task5_convergence_raw.jsonl: 12 casi, 0 in cache, 12 da fare
+  [1/12] t5c_ref_b1_rt1e-06 wall 17s ok=True t_tot=17s
+  [2/12] t5c_hen_b1_rt1e-06 wall 12s ok=True t_tot=17s
+  [3/12] t5c_ref_b0.1_rt1e-06 wall 16s ok=True t_tot=17s
+  [4/12] t5c_hen_b0.1_rt1e-06 wall 7s ok=True t_tot=19s
+  [5/12] t5c_ref_b1_rt1e-08 wall 12s ok=True t_tot=28s
+  [6/12] t5c_hen_b1_rt1e-08 wall 6s ok=True t_tot=28s
+  [7/12] t5c_ref_b0.1_rt1e-08 wall 13s ok=True t_tot=32s
+  [8/12] t5c_hen_b0.1_rt1e-08 wall 8s ok=True t_tot=32s
+  [9/12] t5c_ref_b1_rt1e-10 wall 29s ok=True t_tot=57s
+  [10/12] t5c_hen_b1_rt1e-10 wall 13s ok=True t_tot=57s
+  [11/12] t5c_ref_b0.1_rt1e-10 wall 23s ok=True t_tot=57s
+  [12/12] t5c_hen_b0.1_rt1e-10 wall 12s ok=True t_tot=57s
+{'case': 'henglein', 'beta': '0.1', 'rtol': '1e-06', 'Tmax_K': '3564.7', 'Rmin_um': '0.62989', 'T_collapse_K': '3564.7', 'CO_frozen': '8.0528e-16', 'H2_frozen': '4.127e-16', 'CO_rebound': '9.7759e-17', 'H2_rebound': '1.898e-16'}
+{'case': 'henglein', 'beta': '0.1', 'rtol': '1e-08', 'Tmax_K': '3564.6', 'Rmin_um': '0.6299', 'T_collapse_K': '3564.6', 'CO_frozen': '8.0515e-16', 'H2_frozen': '4.1263e-16', 'CO_rebound': '9.7815e-17', 'H2_rebound': '1.8983e-16'}
+{'case': 'henglein', 'beta': '0.1', 'rtol': '1e-10', 'Tmax_K': '3564.6', 'Rmin_um': '0.6299', 'T_collapse_K': '3564.6', 'CO_frozen': '8.0515e-16', 'H2_frozen': '4.1263e-16', 'CO_rebound': '9.7778e-17', 'H2_rebound': '1.898e-16'}
+{'case': 'henglein', 'beta': '1', 'rtol': '1e-06', 'Tmax_K': '5724.9', 'Rmin_um': '0.56508', 'T_collapse_K': '5724.9', 'CO_frozen': '3.6738e-15', 'H2_frozen': '5.898e-16', 'CO_rebound': '2.3812e-15', 'H2_rebound': '9.8937e-17'}
+{'case': 'henglein', 'beta': '1', 'rtol': '1e-08', 'Tmax_K': '5724.7', 'Rmin_um': '0.56509', 'T_collapse_K': '5724.7', 'CO_frozen': '3.6736e-15', 'H2_frozen': '5.8973e-16', 'CO_rebound': '2.3811e-15', 'H2_rebound': '9.8913e-17'}
+{'case': 'henglein', 'beta': '1', 'rtol': '1e-10', 'Tmax_K': '5724.7', 'Rmin_um': '0.56509', 'T_collapse_K': '5724.7', 'CO_frozen': '3.6736e-15', 'H2_frozen': '5.8973e-16', 'CO_rebound': '2.3811e-15', 'H2_rebound': '9.8904e-17'}
+{'case': 'ref', 'beta': '0.1', 'rtol': '1e-06', 'Tmax_K': '2085.1', 'Rmin_um': '0.8931', 'T_collapse_K': '2085.1', 'CO_frozen': '1.3864e-19', 'H2_frozen': '2.0203e-18', 'CO_rebound': '4.4393e-22', 'H2_rebound': '9.2875e-21'}
+{'case': 'ref', 'beta': '0.1', 'rtol': '1e-08', 'Tmax_K': '2085', 'Rmin_um': '0.89313', 'T_collapse_K': '2085', 'CO_frozen': '1.3838e-19', 'H2_frozen': '2.0174e-18', 'CO_rebound': '4.4538e-22', 'H2_rebound': '9.3173e-21'}
+{'case': 'ref', 'beta': '0.1', 'rtol': '1e-10', 'Tmax_K': '2085', 'Rmin_um': '0.89313', 'T_collapse_K': '2085', 'CO_frozen': '1.3837e-19', 'H2_frozen': '2.0173e-18', 'CO_rebound': '4.4555e-22', 'H2_rebound': '9.3207e-21'}
+{'case': 'ref', 'beta': '1', 'rtol': '1e-06', 'Tmax_K': '5123', 'Rmin_um': '0.49774', 'T_collapse_K': '5123', 'CO_frozen': '2.1323e-15', 'H2_frozen': '4.4549e-16', 'CO_rebound': '1.3199e-15', 'H2_rebound': '8.2141e-17'}
+{'case': 'ref', 'beta': '1', 'rtol': '1e-08', 'Tmax_K': '5122.8', 'Rmin_um': '0.49775', 'T_collapse_K': '5122.8', 'CO_frozen': '2.1322e-15', 'H2_frozen': '4.4544e-16', 'CO_rebound': '1.3196e-15', 'H2_rebound': '8.213e-17'}
+{'case': 'ref', 'beta': '1', 'rtol': '1e-10', 'Tmax_K': '5122.8', 'Rmin_um': '0.49775', 'T_collapse_K': '5122.8', 'CO_frozen': '2.1322e-15', 'H2_frozen': '4.4543e-16', 'CO_rebound': '1.3197e-15', 'H2_rebound': '8.2123e-17'}

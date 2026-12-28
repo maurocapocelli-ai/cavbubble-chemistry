@@ -1,0 +1,10 @@
+00:33:31 results_yvar2.jsonl: 9 jobs, 0 done, 9 to do, workers=6
+00:34:41   [1/9] a|vdw|300|2.0|6|y0.4  wall 65s  full 12s  err=
+00:34:49   [2/9] a|vdw|300|2.0|6|y0.3  wall 73s  full 17s  err=
+00:35:13   [3/9] a|vdw|300|2.0|6|y0.05  wall 97s  full 35s  err=
+00:35:22   [4/9] a|vdw|500|2.0|3|y0.05  wall 106s  full 36s  err=
+00:35:29   [5/9] a|vdw|150|1.5|6|y0.3  wall 113s  full 51s  err=
+00:35:57   [6/9] a|vdw|150|1.5|6|y0.05  wall 142s  full 68s  err=
+00:36:08   [7/9] a|vdw|500|2.0|3|y0.3  wall 79s  full 19s  err=
+00:36:19   [8/9] a|vdw|500|2.0|3|y0.4  wall 66s  full 12s  err=
+00:36:27   [9/9] a|vdw|500|2.0|3|y0.1  wall 106s  full 32s  err=

@@ -1,0 +1,50 @@
+test,item,value,note
+cs,dZ/deta rel,6.383404915766278e-11,
+pr_const,AR,Tc 150.86 Pc 4.898e+06 omega -0.002 b_PR 0.0199 L/mol a_c 0.1469,
+pr_const,N2,Tc 126.20 Pc 3.39e+06 omega 0.04 b_PR 0.0241 L/mol a_c 0.1485,
+pr_const,H2O,Tc 647.10 Pc 2.206e+07 omega 0.344 b_PR 0.0190 L/mol a_c 0.5999,
+pr_const,CO2,Tc 304.20 Pc 7.39e+06 omega 0.225 b_PR 0.0266 L/mol a_c 0.3958,
+pr_alpha,"continuita' s, s' a Trc","2.80e-09, 3.90e-09",
+pr_thermo,phi 0.3 T 300.0,dU/dV rel 5.9e-11; Cv_res rel 2.5e-11; sorgente rel 3.1e-10,
+pr_thermo,phi 0.8 T 3000.0,dU/dV rel 4.3e-10; Cv_res rel 1.8e-10; sorgente rel 1.6e-10,
+pr_thermo,phi 1.5 T 6000.0,dU/dV rel 1.1e-08; Cv_res rel 1.6e-10; sorgente rel 3.5e-11,
+dPb_fd,einstein vdw,7.81e-05,
+dPb_fd,einstein cs,1.95e-05,
+dPb_fd,einstein pr,1.70e-05,
+dPb_fd,coupled vdw,5.87e-05,
+dPb_fd,coupled cs,9.40e-06,
+dPb_fd,coupled pr,8.72e-07,
+energia,Rf 0.90 ideal,1.31e-11,Tf 1633.9 phi 0.24
+energia,Rf 0.90 hardcore,1.81e-11,Tf 1775.0 phi 0.24
+energia,Rf 0.90 vdw,7.06e-12,Tf 1775.8 phi 0.24
+energia,Rf 0.90 cs,9.87e-12,Tf 1767.5 phi 0.24
+energia,Rf 0.90 pr,-4.19e-11,Tf 1722.1 phi 0.24
+energia,Rf 0.65 ideal,1.33e-11,Tf 2185.8 phi 0.64
+energia,Rf 0.65 hardcore,7.34e-12,Tf 2954.0 phi 0.64
+energia,Rf 0.65 vdw,-1.36e-10,Tf 2961.1 phi 0.65
+energia,Rf 0.65 cs,1.85e-11,Tf 2768.3 phi 0.65
+energia,Rf 0.65 pr,-9.22e-12,Tf 2549.5 phi 0.65
+energia,Rf 0.55 ideal,2.57e-11,Tf 2532.5 phi 1.06
+energia,Rf 0.55 cs,-1.27e-11,Tf 4012.2 phi 1.07
+energia,Rf 0.55 pr,-1.34e-10,Tf 3484.5 phi 1.07
+energia,Rf 0.55 PR Soave puro,1.63e-11,
+energia,Rf 0.55 PR A = 0,-3.05e-12,
+energia,Rf 0.55 PR alpha = 1,-9.23e-11,
+diluito,vdw costanti x 0.001,Tmax -2.23e-05; Pmax -3.87e-04,
+diluito,vdw costanti x 1e-06,Tmax -1.99e-07; Pmax -9.62e-07,
+diluito,cs costanti x 0.001,Tmax -2.21e-05; Pmax -3.87e-04,
+diluito,cs costanti x 1e-06,Tmax -1.41e-07; Pmax -7.45e-07,
+diluito,pr costanti x 0.001,Tmax -6.04e-05; Pmax -2.93e-04,
+diluito,pr costanti x 1e-06,Tmax -3.31e-07; Pmax -9.07e-07,
+diluito,vdw PA 0.3 atm,Tmax +7.00e-05; Pmax +5.20e-05,
+diluito,cs PA 0.3 atm,Tmax +7.00e-05; Pmax +4.17e-05,
+diluito,pr PA 0.3 atm,Tmax +1.36e-04; Pmax +5.80e-05,
+pr_vs_hardcore,"A=0, b=b_vdW",Tmax +8.9e-16; Pmax -6.4e-15; Rmin +8.9e-16,
+cs_vs_hardcore,a=0,Tmax 4934.8 vs 4802.2; Rmin 0.681 vs 0.710,
+bit_a_bit,"ideal e vdw, 3 casi, einstein + chimica",True,
+bit_a_bit,nasa ideal,True,
+bit_a_bit,nasa vdw,True,
+rtol,ideal,Tmax +1.5e-06; Pmax +5.8e-06; Rmin -1.3e-06,
+rtol,vdw,Tmax -2.8e-06; Pmax -4.4e-06; Rmin +3.7e-07,
+rtol,cs,Tmax +1.3e-06; Pmax +4.5e-06; Rmin -4.2e-07,
+rtol,pr,Tmax +1.1e-06; Pmax +4.8e-06; Rmin -4.6e-07,

@@ -1,0 +1,21 @@
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_tab3_density.csv
+Ar, y = 0.2        Rmin=0.498 um  T=5123 K  x(H2O)=0.202 x(CO2)=0.160  mbar=36.2 g/mol  rho=1792.4 kg/m3 (1.792 rho_L)  eta=0.610
+N2, y = 0.2        Rmin=0.371 um  T=3403 K  x(H2O)=0.194 x(CO2)=0.161  mbar=28.6 g/mol  rho=3401.9 kg/m3 (3.402 rho_L)  eta=1.827
+CO2-rich, y = 0.9  Rmin=0.315 um  T=2376 K  x(H2O)=0.270 x(CO2)=0.657  mbar=36.3 g/mol  rho=7707.9 kg/m3 (7.708 rho_L)  eta=3.263
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_tabS9_density.csv
+   20 kHz first collapse         Rmin=1.086 um T=3912 K x(H2O)=0.935 mbar=19.4 rho=4836.1 kg/m3 (4.836) eta=1.570
+   20 kHz strongest of 5 cycles  Rmin=1.037 um T=7204 K x(H2O)=0.265 mbar=34.2 rho=871.4 kg/m3 (0.871) eta=0.276
+  140 kHz first collapse         Rmin=0.851 um T=7196 K x(H2O)=0.150 mbar=36.7 rho=468.0 kg/m3 (0.468) eta=0.148
+  140 kHz strongest of 5 cycles  Rmin=0.819 um T=7459 K x(H2O)=0.159 mbar=36.5 rho=528.1 kg/m3 (0.528) eta=0.167
+  213 kHz first collapse         Rmin=0.774 um T=6176 K x(H2O)=0.100 mbar=37.8 rho=304.4 kg/m3 (0.304) eta=0.096
+  213 kHz strongest of 5 cycles  Rmin=0.638 um T=7917 K x(H2O)=0.136 mbar=37.0 rho=555.5 kg/m3 (0.555) eta=0.176
+  355 kHz first collapse         Rmin=0.786 um T=4248 K x(H2O)=0.062 mbar=38.6 rho=166.7 kg/m3 (0.167) eta=0.053
+  355 kHz strongest of 5 cycles  Rmin=0.658 um T=5914 K x(H2O)=0.082 mbar=38.2 rho=286.9 kg/m3 (0.287) eta=0.091
+  515 kHz first collapse         Rmin=0.881 um T=2900 K x(H2O)=0.045 mbar=39.0 rho=98.9 kg/m3 (0.099) eta=0.031
+  515 kHz strongest of 5 cycles  Rmin=0.868 um T=2996 K x(H2O)=0.046 mbar=39.0 rho=103.5 kg/m3 (0.103) eta=0.033
+  647 kHz first collapse         Rmin=0.952 um T=2248 K x(H2O)=0.038 mbar=39.2 rho=71.3 kg/m3 (0.071) eta=0.022
+  647 kHz strongest of 5 cycles  Rmin=0.645 um T=5107 K x(H2O)=0.072 mbar=38.4 rho=233.4 kg/m3 (0.233) eta=0.074
+ 1000 kHz first collapse         Rmin=0.727 um T=1659 K x(H2O)=0.025 mbar=39.5 rho=59.8 kg/m3 (0.060) eta=0.019
+ 1000 kHz strongest of 5 cycles  Rmin=0.696 um T=1839 K x(H2O)=0.026 mbar=39.4 rho=68.2 kg/m3 (0.068) eta=0.022
+ 1100 kHz first collapse         Rmin=0.512 um T=1566 K x(H2O)=0.019 mbar=39.6 rho=69.0 kg/m3 (0.069) eta=0.022
+ 1100 kHz strongest of 5 cycles  Rmin=0.455 um T=2083 K x(H2O)=0.023 mbar=39.5 rho=98.4 kg/m3 (0.098) eta=0.031

@@ -1,0 +1,42 @@
+hc2: n nuclei                                                                         48                     [ms: 48]
+hc2: fattore di crescita min                                                          11.07                  [ms: 11]
+hc2: fattore di crescita max                                                          1184                   [ms: 1200]
+hc2 (con CO2): T mediana (K)                                                          3018                   [ms: 3000]
+hc2 (con CO2): T p10 (K)                                                              2942                   [ms: 2900]
+hc2 (con CO2): T p90 (K)                                                              4631                   [ms: 4600]
+hc3 Ar-CO2: CO(5 bar)/CO(1 bar), min/mediana/max                                      1.38 / 4.54 / 9.31     [ms: 1.4 / 4.6 / 9.1]
+hc4 R0=5: soglia (T>1000 K) ampiezza min (kPa) / max freddo                           7.63 / 6.78            [ms: 6.8-7.6]
+hc4 R0=10: soglia (T>1000 K) ampiezza min (kPa) / max freddo                          4.66 / 4.24            [ms: 4.2-4.7]
+hc4 R0=20: soglia (T>1000 K) ampiezza min (kPa) / max freddo                          2.12 / 1.27            [ms: gradual]
+hc3 Pin=5: E_perm a0=1e-4 (kWh/kg) min-max (Ar R0>=5, CO2-rich R0>=20, senza 70 um)   428 - 1841             [ms: 430-1900]
+
+tempo di rimescolamento eddy alla scala d_max (L=1 mm): 0.65 us
+
+scenario          dmax_um  insieme                                 n_tot   n_ok
+H_L0.1mm             1.04  hc2 (48 nuclei, costanti del codice)       48      0  grow[nan,nan] Tmax_ok=nan act=
+H_L0.1mm             1.04  hc3 serie Pin 1/3/5 (90 nuclei)            90      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L0.1mm             1.04  hc3dev (54 casi di dispositivo)            54      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L0.1mm             1.04  hc4 (72 casi di soglia)                    72      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L1mm               2.62  hc2 (48 nuclei, costanti del codice)       48      0  grow[nan,nan] Tmax_ok=nan act=
+H_L1mm               2.62  hc3 serie Pin 1/3/5 (90 nuclei)            90      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L1mm               2.62  hc3dev (54 casi di dispositivo)            54      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L1mm               2.62  hc4 (72 casi di soglia)                    72      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L10mm              6.57  hc2 (48 nuclei, costanti del codice)       48      0  grow[nan,nan] Tmax_ok=nan act=
+H_L10mm              6.57  hc3 serie Pin 1/3/5 (90 nuclei)            90      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L10mm              6.57  hc3dev (54 casi di dispositivo)            54      0  grow[nan,nan] Tmax_ok=nan act=0
+H_L10mm              6.57  hc4 (72 casi di soglia)                    72      0  grow[nan,nan] Tmax_ok=nan act=0
+We1.2_uFl           13.29  hc2 (48 nuclei, costanti del codice)       48      0  grow[nan,nan] Tmax_ok=nan act=
+We1.2_uFl           13.29  hc3 serie Pin 1/3/5 (90 nuclei)            90      0  grow[nan,nan] Tmax_ok=nan act=0
+We1.2_uFl           13.29  hc3dev (54 casi di dispositivo)            54      0  grow[nan,nan] Tmax_ok=nan act=0
+We1.2_uFl           13.29  hc4 (72 casi di soglia)                    72      0  grow[nan,nan] Tmax_ok=nan act=0
+H_eps_dyn_tau       16.05  hc2 (48 nuclei, costanti del codice)       48      0  grow[nan,nan] Tmax_ok=nan act=
+H_eps_dyn_tau       16.05  hc3 serie Pin 1/3/5 (90 nuclei)            90      0  grow[nan,nan] Tmax_ok=nan act=0
+H_eps_dyn_tau       16.05  hc3dev (54 casi di dispositivo)            54      0  grow[nan,nan] Tmax_ok=nan act=0
+H_eps_dyn_tau       16.05  hc4 (72 casi di soglia)                    72      0  grow[nan,nan] Tmax_ok=nan act=0
+H_eps_perm_tau      30.55  hc2 (48 nuclei, costanti del codice)       48      0  grow[nan,nan] Tmax_ok=nan act=
+H_eps_perm_tau      30.55  hc3 serie Pin 1/3/5 (90 nuclei)            90      0  grow[nan,nan] Tmax_ok=nan act=0
+H_eps_perm_tau      30.55  hc3dev (54 casi di dispositivo)            54      0  grow[nan,nan] Tmax_ok=nan act=0
+H_eps_perm_tau      30.55  hc4 (72 casi di soglia)                    72      0  grow[nan,nan] Tmax_ok=nan act=0
+
+nucleo con il piu' piccolo 2Rmax: HC4_Ar_y0p2_R5_Tu0p0005  2Rmax = 34.5 um (R0=5.0, crescita 3.45, T=300 K)
+nucleo ATTIVO (T>1000 K) con il piu' piccolo 2Rmax: HC4_Ar_y0p2_R5_Tu0p009  2Rmax = 128.5 um (R0=5.0, crescita 12.85, T=3031 K)

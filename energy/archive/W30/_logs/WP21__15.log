@@ -1,0 +1,56 @@
+
+### 2b (300 kHz), H2: manuscript coupled 5.24e-16 mol -> Authier published 8.8e-17 mol (x0.168); our code with all five factors 9.71e-17; replica 9.35e-17
+
+| rank | factor | Shapley change (x) | log10 | alone from manuscript (x) | alone from Authier-like (x) | range of marginal over other settings (x) |
+|---|---|---|---|---|---|---|
+| 1 | no vapour exchange (beta = 0) instead of beta = 1 | 0.18 | -0.75 | 0.187 | 0.176 | 0.174 .. 0.187 |
+| 2 | remainder: published value vs replica | 0.941 | -0.03 |  |  |  |
+| 3 | mechanism (Authier 31 reactions vs GRI-Mech 3.0) + NASA extrapolation + KM details (replica vs our code, same conditions) | 0.963 | -0.02 |  |  |  |
+| 4 | liquid temperature 293.15 K (Authier) instead of 300 K | 1.04 | +0.02 | 1.07 | 1.02 | 1.01 .. 1.07 |
+| 5 | heat-transfer model: thermal layer 0.2 R + Ar conductivity 9e-3 + 3.2e-5 T (L+K together) | 0.992 | -0.00 | 1.04 | 0.968 | 0.968 .. 1.04 |
+| 6 | sigma 0.073, c 1500 m/s instead of 0.072, 1481 | 1 | +0.00 | 1.01 | 1 | 1 .. 1.01 |
+
+Post-collapse treatment at the manuscript conditions (Table S8): frozen 2.52e-15, rebound 5.99e-16, coupled 5.21e-16; ratio frozen/coupled = 4.84.
+
+
+### 2b (300 kHz), CO: manuscript coupled 2.85e-16 mol -> Authier published 5.2e-16 mol (x1.82); our code with all five factors 4.68e-16; replica 5.38e-16
+
+| rank | factor | Shapley change (x) | log10 | alone from manuscript (x) | alone from Authier-like (x) | range of marginal over other settings (x) |
+|---|---|---|---|---|---|---|
+| 1 | no vapour exchange (beta = 0) instead of beta = 1 | 1.47 | +0.17 | 1.65 | 1.32 | 1.32 .. 1.65 |
+| 2 | mechanism (Authier 31 reactions vs GRI-Mech 3.0) + NASA extrapolation + KM details (replica vs our code, same conditions) | 1.15 | +0.06 |  |  |  |
+| 3 | liquid temperature 293.15 K (Authier) instead of 300 K | 1.11 | +0.05 | 1.23 | 1.02 | 1.02 .. 1.23 |
+| 4 | remainder: published value vs replica | 0.966 | -0.02 |  |  |  |
+| 5 | sigma 0.073, c 1500 m/s instead of 0.072, 1481 | 1 | +0.00 | 1.01 | 1 | 1 .. 1.01 |
+| 6 | heat-transfer model: thermal layer 0.2 R + Ar conductivity 9e-3 + 3.2e-5 T (L+K together) | 0.998 | -0.00 | 1.04 | 0.968 | 0.968 .. 1.04 |
+
+Post-collapse treatment at the manuscript conditions (Table S8): frozen 4.47e-16, rebound 3.24e-16, coupled 2.84e-16; ratio frozen/coupled = 1.57.
+
+
+### 1b (20 kHz), H2: manuscript coupled 1.51e-17 mol -> Authier published 2.3e-15 mol (x152); our code with all five factors 1.55e-15; replica 2.76e-15
+
+| rank | factor | Shapley change (x) | log10 | alone from manuscript (x) | alone from Authier-like (x) | range of marginal over other settings (x) |
+|---|---|---|---|---|---|---|
+| 1 | no vapour exchange (beta = 0) instead of beta = 1 | 37.2 | +1.57 | 175 | 8.35 | 8.35 .. 202 |
+| 2 | liquid temperature 293.15 K (Authier) instead of 300 K | 2.74 | +0.44 | 9.91 | 0.812 | 0.812 .. 11.2 |
+| 3 | mechanism (Authier 31 reactions vs GRI-Mech 3.0) + NASA extrapolation + KM details (replica vs our code, same conditions) | 1.78 | +0.25 |  |  |  |
+| 4 | remainder: published value vs replica | 0.832 | -0.08 |  |  |  |
+| 5 | sigma 0.073, c 1500 m/s instead of 0.072, 1481 | 1.02 | +0.01 | 0.966 | 1 | 0.966 .. 1.12 |
+| 6 | heat-transfer model: thermal layer 0.2 R + Ar conductivity 9e-3 + 3.2e-5 T (L+K together) | 0.987 | -0.01 | 1.89 | 0.545 | 0.545 .. 1.97 |
+
+Post-collapse treatment at the manuscript conditions (Table S8): frozen 2.62e-17, rebound 4.15e-18, coupled 1.54e-17; ratio frozen/coupled = 1.7.
+
+
+### 1b (20 kHz), CO: manuscript coupled 2.48e-19 mol -> Authier published 2.6e-16 mol (x1.05e+03); our code with all five factors 1.45e-15; replica 4.27e-15
+
+| rank | factor | Shapley change (x) | log10 | alone from manuscript (x) | alone from Authier-like (x) | range of marginal over other settings (x) |
+|---|---|---|---|---|---|---|
+| 1 | no vapour exchange (beta = 0) instead of beta = 1 | 1.77e+03 | +3.25 | 1.53e+04 | 222 | 222 .. 1.77e+04 |
+| 2 | remainder: published value vs replica | 0.0609 | -1.22 |  |  |  |
+| 3 | liquid temperature 293.15 K (Authier) instead of 300 K | 3.69 | +0.57 | 22 | 0.679 | 0.679 .. 24.6 |
+| 4 | mechanism (Authier 31 reactions vs GRI-Mech 3.0) + NASA extrapolation + KM details (replica vs our code, same conditions) | 2.94 | +0.47 |  |  |  |
+| 5 | heat-transfer model: thermal layer 0.2 R + Ar conductivity 9e-3 + 3.2e-5 T (L+K together) | 0.872 | -0.06 | 1.97 | 0.415 | 0.415 .. 2.05 |
+| 6 | sigma 0.073, c 1500 m/s instead of 0.072, 1481 | 1.02 | +0.01 | 0.969 | 1 | 0.969 .. 1.15 |
+
+Post-collapse treatment at the manuscript conditions (Table S8): frozen 4.17e-19, rebound 6.51e-20, coupled 2.51e-19; ratio frozen/coupled = 1.66.
+

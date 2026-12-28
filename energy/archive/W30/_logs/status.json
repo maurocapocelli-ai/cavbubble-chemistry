@@ -1,0 +1,1412 @@
+{
+ "O1": {
+  "steps": {
+   "00 campaigns.run_all": {
+    "rc": 0,
+    "started": "27 23:07:21",
+    "minutes": 47.96
+   },
+   "01 campaigns.coupled": {
+    "rc": 0,
+    "started": "27 23:55:19",
+    "minutes": 4.42
+   },
+   "02 campaigns.extras": {
+    "rc": 0,
+    "started": "27 23:59:44",
+    "minutes": 1.86
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP2": {
+  "steps": {
+   "00 run_task1_beta.py": {
+    "rc": 0,
+    "started": "27 23:07:21",
+    "minutes": 41.42
+   },
+   "01 run_task5_6.py": {
+    "rc": 0,
+    "started": "27 23:48:47",
+    "minutes": 10.97
+   },
+   "02 run_task2_inputs.py": {
+    "rc": 0,
+    "started": "27 23:59:45",
+    "minutes": 13.47
+   },
+   "03 run_task4_h2o2.py": {
+    "rc": 0,
+    "started": "28 00:13:13",
+    "minutes": 5.51
+   },
+   "04 run_task1_beta.py lite 0.7 0.4 1.5": {
+    "rc": 0,
+    "started": "28 00:18:43",
+    "minutes": 8.47
+   },
+   "05 run_task1_beta.py retry": {
+    "rc": 0,
+    "started": "28 00:27:11",
+    "minutes": 1.3
+   },
+   "06 run_task1_beta.py lite 0.6 0.8 1.2": {
+    "rc": 0,
+    "started": "28 00:28:30",
+    "minutes": 9.26
+   },
+   "07 run_task6_gases.py": {
+    "rc": 0,
+    "started": "28 00:37:45",
+    "minutes": 0.49
+   },
+   "08 run_task5_conv.py": {
+    "rc": 0,
+    "started": "28 00:38:15",
+    "minutes": 0.97
+   },
+   "09 run_task2_beta5C.py": {
+    "rc": 0,
+    "started": "28 00:39:13",
+    "minutes": 4.87
+   },
+   "10 run_task1_lowbeta.py": {
+    "rc": 0,
+    "started": "28 00:44:05",
+    "minutes": 3.33
+   },
+   "11 replay.py wp2": {
+    "rc": 0,
+    "started": "28 00:47:25",
+    "minutes": 4.81
+   },
+   "12 analyze_task1.py": {
+    "rc": 0,
+    "started": "28 00:52:13",
+    "minutes": 0.12
+   },
+   "13 analyze_task2_3.py": {
+    "rc": 0,
+    "started": "28 00:52:20",
+    "minutes": 0.01
+   },
+   "14 analyze_task2_beta5C.py": {
+    "rc": 0,
+    "started": "28 00:52:21",
+    "minutes": 0.01
+   },
+   "15 analyze_task3.py": {
+    "rc": 0,
+    "started": "28 00:52:21",
+    "minutes": 0.03
+   },
+   "16 analyze_task4.py": {
+    "rc": 0,
+    "started": "28 00:52:23",
+    "minutes": 0.09
+   },
+   "17 analyze_task5.py": {
+    "rc": 0,
+    "started": "28 00:52:28",
+    "minutes": 0.02
+   },
+   "18 analyze_task6.py": {
+    "rc": 0,
+    "started": "28 00:52:29",
+    "minutes": 0.13
+   },
+   "19 analyze_volume.py": {
+    "rc": 0,
+    "started": "28 00:52:38",
+    "minutes": 0.03
+   },
+   "20 make_tables.py": {
+    "rc": 0,
+    "started": "28 00:52:39",
+    "minutes": 0.01
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP1": {
+  "steps": {
+   "00 run_wp1.py --groups ref,ref_bscale,ref_nasa,ref_coupled,henglein,hengle": {
+    "rc": 0,
+    "started": "27 23:07:21",
+    "minutes": 32.41
+   },
+   "01 analyze_wp1.py": {
+    "rc": 0,
+    "started": "27 23:39:46",
+    "minutes": 0.01
+   },
+   "02 test_eos.py": {
+    "rc": 0,
+    "started": "27 23:39:47",
+    "minutes": 0.57
+   },
+   "03 test_ideal_identical.py": {
+    "rc": 0,
+    "started": "27 23:40:21",
+    "minutes": 0.59
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP23": {
+  "steps": {
+   "00 run_batch.py main 6": {
+    "rc": 0,
+    "started": "28 00:01:36",
+    "minutes": 15.68
+   },
+   "01 run_batch.py tol 3": {
+    "rc": 0,
+    "started": "28 00:17:17",
+    "minutes": 2.05
+   },
+   "02 run_batch.py highT 6": {
+    "rc": 0,
+    "started": "28 00:19:19",
+    "minutes": 1.66
+   },
+   "03 run_batch.py grid 6": {
+    "rc": 0,
+    "started": "28 00:20:59",
+    "minutes": 12.48
+   },
+   "04 run_batch.py yvar2 6": {
+    "rc": 0,
+    "started": "28 00:33:28",
+    "minutes": 3.0
+   },
+   "05 analyze.py": {
+    "rc": 0,
+    "started": "28 00:36:28",
+    "minutes": 0.03
+   },
+   "06 summary.py": {
+    "rc": 0,
+    "started": "28 00:36:29",
+    "minutes": 0.03
+   },
+   "07 tables.py": {
+    "rc": 0,
+    "started": "28 00:36:31",
+    "minutes": 0.04
+   },
+   "08 extra_stats.py": {
+    "rc": 0,
+    "started": "28 00:36:33",
+    "minutes": 0.04
+   },
+   "09 plot.py": {
+    "rc": 0,
+    "started": "28 00:36:36",
+    "minutes": 0.18
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP5": {
+  "steps": {
+   "00 run_postproc.py gri30 gri30_highT aramco3_C0C1 usc2": {
+    "rc": 0,
+    "started": "27 23:40:56",
+    "minutes": 5.42
+   },
+   "01 run_channels.py gri30": {
+    "rc": 0,
+    "started": "27 23:46:21",
+    "minutes": 2.93
+   },
+   "02 run_channels.py gri30_highT": {
+    "rc": 0,
+    "started": "27 23:49:17",
+    "minutes": 3.2
+   },
+   "03 run_channels.py aramco3_C0C1": {
+    "rc": 0,
+    "started": "27 23:52:29",
+    "minutes": 6.18
+   },
+   "04 run_channels.py usc2": {
+    "rc": 1,
+    "started": "27 23:58:39",
+    "minutes": 25.15
+   }
+  },
+  "state": "failed",
+  "guard_lines": 0
+ },
+ "WP11": {
+  "steps": {
+   "00 test_ambient_identical.py orig": {
+    "rc": 0,
+    "started": "27 23:07:21",
+    "minutes": 0.14
+   },
+   "01 test_ambient_identical.py new": {
+    "rc": 0,
+    "started": "27 23:07:29",
+    "minutes": 0.3
+   },
+   "02 test_ambient_identical.py compare": {
+    "rc": 0,
+    "started": "27 23:07:47",
+    "minutes": 0.03
+   },
+   "03 run_all.py ref": {
+    "rc": 0,
+    "started": "27 23:07:49",
+    "minutes": 4.27
+   },
+   "04 run_all.py mer": {
+    "rc": 0,
+    "started": "27 23:12:06",
+    "minutes": 0.45
+   },
+   "05 run_all.py floor": {
+    "rc": 0,
+    "started": "27 23:12:33",
+    "minutes": 1.9
+   },
+   "06 run_all.py hen --betas 0.4,0.5,0.7,1,1.4,2 --ys 0,0.05,0.1,0.15,0.2,0.2": {
+    "rc": 0,
+    "started": "27 23:14:27",
+    "minutes": 26.09
+   },
+   "07 decomp.py": {
+    "rc": 0,
+    "started": "27 23:40:32",
+    "minutes": 1.25
+   },
+   "08 analyze.py": {
+    "rc": 0,
+    "started": "27 23:41:47",
+    "minutes": 0.01
+   },
+   "09 run_floor_beta.py": {
+    "rc": 0,
+    "started": "27 23:41:48",
+    "minutes": 0.86
+   },
+   "10 floor_beta_table.py": {
+    "rc": 0,
+    "started": "27 23:42:39",
+    "minutes": 0.02
+   },
+   "11 diag.py": {
+    "rc": 0,
+    "started": "27 23:42:40",
+    "minutes": 0.68
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP21": {
+  "steps": {
+   "00 make_authier_mech.py": {
+    "rc": 0,
+    "started": "28 00:23:49",
+    "minutes": 0.01
+   },
+   "01 check_mech_consistency.py": {
+    "rc": 0,
+    "started": "28 00:23:49",
+    "minutes": 0.01
+   },
+   "02 run_replica.py 3": {
+    "rc": 0,
+    "started": "28 00:23:50",
+    "minutes": 2.54
+   },
+   "03 run_chain.py 2b 4": {
+    "rc": 0,
+    "started": "28 00:26:23",
+    "minutes": 1.79
+   },
+   "04 run_chain.py 1b 4": {
+    "rc": 0,
+    "started": "28 00:28:10",
+    "minutes": 1.62
+   },
+   "05 run_yield_vs_T.py 3": {
+    "rc": 0,
+    "started": "28 00:29:48",
+    "minutes": 2.43
+   },
+   "06 run_window_sum.py 3": {
+    "rc": 0,
+    "started": "28 00:32:13",
+    "minutes": 1.27
+   },
+   "07 run_coupled_factorial.py 2b 3": {
+    "rc": 0,
+    "started": "28 00:33:30",
+    "minutes": 5.49
+   },
+   "08 run_coupled_factorial.py 1b 3": {
+    "rc": 0,
+    "started": "28 00:38:59",
+    "minutes": 6.18
+   },
+   "09 run_eos.py": {
+    "rc": 0,
+    "started": "28 00:45:10",
+    "minutes": 1.04
+   },
+   "10 run_ours_nasa_coupled.py 1b 2": {
+    "rc": 0,
+    "started": "28 00:46:12",
+    "minutes": 0.46
+   },
+   "11 run_ours_nasa_coupled.py 2b 2": {
+    "rc": 0,
+    "started": "28 00:46:40",
+    "minutes": 0.29
+   },
+   "12 copia_authier.py": {
+    "rc": 0,
+    "started": "28 00:46:57",
+    "minutes": 0.0
+   },
+   "13 analyze_shapley.py 2b": {
+    "rc": 0,
+    "started": "28 00:46:57",
+    "minutes": 0.01
+   },
+   "14 analyze_shapley.py 1b": {
+    "rc": 0,
+    "started": "28 00:46:58",
+    "minutes": 0.01
+   },
+   "15 analyze_final.py": {
+    "rc": 0,
+    "started": "28 00:46:58",
+    "minutes": 0.01
+   },
+   "16 make_summary_tables.py": {
+    "rc": 0,
+    "started": "28 00:46:59",
+    "minutes": 0.0
+   },
+   "17 plot_yield_vs_T.py": {
+    "rc": 0,
+    "started": "28 00:46:59",
+    "minutes": 0.08
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "O2": {
+  "steps": {
+   "00 regen_data.py": {
+    "rc": 0,
+    "started": "28 00:01:36",
+    "minutes": 1.52
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "O3": {
+  "steps": {
+   "00 coupled_first_cycle.py": {
+    "rc": 0,
+    "started": "28 00:36:46",
+    "minutes": 6.19
+   },
+   "01 population_sweeps.py h,k,m": {
+    "rc": 0,
+    "started": "28 00:42:58",
+    "minutes": 23.25
+   },
+   "02 kerboua_50us.py": {
+    "rc": 0,
+    "started": "28 01:06:13",
+    "minutes": 1.35
+   },
+   "03 kerboua_87W.py": {
+    "rc": 0,
+    "started": "28 01:07:34",
+    "minutes": 0.66
+   },
+   "04 kerboua_energy.py": {
+    "rc": 0,
+    "started": "28 01:08:14",
+    "minutes": 0.59
+   },
+   "05 energy_cap.py": {
+    "rc": 0,
+    "started": "28 01:08:49",
+    "minutes": 0.27
+   },
+   "06 energy_cap_cases.py": {
+    "rc": 0,
+    "started": "28 01:09:06",
+    "minutes": 0.94
+   },
+   "07 authier_beta0.py": {
+    "rc": 0,
+    "started": "28 01:10:02",
+    "minutes": 0.88
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "O4": {
+  "steps": {
+   "00 energy_kerboua_rev11.py": {
+    "rc": 0,
+    "started": "28 01:10:55",
+    "minutes": 0.04
+   },
+   "01 merouani_first_collapse.py": {
+    "rc": 0,
+    "started": "28 01:10:57",
+    "minutes": 0.14
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP2b": {
+  "steps": {
+   "00 run_wp2b.py": {
+    "rc": 0,
+    "started": "28 00:52:40",
+    "minutes": 41.02
+   },
+   "01 run_wp2b.py 0.4 0.6 0.8 1.2": {
+    "rc": 0,
+    "started": "28 01:33:41",
+    "minutes": 13.34
+   },
+   "02 run_wp2b_y075.py": {
+    "rc": 0,
+    "started": "28 01:47:01",
+    "minutes": 3.51
+   },
+   "03 analyze_wp2b.py": {
+    "rc": 0,
+    "started": "28 01:50:32",
+    "minutes": 0.01
+   },
+   "04 analyze_cost.py": {
+    "rc": 0,
+    "started": "28 01:50:33",
+    "minutes": 0.01
+   },
+   "05 analyze_window_metrics.py": {
+    "rc": 0,
+    "started": "28 01:50:34",
+    "minutes": 0.01
+   },
+   "06 make_tables.py": {
+    "rc": 0,
+    "started": "28 01:50:34",
+    "minutes": 0.01
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP2c": {
+  "steps": {
+   "00 seed_baseline.py": {
+    "rc": 0,
+    "started": "28 01:50:35",
+    "minutes": 0.01
+   },
+   "01 run_wp2c.py": {
+    "rc": 0,
+    "started": "28 01:50:36",
+    "minutes": 58.89
+   },
+   "02 run_extras.sh": {
+    "rc": 0,
+    "started": "28 02:49:29",
+    "minutes": 8.35
+   },
+   "03 run_extras2.sh": {
+    "rc": 0,
+    "started": "28 02:57:50",
+    "minutes": 0.94
+   },
+   "04 replay.py wp2c": {
+    "rc": 0,
+    "started": "28 02:58:47",
+    "minutes": 4.24
+   },
+   "05 analyze_wp2c.py": {
+    "rc": 0,
+    "started": "28 03:03:02",
+    "minutes": 0.05
+   },
+   "06 make_tables.py": {
+    "rc": 0,
+    "started": "28 03:03:04",
+    "minutes": 0.01
+   },
+   "07 summary_answers.py": {
+    "rc": 0,
+    "started": "28 03:03:05",
+    "minutes": 0.0
+   },
+   "08 pv_scaling.py": {
+    "rc": 0,
+    "started": "28 03:03:05",
+    "minutes": 0.04
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP3": {
+  "steps": {
+   "00 run_grid.py scenario s10 floor_co2 floor_h2": {
+    "rc": 0,
+    "started": "28 01:11:05",
+    "minutes": 49.1
+   },
+   "01 a2_floor.py": {
+    "rc": 0,
+    "started": "28 02:00:12",
+    "minutes": 0.01
+   },
+   "02 run_refine.py": {
+    "rc": 0,
+    "started": "28 02:00:12",
+    "minutes": 5.84
+   },
+   "03 a2b_floor_refined.py": {
+    "rc": 0,
+    "started": "28 02:06:02",
+    "minutes": 0.01
+   },
+   "04 run_coupled.py": {
+    "rc": 0,
+    "started": "28 02:06:03",
+    "minutes": 1.33
+   },
+   "05 a4b_coupled_minima.py": {
+    "rc": 0,
+    "started": "28 02:07:23",
+    "minutes": 0.01
+   },
+   "06 a1_cap_check.py": {
+    "rc": 0,
+    "started": "28 02:07:23",
+    "minutes": 0.01
+   },
+   "07 a3_fig10_coherent.py": {
+    "rc": 0,
+    "started": "28 02:07:24",
+    "minutes": 0.01
+   },
+   "08 a4_coupled_scenario.py": {
+    "rc": 0,
+    "started": "28 02:07:25",
+    "minutes": 0.01
+   },
+   "09 a5_table_s14.py": {
+    "rc": 0,
+    "started": "28 02:07:25",
+    "minutes": 0.01
+   },
+   "10 a6_ccu_weights.py": {
+    "rc": 0,
+    "started": "28 02:07:25",
+    "minutes": 0.01
+   },
+   "11 check_consistency.py": {
+    "rc": 0,
+    "started": "28 02:07:26",
+    "minutes": 0.01
+   },
+   "12 plot_figs.py": {
+    "rc": 0,
+    "started": "28 02:07:26",
+    "minutes": 0.07
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP3b": {
+  "steps": {
+   "00 run_main.py key grid": {
+    "rc": 0,
+    "started": "28 02:07:30",
+    "minutes": 30.13
+   },
+   "01 run_main.py extra": {
+    "rc": 0,
+    "started": "28 02:37:38",
+    "minutes": 6.78
+   },
+   "02 run_coupled.py": {
+    "rc": 0,
+    "started": "28 02:44:25",
+    "minutes": 1.24
+   },
+   "03 analyze.py": {
+    "rc": 0,
+    "started": "28 02:45:39",
+    "minutes": 0.05
+   },
+   "04 extra_checks.py": {
+    "rc": 0,
+    "started": "28 02:45:43",
+    "minutes": 0.02
+   },
+   "05 flip_count.py": {
+    "rc": 0,
+    "started": "28 02:45:44",
+    "minutes": 0.03
+   },
+   "06 naive_key.py": {
+    "rc": 0,
+    "started": "28 02:45:45",
+    "minutes": 0.02
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP4": {
+  "steps": {
+   "00 01_bernoulli_coherence.py": {
+    "rc": 0,
+    "started": "28 00:05:13",
+    "minutes": 0.1
+   },
+   "01 02_run_coherent.py A A2 B C D E": {
+    "rc": 0,
+    "started": "28 00:05:19",
+    "minutes": 26.51
+   },
+   "02 03_weber_criteria.py": {
+    "rc": 0,
+    "started": "28 00:31:49",
+    "minutes": 0.1
+   },
+   "03 04_weber_filter.py": {
+    "rc": 0,
+    "started": "28 00:31:55",
+    "minutes": 0.17
+   },
+   "04 05_analyze.py": {
+    "rc": 0,
+    "started": "28 00:32:06",
+    "minutes": 0.03
+   },
+   "05 06_figure_data.py": {
+    "rc": 0,
+    "started": "28 00:32:08",
+    "minutes": 0.7
+   },
+   "06 07_params_tables.py": {
+    "rc": 0,
+    "started": "28 00:32:49",
+    "minutes": 0.04
+   },
+   "07 08_rmax_table.py": {
+    "rc": 0,
+    "started": "28 00:32:52",
+    "minutes": 0.03
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP18a": {
+  "steps": {
+   "00 01_noise_check.py": {
+    "rc": 0,
+    "started": "28 00:32:54",
+    "minutes": 7.69
+   },
+   "01 01b_noise_check_extra.py": {
+    "rc": 0,
+    "started": "28 00:40:35",
+    "minutes": 1.31
+   },
+   "02 02_grid.py": {
+    "rc": 0,
+    "started": "28 00:41:54",
+    "minutes": 37.54
+   },
+   "03 03_analyze.py": {
+    "rc": 0,
+    "started": "28 01:19:26",
+    "minutes": 0.07
+   },
+   "04 04_fig13_v3.py": {
+    "rc": 0,
+    "started": "28 01:19:30",
+    "minutes": 0.12
+   },
+   "05 05_noise_summary.py": {
+    "rc": 0,
+    "started": "28 01:19:37",
+    "minutes": 0.06
+   },
+   "06 06_members_fig.py": {
+    "rc": 0,
+    "started": "28 01:19:41",
+    "minutes": 0.1
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP10": {
+  "steps": {
+   "00 checks_gilmore.py v1 v2 v3": {
+    "rc": 0,
+    "started": "27 23:43:21",
+    "minutes": 0.78
+   },
+   "01 diag_300khz.py": {
+    "rc": 0,
+    "started": "27 23:44:08",
+    "minutes": 0.22
+   },
+   "02 run_g.py --groups ref,merouani,authier,ref_full": {
+    "rc": 0,
+    "started": "27 23:44:21",
+    "minutes": 5.24
+   },
+   "03 run_g.py --groups sweep,floor": {
+    "rc": 0,
+    "started": "27 23:49:35",
+    "minutes": 8.69
+   },
+   "04 run_g.py --groups henglein --part 1/2": {
+    "rc": 0,
+    "started": "27 23:58:17",
+    "minutes": 1.82
+   },
+   "05 run_g.py --groups henglein --part 2/2": {
+    "rc": 0,
+    "started": "28 00:00:06",
+    "minutes": 1.77
+   },
+   "06 merge_parts.py henglein 2": {
+    "rc": 0,
+    "started": "28 00:01:52",
+    "minutes": 0.02
+   },
+   "07 analyze_g.py": {
+    "rc": 0,
+    "started": "28 00:01:53",
+    "minutes": 0.03
+   },
+   "08 extra_checks.py": {
+    "rc": 0,
+    "started": "28 00:01:55",
+    "minutes": 0.04
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP12": {
+  "steps": {
+   "00 run_pass1.py floor": {
+    "rc": 0,
+    "started": "28 02:45:46",
+    "minutes": 19.8
+   },
+   "01 run_chain.py": {
+    "rc": 0,
+    "started": "28 03:05:35",
+    "minutes": 21.4
+   },
+   "02 run_s10.py": {
+    "rc": 0,
+    "started": "28 03:26:59",
+    "minutes": 4.05
+   },
+   "03 analyze_floor.py": {
+    "rc": 0,
+    "started": "28 03:31:02",
+    "minutes": 0.01
+   },
+   "04 analyze_fig10.py": {
+    "rc": 0,
+    "started": "28 03:31:03",
+    "minutes": 0.01
+   },
+   "05 analyze_fig10.py": {
+    "rc": 0,
+    "started": "28 03:31:03",
+    "minutes": 0.02
+   },
+   "06 analyze_h2.py": {
+    "rc": 0,
+    "started": "28 03:31:04",
+    "minutes": 0.01
+   },
+   "07 analyze_s10.py": {
+    "rc": 0,
+    "started": "28 03:31:05",
+    "minutes": 0.01
+   },
+   "08 fig_floor_map.py": {
+    "rc": 0,
+    "started": "28 03:31:05",
+    "minutes": 0.06
+   },
+   "09 fig10_vdw.py": {
+    "rc": 0,
+    "started": "28 03:31:09",
+    "minutes": 0.06
+   },
+   "10 fig10_v2.py": {
+    "rc": 0,
+    "started": "28 03:31:12",
+    "minutes": 0.05
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP7": {
+  "steps": {
+   "00 wp7_fig8.py": {
+    "rc": 0,
+    "started": "28 01:11:05",
+    "minutes": 3.26
+   },
+   "01 wp7_fig9a.py": {
+    "rc": 0,
+    "started": "28 01:14:21",
+    "minutes": 9.3
+   },
+   "02 wp7_fig3a.py": {
+    "rc": 0,
+    "started": "28 01:23:39",
+    "minutes": 1.76
+   },
+   "03 wp7_tab3_density.py": {
+    "rc": 0,
+    "started": "28 01:25:25",
+    "minutes": 0.83
+   },
+   "04 wp7_submolecule.py": {
+    "rc": 0,
+    "started": "28 01:26:15",
+    "minutes": 0.03
+   },
+   "05 wp7_tables_text.py": {
+    "rc": 0,
+    "started": "28 01:26:16",
+    "minutes": 0.03
+   },
+   "06 wp7_checks_sec33.py": {
+    "rc": 0,
+    "started": "28 01:26:18",
+    "minutes": 0.04
+   },
+   "07 wp7_fig13a_conversion.py": {
+    "rc": 0,
+    "started": "28 01:26:21",
+    "minutes": 0.08
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP8": {
+  "steps": {
+   "00 run_campaigns.py fig8 gielen": {
+    "rc": 0,
+    "started": "28 02:07:30",
+    "minutes": 10.05
+   },
+   "01 run_campaigns.py harada": {
+    "rc": 0,
+    "started": "28 02:17:33",
+    "minutes": 4.91
+   },
+   "02 run_fig7.py": {
+    "rc": 0,
+    "started": "28 02:22:28",
+    "minutes": 5.5
+   },
+   "03 run_campaigns.py fig10b": {
+    "rc": 0,
+    "started": "28 02:27:58",
+    "minutes": 6.54
+   },
+   "04 analyze_fig8.py": {
+    "rc": 0,
+    "started": "28 02:34:30",
+    "minutes": 0.03
+   },
+   "05 analyze_gielen.py": {
+    "rc": 0,
+    "started": "28 02:34:32",
+    "minutes": 0.02
+   },
+   "06 analyze_harada.py": {
+    "rc": 0,
+    "started": "28 02:34:33",
+    "minutes": 0.02
+   },
+   "07 analyze_fig7.py": {
+    "rc": 0,
+    "started": "28 02:34:35",
+    "minutes": 0.03
+   },
+   "08 analyze_fig10b.py": {
+    "rc": 0,
+    "started": "28 02:34:36",
+    "minutes": 0.02
+   },
+   "09 fig8_new.py": {
+    "rc": 0,
+    "started": "28 02:34:38",
+    "minutes": 0.19
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP14": {
+  "steps": {},
+  "state": "blocked"
+ },
+ "WP16": {
+  "steps": {
+   "00 run_wp16.py --group co2v": {
+    "rc": 0,
+    "started": "28 03:31:15",
+    "minutes": 3.88
+   },
+   "01 run_wp16.py --group co2vext": {
+    "rc": 0,
+    "started": "28 03:35:08",
+    "minutes": 5.51
+   },
+   "02 run_wp16.py --group co2i": {
+    "rc": 0,
+    "started": "28 03:40:39",
+    "minutes": 2.51
+   },
+   "03 run_wp16.py --group h2": {
+    "rc": 0,
+    "started": "28 03:43:10",
+    "minutes": 0.71
+   },
+   "04 analyze_wp16.py": {
+    "rc": 0,
+    "started": "28 03:43:52",
+    "minutes": 0.02
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP22": {
+  "steps": {
+   "00 run_hen.py ideal 5": {
+    "rc": 0,
+    "started": "28 03:31:15",
+    "minutes": 15.35
+   },
+   "01 run_misc.py ref 5": {
+    "rc": 0,
+    "started": "28 03:46:36",
+    "minutes": 10.87
+   },
+   "02 run_floor.py top12 5": {
+    "rc": 0,
+    "started": "28 03:57:28",
+    "minutes": 9.01
+   },
+   "03 run_floor.py h2 5": {
+    "rc": 0,
+    "started": "28 04:06:29",
+    "minutes": 10.81
+   },
+   "04 run_floor.py fig10near 5": {
+    "rc": 0,
+    "started": "28 04:17:17",
+    "minutes": 7.08
+   },
+   "05 run_hen.py vdw 5": {
+    "rc": 0,
+    "started": "28 04:24:22",
+    "minutes": 20.32
+   },
+   "06 run_misc.py authier 5": {
+    "rc": 0,
+    "started": "28 04:44:41",
+    "minutes": 1.61
+   },
+   "07 run_misc.py mero 5": {
+    "rc": 0,
+    "started": "28 04:46:17",
+    "minutes": 3.14
+   },
+   "08 run_floor.py top12b 5": {
+    "rc": 0,
+    "started": "28 04:49:26",
+    "minutes": 3.83
+   },
+   "09 run_floor.py h2b 5": {
+    "rc": 0,
+    "started": "28 04:53:15",
+    "minutes": 0.54
+   },
+   "10 run_floor.py fig10 5": {
+    "rc": 0,
+    "started": "28 04:53:48",
+    "minutes": 39.07
+   },
+   "11 run_cpl.py 5": {
+    "rc": 0,
+    "started": "28 05:32:52",
+    "minutes": 3.52
+   },
+   "12 run_cpl.py 5 0.05,0.06,0.07,0.09 none": {
+    "rc": 0,
+    "started": "28 05:36:23",
+    "minutes": 1.57
+   },
+   "13 run_floor.py fig10extra 5": {
+    "rc": 0,
+    "started": "28 05:37:57",
+    "minutes": 5.04
+   },
+   "14 replay.py wp22": {
+    "rc": 0,
+    "started": "28 05:43:00",
+    "minutes": 21.16
+   },
+   "15 analyze_hen.py": {
+    "rc": 0,
+    "started": "28 06:04:09",
+    "minutes": 0.01
+   },
+   "16 analyze_misc.py": {
+    "rc": 0,
+    "started": "28 06:04:10",
+    "minutes": 0.01
+   },
+   "17 analyze_floor.py": {
+    "rc": 0,
+    "started": "28 06:04:10",
+    "minutes": 0.01
+   },
+   "18 analyze_aeq.py": {
+    "rc": 0,
+    "started": "28 06:04:11",
+    "minutes": 0.01
+   },
+   "19 analyze_cpl.py": {
+    "rc": 0,
+    "started": "28 06:04:11",
+    "minutes": 0.01
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP17": {
+  "steps": {
+   "00 run_h2_full.py vdw core": {
+    "rc": 0,
+    "started": "28 03:31:15",
+    "minutes": 28.88
+   },
+   "01 run_h2_sel.py": {
+    "rc": 0,
+    "started": "28 04:00:08",
+    "minutes": 10.16
+   },
+   "02 run_b2_fig9.py": {
+    "rc": 0,
+    "started": "28 04:10:17",
+    "minutes": 13.06
+   },
+   "03 run_b5_s10.py vdw": {
+    "rc": 0,
+    "started": "28 04:23:21",
+    "minutes": 9.94
+   },
+   "04 run_b3_rebound.py vdw": {
+    "rc": 0,
+    "started": "28 04:33:18",
+    "minutes": 17.47
+   },
+   "05 run_b4_y.py": {
+    "rc": 0,
+    "started": "28 04:50:46",
+    "minutes": 11.13
+   },
+   "06 run_b3_rebound.py ideal 300": {
+    "rc": 0,
+    "started": "28 05:01:54",
+    "minutes": 6.97
+   },
+   "07 run_b6_rb_y.py": {
+    "rc": 0,
+    "started": "28 05:08:52",
+    "minutes": 8.26
+   },
+   "08 run_b5_s10.py ideal": {
+    "rc": 0,
+    "started": "28 05:17:08",
+    "minutes": 6.03
+   },
+   "09 run_h2_full.py vdw extra": {
+    "rc": 0,
+    "started": "28 05:23:09",
+    "minutes": 0.0
+   },
+   "10 analyze_floor.py": {
+    "rc": 0,
+    "started": "28 05:23:10",
+    "minutes": 0.01
+   },
+   "11 analyze_b1.py": {
+    "rc": 0,
+    "started": "28 05:23:10",
+    "minutes": 0.01
+   },
+   "12 analyze_b2.py": {
+    "rc": 0,
+    "started": "28 05:23:10",
+    "minutes": 0.03
+   },
+   "13 analyze_b4.py": {
+    "rc": 0,
+    "started": "28 05:23:12",
+    "minutes": 0.01
+   },
+   "14 analyze_b5.py": {
+    "rc": 0,
+    "started": "28 05:23:12",
+    "minutes": 0.01
+   },
+   "15 analyze_b6.py": {
+    "rc": 0,
+    "started": "28 05:23:13",
+    "minutes": 0.02
+   },
+   "16 fig9_v2.py": {
+    "rc": 0,
+    "started": "28 05:23:14",
+    "minutes": 0.05
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP20": {
+  "steps": {
+   "00 run_wp20.py A S": {
+    "rc": 0,
+    "started": "28 05:23:17",
+    "minutes": 2.23
+   },
+   "01 run_wp20.py D C B --workers 5": {
+    "rc": 0,
+    "started": "28 05:25:31",
+    "minutes": 12.79
+   },
+   "02 analyze_wp20.py": {
+    "rc": 0,
+    "started": "28 05:38:18",
+    "minutes": 0.02
+   },
+   "03 fig_wp20.py": {
+    "rc": 0,
+    "started": "28 05:38:19",
+    "minutes": 0.12
+   },
+   "04 test_eos20.py": {
+    "rc": 0,
+    "started": "28 05:38:26",
+    "minutes": 7.19
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP18b": {
+  "steps": {
+   "00 check_ideal.py": {
+    "rc": 0,
+    "started": "28 05:23:17",
+    "minutes": 0.54
+   },
+   "01 run_new.py A B C": {
+    "rc": 0,
+    "started": "28 05:23:49",
+    "minutes": 32.66
+   },
+   "02 run_new_D.py E D": {
+    "rc": 0,
+    "started": "28 05:56:29",
+    "minutes": 3.81
+   },
+   "03 analyze_stab.py": {
+    "rc": 0,
+    "started": "28 06:00:18",
+    "minutes": 0.06
+   },
+   "04 fig9_v3.py": {
+    "rc": 0,
+    "started": "28 06:00:21",
+    "minutes": 0.06
+   },
+   "05 fig10b_v3.py": {
+    "rc": 0,
+    "started": "28 06:00:25",
+    "minutes": 0.05
+   },
+   "06 fig10b_v3.py": {
+    "rc": 0,
+    "started": "28 06:00:28",
+    "minutes": 0.05
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP19": {
+  "steps": {
+   "00 analyze_Tc.py": {
+    "rc": 0,
+    "started": "28 06:00:31",
+    "minutes": 0.01
+   },
+   "01 numbers_Tc.py": {
+    "rc": 0,
+    "started": "28 06:00:32",
+    "minutes": 0.01
+   },
+   "02 fig9_Tc.py": {
+    "rc": 0,
+    "started": "28 06:00:32",
+    "minutes": 0.02
+   },
+   "03 fig10_Tc.py": {
+    "rc": 0,
+    "started": "28 06:00:34",
+    "minutes": 0.03
+   },
+   "04 fig13_simple.py": {
+    "rc": 0,
+    "started": "28 06:00:35",
+    "minutes": 0.02
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP24": {
+  "steps": {
+   "00 s2_collapse_states.py": {
+    "rc": 0,
+    "started": "28 00:01:36",
+    "minutes": 3.33
+   },
+   "01 s3a_validate.py": {
+    "rc": 0,
+    "started": "28 00:04:56",
+    "minutes": 0.04
+   },
+   "02 s3b_compare.py": {
+    "rc": 0,
+    "started": "28 00:04:58",
+    "minutes": 0.23
+   },
+   "03 s5_summary.py": {
+    "rc": 0,
+    "started": "28 00:05:12",
+    "minutes": 0.01
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP26": {
+  "steps": {
+   "00 tab_coupled_c1.py": {
+    "rc": 0,
+    "started": "28 00:01:57",
+    "minutes": 9.0
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP27": {
+  "steps": {
+   "00 hc_casi.py": {
+    "rc": 0,
+    "started": "28 00:47:04",
+    "minutes": 3.09
+   },
+   "01 hc_insieme.py": {
+    "rc": 0,
+    "started": "28 00:50:09",
+    "minutes": 2.13
+   },
+   "02 hc_pavimento.py": {
+    "rc": 0,
+    "started": "28 00:52:17",
+    "minutes": 1.72
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP15": {
+  "steps": {
+   "00 analisi_regione.py": {
+    "rc": 0,
+    "started": "28 03:03:07",
+    "minutes": 0.01
+   },
+   "01 fig_S6.py": {
+    "rc": 0,
+    "started": "28 03:03:08",
+    "minutes": 0.08
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ },
+ "WP25": {
+  "steps": {
+   "00 analisi_banda.py": {
+    "rc": 0,
+    "started": "28 03:03:13",
+    "minutes": 0.02
+   },
+   "01 analisi_extra.py": {
+    "rc": 0,
+    "started": "28 03:03:14",
+    "minutes": 0.04
+   }
+  },
+  "state": "ok",
+  "guard_lines": 0
+ }
+}

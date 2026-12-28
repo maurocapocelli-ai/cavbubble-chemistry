@@ -1,0 +1,8 @@
+00:19:21 highT: 6 jobs with Tmax > 4800 K
+00:19:21 results_highT.jsonl: 6 jobs, 0 done, 6 to do, workers=6
+00:20:42   [1/6] a|ideal|300|2.0|3|y0.2  wall 79s  full 33s  err=
+00:20:45   [2/6] b|ideal|300|3.18|5|H2  wall 82s  full 37s  err=
+00:20:48   [3/6] b|ideal|300|3.18|5|CO  wall 85s  full 37s  err=
+00:20:56   [4/6] b|vdw|300|3.18|5|CO  wall 94s  full 32s  err=
+00:20:58   [5/6] b|vdw|300|3.18|5|H2  wall 95s  full 31s  err=
+00:20:59   [6/6] a|vdw|300|2.0|3|y0.2  wall 96s  full 36s  err=

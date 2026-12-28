@@ -1,0 +1,7 @@
+floor: 6 job, 0 gia' fatti, 6 da fare
+  1/6 floor_300kHz_2atm_R6_y0.1 ideal ambient ok=True cpu=22s Tmax=4375 t=29s 
+  2/6 floor_300kHz_2atm_R6_y0.1 ideal gas ok=True cpu=23s Tmax=4560 t=34s 
+  3/6 floor_300kHz_2atm_R6_y0.1 ideal mean ok=True cpu=25s Tmax=4452 t=55s 
+  4/6 floor_300kHz_2atm_R6_y0.1 vdw ambient ok=True cpu=46s Tmax=4359 t=80s 
+  5/6 floor_300kHz_2atm_R6_y0.1 vdw gas ok=True cpu=32s Tmax=4522 t=87s 
+  6/6 floor_300kHz_2atm_R6_y0.1 vdw mean ok=True cpu=27s Tmax=4424 t=107s 

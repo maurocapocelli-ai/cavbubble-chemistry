@@ -1,0 +1,2 @@
+floor_co2 vs pop_map: 180 punti comuni; W: mediana 0.00e+00, max 0.00e+00; CO frozen: mediana 0.00e+00, max 0.00e+00; CO rebound: mediana 0.00e+00, max 0.00e+00
+s10 vs new_ac_table: 285 punti; CO frozen: mediana 1.50e-16, max 1.77e-04; rebound: mediana 1.47e-16, max 7.72e-03

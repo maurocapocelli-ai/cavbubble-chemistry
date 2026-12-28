@@ -1,0 +1,32 @@
+[A] 12 job, 0 gia' fatti, 12 da fare
+  [A] 1/12 A|Ar, y = 0.2|ideal (14.2 s)   elapsed 17 s
+  [A] 2/12 A|Ar, y = 0.2|vdw (20.8 s)   elapsed 24 s
+  [A] 3/12 A|Ar, y = 0.2|cs (23.2 s)   elapsed 26 s
+  [A] 4/12 A|Ar, y = 0.2|pr (34.3 s)   elapsed 37 s
+  [A] 5/12 A|N2, y = 0.2|ideal (14.7 s)   elapsed 37 s
+  [A] 6/12 A|N2, y = 0.2|vdw (20.7 s)   elapsed 38 s
+  [A] 7/12 A|N2, y = 0.2|cs (20.6 s)   elapsed 38 s
+  [A] 8/12 A|N2, y = 0.2|pr (22.0 s)   elapsed 46 s
+  [A] 9/12 A|CO2-rich, y = 0.9|ideal (13.0 s)   elapsed 46 s
+  [A] 10/12 A|CO2-rich, y = 0.9|vdw (9.1 s)   elapsed 46 s
+  [A] 11/12 A|CO2-rich, y = 0.9|cs (10.0 s)   elapsed 48 s
+  [A] 12/12 A|CO2-rich, y = 0.9|pr (18.9 s)   elapsed 57 s
+[S] 18 job, 0 gia' fatti, 18 da fare
+  [S] 1/18 S|Ar y=0.2|PR normale (Soave fino a Tr 2.5, poi Tr^-n) (22.7 s)   elapsed 26 s
+  [S] 2/18 S|Ar y=0.2|PR Soave puro (non fisico ad alta T) (20.4 s)   elapsed 26 s
+  [S] 3/18 S|Ar y=0.2|PR taglio Trc = 1.5 (22.5 s)   elapsed 26 s
+  [S] 4/18 S|Ar y=0.2|PR taglio Trc = 4 (22.7 s)   elapsed 26 s
+  [S] 5/18 S|Ar y=0.2|PR alpha = 1 (a indipendente da T) (20.1 s)   elapsed 26 s
+  [S] 6/18 S|Ar y=0.2|PR senza attrazione (A = 0) (17.9 s)   elapsed 42 s
+  [S] 7/18 S|Ar y=0.2|CS senza attrazione (a = 0) (12.1 s)   elapsed 42 s
+  [S] 8/18 S|Ar y=0.2|vdW senza attrazione (a = 0) (14.1 s)   elapsed 42 s
+  [S] 9/18 S|Ar y=0.2|hardcore (1/(V - B), b vdW) (14.2 s)   elapsed 42 s
+  [S] 10/18 S|N2 y=0.2|PR normale (Soave fino a Tr 2.5, poi Tr^-n) (26.0 s)   elapsed 52 s
+  [S] 11/18 S|N2 y=0.2|PR Soave puro (non fisico ad alta T) (24.2 s)   elapsed 60 s
+  [S] 12/18 S|N2 y=0.2|PR taglio Trc = 1.5 (27.1 s)   elapsed 67 s
+  [S] 13/18 S|N2 y=0.2|PR taglio Trc = 4 (27.6 s)   elapsed 68 s
+  [S] 14/18 S|N2 y=0.2|PR alpha = 1 (a indipendente da T) (23.7 s)   elapsed 68 s
+  [S] 15/18 S|N2 y=0.2|PR senza attrazione (A = 0) (18.9 s)   elapsed 71 s
+  [S] 16/18 S|N2 y=0.2|CS senza attrazione (a = 0) (11.3 s)   elapsed 72 s
+  [S] 17/18 S|N2 y=0.2|vdW senza attrazione (a = 0) (7.7 s)   elapsed 73 s
+  [S] 18/18 S|N2 y=0.2|hardcore (1/(V - B), b vdW) (6.8 s)   elapsed 74 s

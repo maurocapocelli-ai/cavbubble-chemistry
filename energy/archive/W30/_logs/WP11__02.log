@@ -1,0 +1,21 @@
+ref_ideal_t                  shape (8510,) bit-identico: True
+ref_ideal_R                  shape (8510,) bit-identico: True
+ref_ideal_T                  shape (8510,) bit-identico: True
+ref_ideal_N                  shape (4, 8510) bit-identico: True
+ref_ideal_P                  shape (8510,) bit-identico: True
+ref_vdw_t                    shape (8405,) bit-identico: True
+ref_vdw_R                    shape (8405,) bit-identico: True
+ref_vdw_T                    shape (8405,) bit-identico: True
+ref_vdw_N                    shape (4, 8405) bit-identico: True
+ref_vdw_P                    shape (8405,) bit-identico: True
+hen_ideal_t                  shape (1631,) bit-identico: True
+hen_ideal_R                  shape (1631,) bit-identico: True
+hen_ideal_T                  shape (1631,) bit-identico: True
+hen_ideal_N                  shape (4, 1631) bit-identico: True
+hen_ideal_P                  shape (1631,) bit-identico: True
+hen_vdw_t                    shape (1630,) bit-identico: True
+hen_vdw_R                    shape (1630,) bit-identico: True
+hen_vdw_T                    shape (1630,) bit-identico: True
+hen_vdw_N                    shape (4, 1630) bit-identico: True
+hen_vdw_P                    shape (1630,) bit-identico: True
+TUTTO IDENTICO

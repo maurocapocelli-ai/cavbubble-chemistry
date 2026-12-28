@@ -1,0 +1,61 @@
+== (a) centri: vdW / ideale al base; beta = 1 rispetto ai bordi ==
+[u15]
+  frozen    P : centre ideal 1.056, vdW 1.100 (+4%); beta=1 vs vdW window 0.994-1.217: dentro; vs ideal window 0.947-1.176: dentro
+  frozen    V : centre ideal 1.056, vdW 0.987 (-7%); beta=1 vs vdW window 0.895-1.088: dentro; vs ideal window 0.947-1.176: dentro
+  rebound   P : centre ideal 0.529, vdW 0.472 (-11%); beta=1 vs vdW window 0.389-0.572: +75% oltre il bordo alto; vs ideal window 0.475-0.589: beta=1 e' +70% oltre il bordo alto
+  rebound   V : centre ideal 0.529, vdW 0.653 (+23%); beta=1 vs vdW window 0.588-0.726: +38% oltre il bordo alto; vs ideal window 0.475-0.589: beta=1 e' +70% oltre il bordo alto
+  coupled5  - : centre ideal 0.429, vdW 0.548 (+28%); beta=1 vs vdW window 0.486-0.617: +62% oltre il bordo alto; vs ideal window 0.362-0.507: beta=1 e' +97% oltre il bordo alto
+  coupled1  - : centre ideal 0.575, vdW 0.795 (+38%); beta=1 vs vdW window 0.673-0.938: +7% oltre il bordo alto; vs ideal window 0.484-0.683: beta=1 e' +46% oltre il bordo alto
+[u07]
+  frozen    P : centre ideal 1.065, vdW 1.107 (+4%); beta=1 vs vdW window 1.056-1.160: +6% sotto il bordo basso; vs ideal window 1.014-1.118: bordo basso +1.4% sopra 1
+  frozen    V : centre ideal 1.065, vdW 0.995 (-7%); beta=1 vs vdW window 0.951-1.041: dentro; vs ideal window 1.014-1.118: bordo basso +1.4% sopra 1
+  rebound   P : centre ideal 0.527, vdW 0.488 (-7%); beta=1 vs vdW window 0.442-0.540: +85% oltre il bordo alto; vs ideal window 0.498-0.556: beta=1 e' +80% oltre il bordo alto
+  rebound   V : centre ideal 0.527, vdW 0.651 (+24%); beta=1 vs vdW window 0.620-0.683: +46% oltre il bordo alto; vs ideal window 0.498-0.556: beta=1 e' +80% oltre il bordo alto
+  coupled5  - : centre ideal 0.424, vdW 0.550 (+30%); beta=1 vs vdW window 0.520-0.581: +72% oltre il bordo alto; vs ideal window 0.389-0.461: beta=1 e' +117% oltre il bordo alto
+  coupled1  - : centre ideal 0.574, vdW 0.788 (+37%); beta=1 vs vdW window 0.730-0.851: +17% oltre il bordo alto; vs ideal window 0.530-0.622: beta=1 e' +61% oltre il bordo alto
+
+== (b) errore di interpolazione dei bordi (base 20 C, 3.18 atm) ==
+[u15] max |scarto relativo dei bordi| PCHIP/loglog: 2.3%, lineare/loglog: 0.4% (10 finestre di base)
+   ideal -   coupled1 : loglog 0.484-0.683; pchip 0.483-0.682; lin 0.484-0.683
+   ideal -   coupled5 : loglog 0.362-0.507; pchip 0.357-0.508; lin 0.361-0.507
+   ideal P=V frozen   : loglog 0.947-1.176; pchip 0.950-1.176; lin 0.946-1.175
+   ideal P=V rebound  : loglog 0.475-0.589; pchip 0.471-0.587; lin 0.474-0.589
+   vdw   -   coupled1 : loglog 0.673-0.938; pchip 0.672-0.928; lin 0.673-0.939
+   vdw   -   coupled5 : loglog 0.486-0.617; pchip 0.485-0.616; lin 0.486-0.617
+   vdw   P   frozen   : loglog 0.994-1.217; pchip 0.995-1.217; lin 0.994-1.217
+   vdw   P   rebound  : loglog 0.389-0.572; pchip 0.380-0.572; lin 0.388-0.572
+   vdw   V   frozen   : loglog 0.895-1.088; pchip 0.899-1.088; lin 0.892-1.085
+   vdw   V   rebound  : loglog 0.588-0.726; pchip 0.587-0.723; lin 0.587-0.726
+[u07] max |scarto relativo dei bordi| PCHIP/loglog: 0.9%, lineare/loglog: 0.4% (10 finestre di base)
+   ideal -   coupled1 : loglog 0.530-0.622; pchip 0.528-0.620; lin 0.530-0.622
+   ideal -   coupled5 : loglog 0.389-0.461; pchip 0.386-0.460; lin 0.389-0.462
+   ideal P=V frozen   : loglog 1.014-1.118; pchip 1.014-1.118; lin 1.013-1.116
+   ideal P=V rebound  : loglog 0.498-0.556; pchip 0.498-0.551; lin 0.498-0.556
+   vdw   -   coupled1 : loglog 0.730-0.851; pchip 0.728-0.845; lin 0.730-0.852
+   vdw   -   coupled5 : loglog 0.520-0.581; pchip 0.520-0.580; lin 0.520-0.581
+   vdw   P   frozen   : loglog 1.056-1.160; pchip 1.058-1.159; lin 1.054-1.158
+   vdw   P   rebound  : loglog 0.442-0.540; pchip 0.439-0.545; lin 0.444-0.539
+   vdw   V   frozen   : loglog 0.951-1.041; pchip 0.953-1.042; lin 0.949-1.039
+   vdw   V   rebound  : loglog 0.620-0.683; pchip 0.618-0.681; lin 0.620-0.683
+
+== (c) rapporto dei centri 1.9 / 3.22 bar (vdW): coppie estreme ==
+[u15] frozen: 0.93 (T 293.15, P, 1.9 bar 0.921-1.14 vs 3.22 bar 0.994-1.22); 0.93 (T 285.0, P, 1.9 bar 0.527-0.658 vs 3.22 bar 0.564-0.706); 0.94 (T 278.15, P, 1.9 bar 0.306-0.384 vs 3.22 bar 0.324-0.414); 0.96 (T 293.15, V, 1.9 bar 0.853-1.05 vs 3.22 bar 0.895-1.09); 0.96 (T 285.0, V, 1.9 bar 0.485-0.604 vs 3.22 bar 0.508-0.624); 0.97 (T 278.15, V, 1.9 bar 0.277-0.353 vs 3.22 bar 0.284-0.362)
+[u15] rebound: 1.40 (T 293.15, V, 1.9 bar 0.762-1.09 vs 3.22 bar 0.588-0.726); 1.44 (T 285.0, V, 1.9 bar 0.445-0.628 vs 3.22 bar 0.317-0.426); 1.46 (T 293.15, P, 1.9 bar 0.612-0.774 vs 3.22 bar 0.389-0.572); 1.89 (T 285.0, P, 1.9 bar 0.341-0.45 vs 3.22 bar 0.138-0.312); 2.00 (T 278.15, V, 1.9 bar 0.244-0.378 vs 3.22 bar 0.1-0.231)
+[u15] coupled5: 1.31 (T 293.15, -, 1.9 bar 0.619-0.835 vs 3.22 bar 0.486-0.617); 1.52 (T 278.15, -, 1.9 bar 0.176-0.276 vs 3.22 bar 0.113-0.187)
+[u07] frozen: 0.93 (T 285.0, P, 1.9 bar 0.563-0.624 vs 3.22 bar 0.603-0.669); 0.94 (T 293.15, P, 1.9 bar 0.989-1.08 vs 3.22 bar 1.06-1.16); 0.94 (T 278.15, P, 1.9 bar 0.328-0.364 vs 3.22 bar 0.348-0.39); 0.96 (T 293.15, V, 1.9 bar 0.911-1.01 vs 3.22 bar 0.951-1.04); 0.97 (T 285.0, V, 1.9 bar 0.522-0.575 vs 3.22 bar 0.54-0.594); 0.98 (T 278.15, V, 1.9 bar 0.304-0.335 vs 3.22 bar 0.308-0.343)
+[u07] rebound: 1.38 (T 293.15, V, 1.9 bar 0.824-0.978 vs 3.22 bar 0.62-0.683); 1.39 (T 285.0, V, 1.9 bar 0.474-0.557 vs 3.22 bar 0.346-0.397); 1.41 (T 293.15, P, 1.9 bar 0.651-0.725 vs 3.22 bar 0.442-0.54); 1.77 (T 278.15, V, 1.9 bar 0.27-0.327 vs 3.22 bar 0.136-0.208); 2.17 (T 285.0, P, 1.9 bar 0.37-0.421 vs 3.22 bar 0.158-0.209)
+[u07] coupled5: 1.30 (T 293.15, -, 1.9 bar 0.669-0.768 vs 3.22 bar 0.52-0.581); 1.46 (T 278.15, -, 1.9 bar 0.199-0.245 vs 3.22 bar 0.135-0.169)
+
+== (d) S comune per sottoinsiemi di trattamenti (all conditions, strict) ==
+[u15] ideal frozen+rebound+coupled5+coupled1: strict 15.1-26.4; union 6.5-61.4
+[u15] ideal frozen+rebound+coupled5         : strict 15.1-26.4; union 6.5-61.4
+[u15] vdw   frozen+rebound+coupled5+coupled1: strict 15.6-22.5; union 5.5-63.4
+[u15] vdw   frozen+rebound+coupled5         : strict 15.6-22.5; union 5.5-63.4
+[u15] both  frozen+rebound+coupled5+coupled1: strict 15.6-22.5; union 5.5-63.4
+[u15] both  frozen+rebound+coupled5         : strict 15.6-22.5; union 5.5-63.4
+[u07] ideal frozen+rebound+coupled5+coupled1: strict 14.7-27.1; union 6.7-59.9
+[u07] ideal frozen+rebound+coupled5         : strict 14.7-27.1; union 6.7-59.9
+[u07] vdw   frozen+rebound+coupled5+coupled1: strict 15.5-23.3; union 5.7-63.0
+[u07] vdw   frozen+rebound+coupled5         : strict 15.5-23.3; union 5.7-63.0
+[u07] both  frozen+rebound+coupled5+coupled1: strict 15.5-23.3; union 5.7-63.0
+[u07] both  frozen+rebound+coupled5         : strict 15.5-23.3; union 5.7-63.0

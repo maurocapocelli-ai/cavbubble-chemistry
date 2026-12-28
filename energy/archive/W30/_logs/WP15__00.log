@@ -1,0 +1,84 @@
+finestre: 68  non coincidenti con il file memorizzato: 0
+{'eos': 'ideal', 'treatment': 'frozen', 'scope': 'all conditions', 'n_conditions': 4, 'S_union_lo': 11.64, 'S_union_hi': 60.29, 'S_strict_lo': 14.84, 'S_strict_hi': 47.27, 'S_at_x1p02_lo': 23.05, 'S_at_x1p02_hi': 29.4, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'frozen', 'scope': '20 C only', 'n_conditions': 2, 'S_union_lo': 11.71, 'S_union_hi': 60.29, 'S_strict_lo': 14.84, 'S_strict_hi': 47.57, 'S_at_x1p02_lo': 23.2, 'S_at_x1p02_hi': 29.4, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'frozen', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 1, 'S_union_lo': 14.43, 'S_union_hi': 60.29, 'S_strict_lo': 14.84, 'S_strict_hi': 58.61, 'S_at_x1p02_lo': 28.58, 'S_at_x1p02_hi': 29.4, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'rebound', 'scope': 'all conditions', 'n_conditions': 4, 'S_union_lo': 6.5, 'S_union_hi': 43.02, 'S_strict_lo': 10.59, 'S_strict_hi': 26.39, 'S_at_x1p02_lo': 12.87, 'S_at_x1p02_hi': 20.98, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'rebound', 'scope': '20 C only', 'n_conditions': 2, 'S_union_lo': 6.56, 'S_union_hi': 43.02, 'S_strict_lo': 10.59, 'S_strict_hi': 26.66, 'S_at_x1p02_lo': 13.0, 'S_at_x1p02_hi': 20.98, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'rebound', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 1, 'S_union_lo': 9.13, 'S_union_hi': 43.02, 'S_strict_lo': 10.59, 'S_strict_hi': 37.07, 'S_at_x1p02_lo': 18.08, 'S_at_x1p02_hi': 20.98, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'coupled5', 'scope': 'all conditions', 'n_conditions': 3, 'S_union_lo': 7.74, 'S_union_hi': 61.43, 'S_strict_lo': 15.13, 'S_strict_hi': 31.43, 'S_at_x1p02_lo': 15.33, 'S_at_x1p02_hi': 29.95, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'coupled5', 'scope': '20 C only', 'n_conditions': 2, 'S_union_lo': 8.47, 'S_union_hi': 61.43, 'S_strict_lo': 15.13, 'S_strict_hi': 34.41, 'S_at_x1p02_lo': 16.78, 'S_at_x1p02_hi': 29.95, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'coupled5', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 1, 'S_union_lo': 13.02, 'S_union_hi': 61.43, 'S_strict_lo': 15.13, 'S_strict_hi': 52.86, 'S_at_x1p02_lo': 25.78, 'S_at_x1p02_hi': 29.95, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'coupled1', 'scope': 'all conditions', 'n_conditions': 1, 'S_union_lo': 8.58, 'S_union_hi': 37.89, 'S_strict_lo': 9.33, 'S_strict_hi': 34.83, 'S_at_x1p02_lo': 16.98, 'S_at_x1p02_hi': 18.48, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'coupled1', 'scope': '20 C only', 'n_conditions': 1, 'S_union_lo': 8.58, 'S_union_hi': 37.89, 'S_strict_lo': 9.33, 'S_strict_hi': 34.83, 'S_at_x1p02_lo': 16.98, 'S_at_x1p02_hi': 18.48, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'coupled1', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 1, 'S_union_lo': 8.58, 'S_union_hi': 37.89, 'S_strict_lo': 9.33, 'S_strict_hi': 34.83, 'S_at_x1p02_lo': 16.98, 'S_at_x1p02_hi': 18.48, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'frozen', 'scope': 'all conditions', 'n_conditions': 24, 'S_union_lo': 11.15, 'S_union_hi': 63.37, 'S_strict_lo': 15.6, 'S_strict_hi': 45.27, 'S_at_x1p02_lo': 22.07, 'S_at_x1p02_hi': 30.9, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'frozen', 'scope': '20 C only', 'n_conditions': 8, 'S_union_lo': 11.22, 'S_union_hi': 63.37, 'S_strict_lo': 15.6, 'S_strict_hi': 45.57, 'S_at_x1p02_lo': 22.22, 'S_at_x1p02_hi': 30.9, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'frozen', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 2, 'S_union_lo': 13.43, 'S_union_hi': 63.37, 'S_strict_lo': 15.6, 'S_strict_hi': 54.56, 'S_at_x1p02_lo': 26.61, 'S_at_x1p02_hi': 30.9, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'rebound', 'scope': 'all conditions', 'n_conditions': 23, 'S_union_lo': 5.54, 'S_union_hi': 37.49, 'S_strict_lo': 9.23, 'S_strict_hi': 22.49, 'S_at_x1p02_lo': 10.97, 'S_at_x1p02_hi': 18.28, 'S26_in_strict': 0, 'n_cond_S26_not_at_all_points': 9}
+{'eos': 'vdw', 'treatment': 'rebound', 'scope': '20 C only', 'n_conditions': 8, 'S_union_lo': 5.54, 'S_union_hi': 37.49, 'S_strict_lo': 9.23, 'S_strict_hi': 22.49, 'S_at_x1p02_lo': 10.97, 'S_at_x1p02_hi': 18.28, 'S26_in_strict': 0, 'n_cond_S26_not_at_all_points': 3}
+{'eos': 'vdw', 'treatment': 'rebound', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 2, 'S_union_lo': 6.86, 'S_union_hi': 37.49, 'S_strict_lo': 9.23, 'S_strict_hi': 27.86, 'S_at_x1p02_lo': 13.58, 'S_at_x1p02_hi': 18.28, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'coupled5', 'scope': 'all conditions', 'n_conditions': 4, 'S_union_lo': 6.74, 'S_union_hi': 49.44, 'S_strict_lo': 12.17, 'S_strict_hi': 27.36, 'S_at_x1p02_lo': 13.34, 'S_at_x1p02_hi': 24.11, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'coupled5', 'scope': '20 C only', 'n_conditions': 2, 'S_union_lo': 7.05, 'S_union_hi': 49.44, 'S_strict_lo': 12.17, 'S_strict_hi': 28.64, 'S_at_x1p02_lo': 13.97, 'S_at_x1p02_hi': 24.11, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'coupled5', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 1, 'S_union_lo': 10.86, 'S_union_hi': 49.44, 'S_strict_lo': 12.17, 'S_strict_hi': 44.11, 'S_at_x1p02_lo': 21.51, 'S_at_x1p02_hi': 24.11, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'coupled1', 'scope': 'all conditions', 'n_conditions': 2, 'S_union_lo': 6.31, 'S_union_hi': 31.09, 'S_strict_lo': 7.65, 'S_strict_hi': 25.61, 'S_at_x1p02_lo': 12.49, 'S_at_x1p02_hi': 15.16, 'S26_in_strict': 0, 'n_cond_S26_not_at_all_points': 1}
+{'eos': 'vdw', 'treatment': 'coupled1', 'scope': '20 C only', 'n_conditions': 1, 'S_union_lo': 6.83, 'S_union_hi': 31.09, 'S_strict_lo': 7.65, 'S_strict_hi': 27.73, 'S_at_x1p02_lo': 13.52, 'S_at_x1p02_hi': 15.16, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'vdw', 'treatment': 'coupled1', 'scope': 'base 20 C, 3.22 bar', 'n_conditions': 1, 'S_union_lo': 6.83, 'S_union_hi': 31.09, 'S_strict_lo': 7.65, 'S_strict_hi': 27.73, 'S_at_x1p02_lo': 13.52, 'S_at_x1p02_hi': 15.16, 'S26_in_strict': 1, 'n_cond_S26_not_at_all_points': 0}
+{'eos': 'ideal', 'treatment': 'frozen+rebound+coupled5+coupled1', 'scope': 'strict, common to treatments (all conditions)', 'n_conditions': 4, 'S_strict_lo': 15.13, 'S_strict_hi': 26.39, 'S_union_lo': 6.5, 'S_union_hi': 61.43}
+{'eos': 'ideal', 'treatment': 'frozen+rebound+coupled5', 'scope': 'strict, common to treatments (all conditions)', 'n_conditions': 3, 'S_strict_lo': 15.13, 'S_strict_hi': 26.39, 'S_union_lo': 6.5, 'S_union_hi': 61.43}
+{'eos': 'vdw', 'treatment': 'frozen+rebound+coupled5+coupled1', 'scope': 'strict, common to treatments (all conditions)', 'n_conditions': 4, 'S_strict_lo': 15.6, 'S_strict_hi': 22.49, 'S_union_lo': 5.54, 'S_union_hi': 63.37}
+{'eos': 'vdw', 'treatment': 'frozen+rebound+coupled5', 'scope': 'strict, common to treatments (all conditions)', 'n_conditions': 3, 'S_strict_lo': 15.6, 'S_strict_hi': 22.49, 'S_union_lo': 5.54, 'S_union_hi': 63.37}
+{'eos': 'both', 'treatment': 'frozen+rebound+coupled5+coupled1', 'scope': 'strict, common to treatments (all conditions)', 'n_conditions': 8, 'S_strict_lo': 15.6, 'S_strict_hi': 22.49, 'S_union_lo': 5.54, 'S_union_hi': 63.37}
+{'eos': 'both', 'treatment': 'frozen+rebound+coupled5', 'scope': 'strict, common to treatments (all conditions)', 'n_conditions': 6, 'S_strict_lo': 15.6, 'S_strict_hi': 22.49, 'S_union_lo': 5.54, 'S_union_hi': 63.37}
+confronto S vs wp2c_window_metrics: punti 130 scarto relativo massimo {'S_x2pct': 0.0134, 'S_x0p5pct': 0.0134, 'S_at_x1p02': 0.0134}
+== (1) Finestre del caso base (20 C, 3.22 bar = 3.18 atm) da tre sorgenti ==
+ideal frozen: task1 [0.0111-0.0122; 0.947-1.18] | wp2b [0.947-1.18] | wp2c [0.947-1.18]
+vdw frozen P: wp2b [0.994-1.22] | wp2c [0.994-1.22]
+vdw frozen V: wp2b [0.895-1.09] | wp2c [0.895-1.09]
+ideal rebound: task1 [0.0135-0.0151; 0.475-0.589] | wp2b [0.475-0.589] | wp2c [0.475-0.589]
+vdw rebound P: wp2b [0.389-0.572] | wp2c [0.389-0.572]
+vdw rebound V: wp2b [0.588-0.726] | wp2c [0.588-0.726]
+ideal coupled5: task1 [0.01-0.0159; 0.362-0.507] | wp2b [0.362-0.507] | wp2c [0.362-0.507]
+vdw coupled5 -: wp2b [0.486-0.617] | wp2c [0.486-0.617]
+ideal coupled1: task1 [0.01-0.0118; 0.484-0.683] | wp2b [0.484-0.683] | wp2c [0.484-0.683]
+vdw coupled1 -: wp2b [0.673-0.938] | wp2c [0.673-0.938]
+
+== (2) Union su P e V (vdW) delle finestre al caso base 20 C, 3.22 bar; confronto con Tab. S19 e con il compito ==
+ideal frozen: ricalcolato 0.95-1.18 | atteso (S19/compito) 0.95-1.18
+ideal rebound: ricalcolato 0.48-0.59 | atteso (S19/compito) 0.48-0.60
+ideal coupled5: ricalcolato 0.36-0.51 | atteso (S19/compito) 0.37-0.52
+ideal coupled1: ricalcolato 0.48-0.68 | atteso (S19/compito) 0.49-0.69
+vdw frozen: ricalcolato 0.89-1.22 | atteso (S19/compito) 0.90-1.23
+vdw rebound: ricalcolato 0.39-0.73 | atteso (S19/compito) 0.39-0.74
+vdw coupled5: ricalcolato 0.49-0.62 | atteso (S19/compito) 0.49-0.63
+vdw coupled1: ricalcolato 0.67-0.94 | atteso (S19/compito) 0.68-0.95
+
+== (3) vdW frozen: union su P/V e su ampiezza (1.9-3.22 bar), per T; compito: 20 C 0.86-1.23, 12 C 0.49-0.71, 5 C 0.28-0.42 ==
+  T=293.15 K: 0.853-1.217
+  T=285.0 K: 0.485-0.706
+  T=278.15 K: 0.277-0.414
+ideal 5 C, 3.22 bar: frozen (0.30782868931511864, 0.39927608199153836) rebound (0.11091303636463892, 0.17581434027182125) (S19: 0.31-0.40 e 0.11-0.18)
+
+== (4) S ==
+base ideal frozen: S(1.02) 28.6-29.4; union 14.4-60.3
+base ideal rebound: S(1.02) 18.1-21.0; union 9.1-43.0
+base ideal coupled5: S(1.02) 25.8-30.0; union 13.0-61.4
+base ideal coupled1: S(1.02) 17.0-18.5; union 8.6-37.9
+base vdw frozen: S(1.02) 26.6-30.9; union 13.4-63.4
+base vdw rebound: S(1.02) 13.6-18.3; union 6.9-37.5
+base vdw coupled5: S(1.02) 21.5-24.1; union 10.9-49.4
+base vdw coupled1: S(1.02) 13.5-15.2; union 6.8-31.1
+base ideal, tutti i trattamenti: S(1.02) 17.0-30.0; union 8.6-61.4
+base vdw, tutti i trattamenti: S(1.02) 13.5-30.9; union 6.8-63.4
+tutte le condizioni ideal: union 6.5-61.4
+tutte le condizioni vdw: union 5.5-63.4
+Rapporto di solubilita' (da wp2c_window_metrics.csv, colonna S_sol): 20 C 25.86, 12 C 28.79, 5 C 31.66
+
+== (5) Posizione del massimo (x, mol%, S = 26) ai bordi delle finestre, per gruppo vdW (confronto S19: frozen 0.86-1.19, rebound 0.43-0.71, coupled 0.52-0.93) ==
+ideal frozen: x 0.91-1.15 (n=4)
+ideal rebound: x 0.51-0.82 (n=4)
+ideal coupled5: x 0.60-1.17 (n=3)
+ideal coupled1: x 0.67-0.73 (n=1)
+vdw frozen: x 0.87-1.21 (n=24)
+vdw rebound: x 0.43-0.72 (n=23)
+vdw coupled5: x 0.53-0.95 (n=4)
+vdw coupled1: x 0.49-0.60 (n=2)

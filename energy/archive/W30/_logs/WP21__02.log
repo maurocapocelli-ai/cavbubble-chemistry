@@ -1,0 +1,73 @@
+[     5s] 1/60 2b base_a31 Tmax=13019 CO=5.38e-16 H2=9.35e-17 
+[     5s] 2/60 2b GRI12_restricted Tmax=13914 CO=5.49e-16 H2=8.47e-17 
+[     5s] 3/60 2b a31_react9_bimolecular Tmax=12122 CO=5.26e-16 H2=1.03e-16 
+[     7s] 4/60 2b NASA_cap_5000K Tmax=12448 CO=5.39e-16 H2=9.33e-17 
+[    10s] 5/60 2b NASA_cap_3500K Tmax=12471 CO=5.39e-16 H2=9.32e-17 
+[    13s] 6/60 2b T_liq_300K Tmax=13366 CO=5.27e-16 H2=9.04e-17 
+[    16s] 7/60 2b GRI53_full Tmax=13162 CO=4.85e-16 H2=6.05e-17 
+[    17s] 8/60 2b layer_Toegel Tmax=12405 CO=5.36e-16 H2=9.82e-17 
+C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp21_authier\script\authier_model.py:93: RuntimeWarning: invalid value encountered in sqrt
+  lth = min(np.sqrt(R * kappa / max(abs(Rd), 1e-30)), R / np.pi)
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+[    19s] 9/60 2b layer_Toegel+lambda_const Tmax=nan CO=nan H2=nan 
+*******************************************************************************
+CanteraError thrown
+[    24s] 10/60 2b sigma0.072_c1481 Tmax=12923 CO=5.37e-16 H2=9.34e-17 
+[    27s] 11/60 2b layer_0.1R Tmax=10530 CO=5.17e-16 H2=1.02e-16 
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+[    58s] 12/60 2b no_chem_in_dynamics Tmax=nan CO=nan H2=nan nfev limit (stiff / runaway)
+[    59s] 13/60 2b rtol_1e-6 Tmax=13019 CO=5.38e-16 H2=9.35e-17 
+[    64s] 14/60 2a base_a31 Tmax=13427 CO=2.63e-33 H2=1.04e-16 
+[    71s] 15/60 2a a31_react9_bimolecular Tmax=13119 CO=4.2e-30 H2=1.2e-16 
+[    78s] 16/60 2a GRI12_restricted Tmax=13724 CO=8.39e-38 H2=9.09e-17 
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+[    90s] 17/60 2b lambda_const_Tinf Tmax=nan CO=nan H2=nan nfev limit (stiff / runaway)
+[    92s] 18/60 2a no_chem_in_dynamics Tmax=13575 CO=0 H2=0 
+[    93s] 19/60 2a GRI53_full Tmax=13724 CO=4.9e-29 H2=9.09e-17 
+[    97s] 20/60 2a NASA_cap_5000K Tmax=13353 CO=3.01e-33 H2=1.04e-16 
+[    98s] 21/60 2a NASA_cap_3500K Tmax=13362 CO=2.28e-34 H2=1.04e-16 
+[   101s] 22/60 2a T_liq_300K Tmax=13659 CO=7.72e-33 H2=1e-16 
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+[   101s] 23/60 2b layer_0.4R Tmax=nan CO=nan H2=nan nfev limit (stiff / runaway)
+[   102s] 24/60 2a layer_Toegel Tmax=13025 CO=1.44e-32 H2=1.12e-16 
+[   103s] 25/60 2a lambda_const_Tinf Tmax=16110 CO=5.76e-31 H2=5.15e-17 
+[   104s] 26/60 2a layer_Toegel+lambda_const Tmax=16184 CO=4.08e-32 H2=5.13e-17 
+[   104s] 27/60 2a sigma0.072_c1481 Tmax=13358 CO=1.82e-30 H2=1.04e-16 
+[   106s] 28/60 2a rtol_1e-6 Tmax=13427 CO=1.42e-36 H2=1.04e-16 
+[   106s] 29/60 2a layer_0.1R Tmax=11382 CO=2.52e-35 H2=1.44e-16 
+[   107s] 30/60 2a layer_0.4R Tmax=15720 CO=9e-32 H2=5.92e-17 
+[   109s] 31/60 1b base_a31 Tmax=3311 CO=4.27e-15 H2=2.76e-15 
+[   110s] 32/60 1b GRI12_restricted Tmax=3313 CO=1.47e-15 H2=1.56e-15 
+[   111s] 33/60 1b no_chem_in_dynamics Tmax=3314 CO=0 H2=0 
+[   111s] 34/60 1b a31_react9_bimolecular Tmax=3311 CO=3.1e-15 H2=2.04e-15 
+[   114s] 35/60 1b NASA_cap_5000K Tmax=3311 CO=4.27e-15 H2=2.76e-15 
+[   116s] 36/60 1b NASA_cap_3500K Tmax=3311 CO=4.27e-15 H2=2.76e-15 
+[   120s] 37/60 1b T_liq_300K Tmax=3385 CO=5.98e-15 H2=3.12e-15 
+[   123s] 38/60 1b layer_Toegel Tmax=3201 CO=1.35e-15 H2=1.76e-15 
+[   124s] 39/60 1b GRI53_full Tmax=3313 CO=1.47e-15 H2=1.56e-15 
+[   126s] 40/60 1b lambda_const_Tinf Tmax=4035 CO=2.81e-14 H2=4.78e-15 
+[   130s] 41/60 1b sigma0.072_c1481 Tmax=3314 CO=4.26e-15 H2=2.76e-15 
+[   133s] 42/60 1b layer_Toegel+lambda_const Tmax=3880 CO=2.38e-14 H2=6.59e-15 
+[   133s] 43/60 1b layer_0.1R Tmax=3228 CO=2.95e-15 H2=2.33e-15 
+[   138s] 44/60 1b layer_0.4R Tmax=3697 CO=1.2e-14 H2=4.16e-15 
+[   139s] 45/60 1b rtol_1e-6 Tmax=3311 CO=4.27e-15 H2=2.76e-15 
+[   140s] 46/60 1a base_a31 Tmax=3415 CO=6.66e-37 H2=6.68e-15 
+[   145s] 47/60 1a GRI12_restricted Tmax=3424 CO=3.58e-34 H2=3.67e-15 
+[   145s] 48/60 1a a31_react9_bimolecular Tmax=3415 CO=1.94e-31 H2=4.51e-15 
+[   146s] 49/60 1a no_chem_in_dynamics Tmax=3428 CO=0 H2=0 
+[   146s] 50/60 1a GRI53_full Tmax=3424 CO=6.78e-29 H2=3.67e-15 
+[   146s] 51/60 1a NASA_cap_5000K Tmax=3415 CO=6.66e-37 H2=6.68e-15 
+[   147s] 52/60 1a NASA_cap_3500K Tmax=3415 CO=6.66e-37 H2=6.68e-15 
+[   148s] 53/60 1a T_liq_300K Tmax=3465 CO=6.69e-37 H2=7.59e-15 
+[   148s] 54/60 1a layer_Toegel Tmax=2563 CO=3.6e-37 H2=7.26e-17 
+[   149s] 55/60 1a lambda_const_Tinf Tmax=4152 CO=6.04e-37 H2=1.18e-14 
+[   150s] 56/60 1a sigma0.072_c1481 Tmax=3407 CO=6.64e-37 H2=6.67e-15 
+[   150s] 57/60 1a layer_Toegel+lambda_const Tmax=3922 CO=6.04e-37 H2=1.23e-14 
+[   150s] 58/60 1a layer_0.1R Tmax=3297 CO=6.64e-37 H2=5.14e-15 
+[   150s] 59/60 1a rtol_1e-6 Tmax=3415 CO=6.66e-37 H2=6.68e-15 
+[   151s] 60/60 1a layer_0.4R Tmax=3771 CO=6.2e-37 H2=9.13e-15 
+written

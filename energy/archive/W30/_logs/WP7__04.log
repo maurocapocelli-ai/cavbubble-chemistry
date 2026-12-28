@@ -1,0 +1,42 @@
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_tabS5_rows.csv
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_tabS8_kerboua_rows.csv
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_tabS9_rows.csv
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_submolecule_list.csv
+val_V1_chem.csv                            valori   196   sotto una molecola     0
+val_V2_chem.csv                            valori   204   sotto una molecola     0
+val_V3_chem.csv                            valori    94   sotto una molecola    15
+val_V4_chem.csv                            valori    80   sotto una molecola    37
+val_V5_chem.csv                            valori   593   sotto una molecola   274
+val_V6_chem.csv                            valori   163   sotto una molecola    63
+val_V7_chem.csv                            valori   111   sotto una molecola    13
+val_V8_chem.csv                            valori   432   sotto una molecola     0
+val_V9_chem.csv                            valori   314   sotto una molecola    74
+spectroscopic_chemistry_comparison.csv     valori   108   sotto una molecola     0
+spectroscopic_frozen_results.csv           valori   136   sotto una molecola     1
+new_ac_table.csv                           valori  1209   sotto una molecola    97
+new_rad_chem.csv                           valori  1468   sotto una molecola   277
+new_hc4_chem.csv                           valori   576   sotto una molecola   263
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_submolecule_scan_other.csv
+
+Righe delle tabelle con rese sotto o vicino a una molecola:
+  Tab. S5  | Model, 47 kHz, 1.2 atm, rebound                         | OH per collapse, CO2 bubble        |      2.88 molecole | FEW | ratio CO2/Ar = 9.6e-08
+  Tab. S5  | Model, 248 kHz, 1.2 atm, frozen                         | OH per collapse, CO2 bubble        |      1.22 molecole | FEW | ratio CO2/Ar = 1.3e-08
+  Tab. S5  | Model, 248 kHz, 1.2 atm, rebound                        | OH per collapse, CO2 bubble        |   0.00156 molecole | SUB | ratio CO2/Ar = 3.9e-10
+  Tab. S8  | Kerboua H2, 210 kHz, R0 5 um, 0.48 W/cm2                | this work rebound                  |      2.01 molecole | FEW | ratio 6.9e-07
+  Tab. S8  | Kerboua H2, 326 kHz, R0 3 um, 0.48 W/cm2                | published (Kerboua)                |   0.00921 molecole | SUB | 
+  Tab. S8  | Kerboua H2, 326 kHz, R0 3 um, 0.48 W/cm2                | this work frozen                   |    0.0943 molecole | SUB | ratio 10
+  Tab. S8  | Kerboua H2, 326 kHz, R0 3 um, 0.48 W/cm2                | this work rebound                  |  5.22e-05 molecole | SUB | ratio 0.0057
+  Tab. S8  | Kerboua H2, 488 kHz, R0 2.7 um, 0.48 W/cm2              | this work rebound                  |     0.105 molecole | SUB | ratio 0.0063
+  Tab. S8  | Kerboua H2, 20 kHz, R0 20 um, 0.333 W/cm2               | this work rebound                  |      7.17 molecole | FEW | ratio 0.01
+  Tab. Fig. S3 (N2) | Kerboua N2, 210 kHz, R0 5 um, 0.48 W/cm2                | H2 in 50 us, frozen                |    0.0023 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 210 kHz, R0 5 um, 0.48 W/cm2                | H2 in 50 us, rebound               |   1.2e-06 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 326 kHz, R0 3 um, 0.48 W/cm2                | H2 in 50 us, frozen                |   4.5e-08 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 326 kHz, R0 3 um, 0.48 W/cm2                | H2 in 50 us, rebound               |  3.49e-12 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 488 kHz, R0 2.7 um, 0.48 W/cm2              | H2 in 50 us, frozen                |   0.00119 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 488 kHz, R0 2.7 um, 0.48 W/cm2              | H2 in 50 us, rebound               |  1.05e-07 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 20 kHz, R0 20 um, 0.333 W/cm2               | H2 in 50 us, frozen                |  0.000281 molecole | SUB | no published value (curve only)
+  Tab. Fig. S3 (N2) | Kerboua N2, 20 kHz, R0 20 um, 0.333 W/cm2               | H2 in 50 us, rebound               |  1.28e-05 molecole | SUB | no published value (curve only)
+  Tab. S9  | Merouani, 1000 kHz, R0 2.0 um                           | H2 per collapse, frozen            |      1.44 molecole | FEW | (yield only, no ratio)
+  Tab. S9  | Merouani, 1000 kHz, R0 2.0 um                           | H2 per collapse, rebound           |  0.000292 molecole | SUB | (yield only, no ratio)
+  Tab. S9  | Merouani, 1100 kHz, R0 1.4 um                           | H2 per collapse, rebound           |   0.00414 molecole | SUB | (yield only, no ratio)
+  Tab. 5   | H2 in 50 us, Kerboua                                    | ratio range 1.8e-4-2.7e3 (frozen), |           molecole | see S8 | range includes 326 and 488 kHz rows

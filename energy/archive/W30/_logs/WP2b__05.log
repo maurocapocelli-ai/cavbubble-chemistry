@@ -1,0 +1,30 @@
+ideal P=V   frozen win  0.947-1.18 bordo_basso b=0.947 ypk=0.228 x=1.12% S(1.02%)=28.6 [14.4,58.6] 26in=1 xin=1 yhalf=0.113 rD=1.46 rH=6.52
+ideal P=V   frozen win  0.947-1.18      centro b=1.06 ypk=0.230 x=1.14% S(1.02%)=29.0 [14.6,59.5] 26in=1 xin=1 yhalf=0.117 rD=1.69 rH=7.31
+ideal P=V   frozen win  0.947-1.18  bordo_alto b=1.18 ypk=0.233 x=1.15% S(1.02%)=29.4 [14.8,60.3] 26in=1 xin=1 yhalf=0.120 rD=1.98 rH=8.25
+ideal P=V  rebound win 0.475-0.589 bordo_basso b=0.475 ypk=0.157 x=0.71% S(1.02%)=18.1 [9.1,37.1] 26in=1 xin=1 yhalf=0.070 rD=1.46 rH=6.76
+ideal P=V  rebound win 0.475-0.589      centro b=0.529 ypk=0.167 x=0.76% S(1.02%)=19.4 [9.8,39.9] 26in=1 xin=1 yhalf=0.065 rD=1.73 rH=9.36
+ideal P=V  rebound win 0.475-0.589  bordo_alto b=0.589 ypk=0.178 x=0.82% S(1.02%)=21.0 [10.6,43.0] 26in=1 xin=1 yhalf=0.062 rD=1.98 rH=12.28
+ideal   - coupled5 win 0.362-0.507 bordo_basso b=0.362 ypk=0.210 x=1.01% S(1.02%)=25.8 [13.0,52.9] 26in=1 xin=1 yhalf=0.122 rD=1.46 rH=4.32
+ideal   - coupled5 win 0.362-0.507      centro b=0.429 ypk=0.226 x=1.11% S(1.02%)=28.4 [14.3,58.2] 26in=1 xin=1 yhalf=0.111 rD=1.74 rH=5.92
+ideal   - coupled5 win 0.362-0.507  bordo_alto b=0.507 ypk=0.236 x=1.17% S(1.02%)=30.0 [15.1,61.4] 26in=1 xin=1 yhalf=0.089 rD=1.98 rH=8.26
+ideal   - coupled1 win 0.484-0.683 bordo_basso b=0.484 ypk=0.149 x=0.67% S(1.02%)=17.0 [8.6,34.8] 26in=1 xin=1 yhalf=0.060 rD=1.46 rH=7.70
+ideal   - coupled1 win 0.484-0.683      centro b=0.575 ypk=0.155 x=0.70% S(1.02%)=17.7 [9.0,36.4] 26in=1 xin=1 yhalf=0.054 rD=1.72 rH=10.87
+ideal   - coupled1 win 0.484-0.683  bordo_alto b=0.683 ypk=0.160 x=0.73% S(1.02%)=18.5 [9.3,37.9] 26in=1 xin=1 yhalf=0.050 rD=1.98 rH=14.65
+  vdw   P   frozen win  0.994-1.22 bordo_basso b=0.994 ypk=0.215 x=1.04% S(1.02%)=26.6 [13.4,54.6] 26in=1 xin=1 yhalf=0.112 rD=1.46 rH=6.94
+  vdw   P   frozen win  0.994-1.22      centro b=1.1 ypk=0.218 x=1.06% S(1.02%)=27.0 [13.6,55.4] 26in=1 xin=1 yhalf=0.116 rD=1.70 rH=7.74
+  vdw   P   frozen win  0.994-1.22  bordo_alto b=1.22 ypk=0.220 x=1.07% S(1.02%)=27.4 [13.8,56.2] 26in=1 xin=1 yhalf=0.119 rD=1.98 rH=8.65
+  vdw   P  rebound win 0.389-0.572 bordo_basso b=0.389 ypk=0.122 x=0.53% S(1.02%)=13.5 [6.8,27.6] 26in=1 xin=1 yhalf=0.073 rD=1.46 rH=5.39
+  vdw   P  rebound win 0.389-0.572      centro b=0.472 ypk=0.140 x=0.62% S(1.02%)=15.8 [8.0,32.5] 26in=1 xin=1 yhalf=0.061 rD=1.64 rH=8.38
+  vdw   P  rebound win 0.389-0.572  bordo_alto b=0.572 ypk=0.159 x=0.72% S(1.02%)=18.3 [9.2,37.5] 26in=1 xin=1 yhalf=0.052 rD=1.98 rH=13.39
+  vdw   - coupled5 win 0.486-0.617 bordo_basso b=0.486 ypk=0.181 x=0.85% S(1.02%)=21.5 [10.9,44.1] 26in=1 xin=1 yhalf=0.104 rD=1.46 rH=5.13
+  vdw   - coupled5 win 0.486-0.617      centro b=0.548 ypk=0.190 x=0.90% S(1.02%)=22.8 [11.5,46.8] 26in=1 xin=1 yhalf=0.092 rD=1.71 rH=6.88
+  vdw   - coupled5 win 0.486-0.617  bordo_alto b=0.617 ypk=0.199 x=0.95% S(1.02%)=24.1 [12.2,49.4] 26in=1 xin=1 yhalf=0.082 rD=1.98 rH=9.03
+  vdw   - coupled1 win 0.673-0.938 bordo_basso b=0.673 ypk=0.122 x=0.53% S(1.02%)=13.5 [6.8,27.7] 26in=1 xin=1 yhalf=0.058 rD=1.46 rH=6.32
+  vdw   - coupled1 win 0.673-0.938      centro b=0.795 ypk=0.127 x=0.56% S(1.02%)=14.1 [7.1,28.9] 26in=1 xin=1 yhalf=0.053 rD=1.75 rH=8.88
+  vdw   - coupled1 win 0.673-0.938  bordo_alto b=0.938 ypk=0.135 x=0.60% S(1.02%)=15.2 [7.7,31.1] 26in=1 xin=1 yhalf=0.051 rD=1.98 rH=11.82
+  vdw   V   frozen win  0.895-1.09 bordo_basso b=0.895 ypk=0.236 x=1.18% S(1.02%)=30.0 [15.2,61.5] 26in=1 xin=1 yhalf=0.125 rD=1.46 rH=5.64
+  vdw   V   frozen win  0.895-1.09      centro b=0.987 ypk=0.239 x=1.19% S(1.02%)=30.5 [15.4,62.5] 26in=1 xin=1 yhalf=0.130 rD=1.69 rH=6.22
+  vdw   V   frozen win  0.895-1.09  bordo_alto b=1.09 ypk=0.242 x=1.21% S(1.02%)=30.9 [15.6,63.4] 26in=1 xin=1 yhalf=0.135 rD=1.98 rH=6.92
+  vdw   V  rebound win 0.588-0.726 bordo_basso b=0.588 ypk=0.131 x=0.58% S(1.02%)=14.6 [7.4,29.9] 26in=1 xin=1 yhalf=0.068 rD=1.46 rH=5.22
+  vdw   V  rebound win 0.588-0.726      centro b=0.653 ypk=0.140 x=0.62% S(1.02%)=15.8 [8.0,32.4] 26in=1 xin=1 yhalf=0.065 rD=1.72 rH=7.22
+  vdw   V  rebound win 0.588-0.726  bordo_alto b=0.726 ypk=0.149 x=0.67% S(1.02%)=17.0 [8.6,34.8] 26in=1 xin=1 yhalf=0.062 rD=1.98 rH=9.72

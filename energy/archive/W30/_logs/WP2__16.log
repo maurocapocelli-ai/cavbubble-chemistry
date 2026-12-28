@@ -1,0 +1,27 @@
+C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp2_calibrazione\analyze_task4.py:82: RuntimeWarning: All-NaN slice encountered
+  v = v / np.nanmax(v) if np.nanmax(v) > 0 else v
+ beta      trat    S  rmsH2O2 xpk_dense% H2O2(x=0)  H2O2(7%)   rhoS  rmsCO  rmsH2 O2max_y
+  0.3    frozen   20    0.114       0.13     0.992     0.119   0.81  0.241  0.095   0.150
+  0.3    frozen   26    0.150       0.10     0.994     0.085   0.81  0.213  0.064   0.150
+  0.3    frozen   32    0.187       0.08     1.000     0.066   0.79  0.232  0.053   0.150
+  0.3   rebound   20    0.206       0.00     1.000     0.110   0.79  0.313  0.110   0.050
+  0.3   rebound   26    0.156       0.00     1.000     0.033   0.79  0.378  0.078   0.050
+  0.3   rebound   32    0.131       0.00     1.000     0.012   0.79  0.449  0.062   0.050
+  0.3  coupled5   20      nan       0.00       nan       nan    nan    nan    nan     nan
+  0.3  coupled5   26      nan       0.00       nan       nan    nan    nan    nan     nan
+  0.3  coupled5   32      nan       0.00       nan       nan    nan    nan    nan     nan
+  0.3  coupled1   20      nan       0.00       nan       nan    nan    nan    nan     nan
+  0.3  coupled1   26      nan       0.00       nan       nan    nan    nan    nan     nan
+  0.3  coupled1   32      nan       0.00       nan       nan    nan    nan    nan     nan
+    1    frozen   20    0.313       1.43     0.197     0.181   0.50  0.146  0.112   0.250
+    1    frozen   26    0.262       1.10     0.186     0.116   0.79  0.117  0.082   0.250
+    1    frozen   32    0.239       0.90     0.188     0.089   0.86  0.188  0.073   0.250
+    1   rebound   20    0.242       0.13     0.997     0.094   0.81  0.145  0.069   0.225
+    1   rebound   26    0.281       0.10     1.000     0.038   0.79  0.258  0.104   0.225
+    1   rebound   32    0.316       0.08     1.000     0.016   0.79  0.346  0.131   0.225
+    1  coupled5   20    0.188       0.26     0.916     0.126   0.88  0.131  0.044   0.250
+    1  coupled5   26    0.236       0.20     0.924     0.081   0.81  0.143  0.075   0.250
+    1  coupled5   32    0.270       0.16     0.950     0.054   0.81  0.216  0.102   0.250
+    1  coupled1   20    0.199       0.26     0.919     0.064   0.81  0.207  0.085   0.150
+    1  coupled1   26    0.242       0.20     0.934     0.019   0.81  0.325  0.119   0.150
+    1  coupled1   32    0.274       0.16     0.981     0.007   0.81  0.402  0.145   0.150

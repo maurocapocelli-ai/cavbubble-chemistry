@@ -1,0 +1,22 @@
+{
+ "00 run_wp16.py --group co2v": {
+  "rc": 0,
+  "minutes": 2.36
+ },
+ "01 run_wp16.py --group co2vext": {
+  "rc": 0,
+  "minutes": 4.16
+ },
+ "02 run_wp16.py --group co2i": {
+  "rc": 0,
+  "minutes": 1.22
+ },
+ "03 run_wp16.py --group h2": {
+  "rc": 0,
+  "minutes": 0.32
+ },
+ "04 analyze_wp16.py": {
+  "rc": 0,
+  "minutes": 0.0
+ }
+}

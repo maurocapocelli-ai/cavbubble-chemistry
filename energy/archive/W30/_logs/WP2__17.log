@@ -1,0 +1,61 @@
+C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp2_calibrazione\analyze_task5.py:67: RuntimeWarning: Mean of empty slice
+  d[f"{sp}_coupled_incr_mean6to8"] = float(np.nanmean(incs[5:8])) if ncyc >= 8 else NAN
+C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp2_calibrazione\analyze_task5.py:70: RuntimeWarning: Mean of empty slice
+  d[f"{sp}_coupled_incr_mean_c2to5"] = float(np.nanmean(incs[1:5])) if ncyc >= 5 else NAN
+C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp2_calibrazione\analyze_task5.py:49: RuntimeWarning: Mean of empty slice
+  v68 = float(np.nanmean([val(e) for e in sel68])) if sel68 else NAN
+t5_ref_b1_n10 nev=9  CO fz strongest/mean68/last = 2.132e-15 2.132e-15 2.132e-15  H2 fz = 4.454e-16 4.449e-16 4.449e-16  T events: 5123 5122 5122 5122 5122 5122 5122 5122 5122
+t5_ref_b0.1_n10 nev=19  CO fz strongest/mean68/last = 1.384e-19 7.879e-20 1.969e-20  H2 fz = 2.017e-18 1.688e-18 1.366e-18  T events: 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 
+t5_ref_b1_n20 dyn-only; T events: 5123 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122 5122  dT_cons 0.002457283917465247  dT_p2 0.001973488205294416
+t5_ref_b0.1_n20 dyn-only; T events: 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085   dT_cons 168.16219423937105  dT_p2 0.0017886074952002673
+t5_hen_b1_y0_n10 nev=9  CO fz strongest/mean68/last = -3.853e-39 1.354e-38 8.950e-39  H2 fz = 2.382e-15 2.225e-15 2.232e-15  T events: 7721 7276 7780 7007 7786 6929 7770 6930 7767
+t5_hen_b1_y0.2_n10 nev=9  CO fz strongest/mean68/last = 3.674e-15 3.600e-15 3.675e-15  H2 fz = 5.897e-16 5.609e-16 5.802e-16  T events: 5533 5590 5725 5473 5726 5449 5724 5431 5721
+t5_hen_b0.1_y0_n10 nev=9  CO fz strongest/mean68/last = 1.887e-41 7.262e-45 -2.777e-44  H2 fz = 1.590e-15 4.759e-16 9.458e-16  T events: 4171 2390 3329 1981 3616 1987 3573 1970 3573
+t5_hen_b0.1_y0.2_n10 nev=9  CO fz strongest/mean68/last = 8.052e-16 3.334e-16 4.949e-16  H2 fz = 4.126e-16 2.310e-16 3.454e-16  T events: 3565 2451 3040 2220 3233 2041 3308 2142 3267
+t5_hen_b0.3_y0_n10 nev=9  CO fz strongest/mean68/last = -1.169e-41 -3.915e-42 -4.046e-40  H2 fz = 1.767e-15 1.493e-15 2.017e-15  T events: 4820 3324 4292 3100 4558 3049 4609 3081 4578
+t5_hen_b0.3_y0.2_n10 nev=9  CO fz strongest/mean68/last = 1.097e-15 9.859e-16 1.316e-15  H2 fz = 5.243e-16 4.464e-16 5.375e-16  T events: 4104 3370 3831 3265 3916 3187 3971 3170 3982
+t5_hen_b10_y0_n10 nev=9  CO fz strongest/mean68/last = nan -1.719e-36 nan  H2 fz = nan 1.372e-16 nan  T events: 12802 12812 13817 11836 13550 11633 13352 11682 13349
+t5_hen_b10_y0.2_n10 nev=9  CO fz strongest/mean68/last = 4.915e-15 4.870e-15 4.910e-15  H2 fz = 1.153e-17 1.140e-17 1.151e-17  T events: 6913 7289 7417 7087 7414 7065 7409 7046 7404
+t5_hen_b1000_y0_n10 nev=9  CO fz strongest/mean68/last = nan 2.290e-35 nan  H2 fz = nan 4.207e-19 nan  T events: 13657 13544 14785 12348 14390 12178 14172 12275 14205
+t5_hen_b1000_y0.2_n10 nev=9  CO fz strongest/mean68/last = 4.996e-15 4.949e-15 4.990e-15  H2 fz = 2.873e-22 3.080e-22 2.889e-22  T events: 7066 7451 7595 7234 7591 7207 7585 7184 7578
+t5_hen_b1_y0_n20 dyn-only; T events: 7721 7276 7780 7007 7786 6929 7770 6930 7767 6933 7767 6933 7767 6933 7767 6933 7767 6933 7767  dT_cons 833.576108478067  dT_p2 0.0031595663613188663
+t5_hen_b1_y0.2_n20 dyn-only; T events: 5533 5590 5725 5473 5726 5449 5724 5431 5721 5418 5719 5410 5716 5406 5715 5404 5714 5403 5714  dT_cons 311.70600885783097  dT_p2 1.180393147939867
+t5_hen_b0.1_y0_n20 dyn-only; T events: 4171 2390 3329 1981 3616 1987 3573 1970 3573 1991 3572 1965 3573 1997 3572 1957 3573 2007 3571  dT_cons 1615.6376554814954  dT_p2 49.66167066290882
+t5_hen_b0.1_y0.2_n20 dyn-only; T events: 3565 2451 3040 2220 3233 2041 3308 2142 3267 2063 3300 2121 3277 2075 3295 2110 3281 2082 3292  dT_cons 1220.213193655998  dT_p2 28.114706591302365
+t5_au2b_vap_b1_n6 nev=5  CO fz strongest/mean68/last = 4.480e-16 4.529e-16 4.529e-16  H2 fz = 2.532e-15 2.487e-15 2.487e-15  T events: 6172 5589 6057 5455 6100
+t5_au2b_vap_b1_n10 nev=9  CO fz strongest/mean68/last = 4.480e-16 4.415e-16 4.551e-16  H2 fz = 2.532e-15 2.314e-15 2.453e-15  T events: 6172 5589 6057 5455 6100 5418 6112 5422 6112
+t5_au2a_vap_b1_n6 nev=5  CO fz strongest/mean68/last = -2.784e-39 -1.366e-39 -1.366e-39  H2 fz = 2.864e-15 2.807e-15 2.807e-15  T events: 6307 5645 6165 5504 6219
+t5_au_dry_y0.01_b1_n5 nev=4  CO fz strongest/mean68/last = 2.273e-16 nan 2.111e-16  H2 fz = 2.718e-15 nan 2.155e-15  T events: 6215 5567 6095 5417
+t5_au_dry_y0.01_b1_n6 nev=5  CO fz strongest/mean68/last = 2.273e-16 2.300e-16 2.300e-16  H2 fz = 2.718e-15 2.654e-15 2.654e-15  T events: 6215 5567 6095 5417 6141
+t5_au_dry_y0.02_b1_n5 nev=4  CO fz strongest/mean68/last = 4.485e-16 nan 4.154e-16  H2 fz = 2.555e-15 nan 2.020e-15  T events: 6149 5539 6041 5393
+t5_au_dry_y0.02_b1_n6 nev=5  CO fz strongest/mean68/last = 4.485e-16 4.536e-16 4.536e-16  H2 fz = 2.555e-15 2.498e-15 2.498e-15  T events: 6149 5539 6041 5393 6082
+t5_au_dry_y0.05_b1_n5 nev=4  CO fz strongest/mean68/last = 1.069e-15 nan 9.818e-16  H2 fz = 2.096e-15 nan 1.648e-15  T events: 5951 5447 5878 5311
+t5_au_dry_y0.05_b1_n6 nev=5  CO fz strongest/mean68/last = 1.069e-15 1.080e-15 1.080e-15  H2 fz = 2.096e-15 2.056e-15 2.056e-15  T events: 5951 5447 5878 5311 5907
+t5_au2b_vap_b1000_n6 dyn-only; T events: 12741 12548 13642 11675 13382  dT_cons 1967.2204336936811  dT_p2 872.9487757274419
+t5_au2a_vap_b1000_n6 dyn-only; T events: 13837 13463 14800 12400 14425  dT_cons 2400.471338416186  dT_p2 1062.9427802196751
+t5_au_dry_y0.01_b1000_n5 dyn-only; T events: 13197 12735 14040 11750  dT_cons 2289.849749813533  dT_p2 984.8776857183329
+t5_au_dry_y0.01_b1000_n6 dyn-only; T events: 13197 12735 14040 11750 13673  dT_cons 2289.849749813533  dT_p2 984.8776857183329
+t5_au_dry_y0.02_b1000_n5 dyn-only; T events: 12681 12314 13501 11417  dT_cons 2083.5510765306844  dT_p2 897.0238493576526
+t5_au_dry_y0.02_b1000_n6 dyn-only; T events: 12681 12314 13501 11417 13192  dT_cons 2083.5510765306844  dT_p2 897.0238493576526
+t5_au_dry_y0.05_b1000_n5 dyn-only; T events: 11317 11172 12065 10493  dT_cons 1571.9945681306126  dT_p2 748.5064359528951
+t5_au_dry_y0.05_b1000_n6 dyn-only; T events: 11317 11172 12065 10493 11882  dT_cons 1571.9945681306126  dT_p2 679.0266978138152
+t5x_AU_vap_b1_n5 nev=4  CO fz strongest/mean68/last = 4.480e-16 nan 4.181e-16  H2 fz = 2.532e-15 nan 2.044e-15  T events: 6172 5589 6057 5455
+t5x_AU_vap_b1_n6 nev=5  CO fz strongest/mean68/last = 4.480e-16 4.529e-16 4.529e-16  H2 fz = 2.532e-15 2.487e-15 2.487e-15  T events: 6172 5589 6057 5455 6100
+t5x_AU_vap_b1000_n5 dyn-only; T events: 12741 12548 13642 11675  dT_cons 1967.206319553894  dT_p2 900.6120456497356
+t5x_AU_vap_b1000_n6 dyn-only; T events: 12741 12548 13642 11675 13382  dT_cons 1967.2204336936811  dT_p2 872.9487757274419
+t5x_AU_dry_b1_n5 nev=4  CO fz strongest/mean68/last = 4.485e-16 nan 4.154e-16  H2 fz = 2.555e-15 nan 2.020e-15  T events: 6149 5539 6041 5393
+t5x_AU_dry_b1_n6 nev=5  CO fz strongest/mean68/last = 4.485e-16 4.536e-16 4.536e-16  H2 fz = 2.555e-15 2.498e-15 2.498e-15  T events: 6149 5539 6041 5393 6082
+t5x_AU_dry_b1000_n5 dyn-only; T events: 12681 12314 13501 11417  dT_cons 2083.5510765306844  dT_p2 897.0238493576526
+t5x_AU_dry_b1000_n6 dyn-only; T events: 12681 12314 13501 11417 13192  dT_cons 2083.5510765306844  dT_p2 897.0238493576526
+t5x_HE_vap_b1_n5 nev=4  CO fz strongest/mean68/last = 5.256e-16 nan 5.164e-16  H2 fz = 2.149e-15 nan 1.966e-15  T events: 7496 7179 7584 6949
+t5x_HE_vap_b1_n6 nev=5  CO fz strongest/mean68/last = 5.256e-16 5.264e-16 5.264e-16  H2 fz = 2.149e-15 2.100e-15 2.100e-15  T events: 7496 7179 7584 6949 7594
+t5x_HE_vap_b1000_n5 dyn-only; T events: 12656 12870 13778 11929  dT_cons 1849.1984434157675  dT_p2 1122.397650905903
+t5x_HE_vap_b1000_n6 dyn-only; T events: 12656 12870 13778 11929 13565  dT_cons 1849.2212257172469  dT_p2 941.3736703765735
+t5x_HE_dry_b1_n5 nev=4  CO fz strongest/mean68/last = 5.255e-16 nan 5.151e-16  H2 fz = 2.169e-15 nan 1.967e-15  T events: 7463 7104 7548 6856
+t5x_HE_dry_b1_n6 nev=5  CO fz strongest/mean68/last = 5.255e-16 5.264e-16 5.264e-16  H2 fz = 2.169e-15 2.108e-15 2.108e-15  T events: 7463 7104 7548 6856 7552
+t5x_HE_dry_b1000_n5 dyn-only; T events: 12596 12638 13644 11659  dT_cons 1984.7272832071849  dT_p2 1047.8100695279463
+t5x_HE_dry_b1000_n6 dyn-only; T events: 12596 12638 13644 11659 13376  dT_cons 1984.7272832071849  dT_p2 978.8536475102119
+t5_ref_b1_n10 dyn-only; T events: 5123 5122 5122 5122 5122 5122 5122 5122 5122  dT_cons 0.0006977678658586228  dT_p2 0.0012653252169911866
+t5_ref_b0.1_n10 dyn-only; T events: 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917 2085 1917  dT_cons 168.16338847631096  dT_p2 0.0002906116833401029
+t5_au2b_vap_b1000_n6 nev=5  CO fz strongest/mean68/last = nan nan nan  H2 fz = nan nan nan  T events: 12741 12548 13642 11675 13382
+t5_au2a_vap_b1000_n6 nev=5  CO fz strongest/mean68/last = nan nan nan  H2 fz = nan nan nan  T events: 13837 13463 14800 12400 14425

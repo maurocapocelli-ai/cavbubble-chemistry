@@ -1,0 +1,19 @@
+series,min,at,tol,n_points,f_range,PA_range,R0_range,n_Mach_gt1,n_phi_gt05,n_periodic
+vdW V per ciclo,19.519030131476846,"200 kHz, 1.5 atm, R0 5 um",0.15,10,150-500,1.5-2.5,2-8,0,4,6
+vdW V per ciclo,19.519030131476846,"200 kHz, 1.5 atm, R0 5 um",0.3,25,20-500,1.2-2.5,2-9,0,12,13
+vdW P per ciclo,21.813564593694053,"200 kHz, 1.5 atm, R0 5 um",0.15,7,150-500,1.5-2,3-8,0,1,5
+vdW P per ciclo,21.813564593694053,"200 kHz, 1.5 atm, R0 5 um",0.3,25,100-500,1.5-3.2,2-10,0,9,11
+ideale per ciclo (candidati),21.77272853936067,"500 kHz, 2 atm, R0 3 um",0.15,11,150-500,1.5-3.2,2-8,0,4,7
+ideale per ciclo (candidati),21.77272853936067,"500 kHz, 2 atm, R0 3 um",0.3,22,100-500,1.5-3.2,2-9,0,9,11
+vdW V naive,8.964021207503091,"150 kHz, 1.5 atm, R0 7 um",0.15,1,150-150,1.5-1.5,7-7,0,0,0
+vdW V naive,8.964021207503091,"150 kHz, 1.5 atm, R0 7 um",0.3,2,100-150,1.5-1.5,7-9,0,0,0
+ideale naive,8.315995200291034,"200 kHz, 1.5 atm, R0 5 um",0.15,1,200-200,1.5-1.5,5-5,0,0,0
+ideale naive,8.315995200291034,"200 kHz, 1.5 atm, R0 5 um",0.3,1,200-200,1.5-1.5,5-5,0,0,0
+rebound vdW V per ciclo (candidati),77.49071130028793,"200 kHz, 2 atm, R0 4 um",0.15,8,100-300,1.5-2.5,3-9,0,8,4
+rebound vdW V per ciclo (candidati),77.49071130028793,"200 kHz, 2 atm, R0 4 um",0.3,14,100-300,1.5-3.2,3-9,0,14,7
+rebound ideale per ciclo (candidati),53.23922665471868,"200 kHz, 2 atm, R0 5 um",0.15,7,100-500,1.5-3.2,3-8,0,7,3
+rebound ideale per ciclo (candidati),53.23922665471868,"200 kHz, 2 atm, R0 5 um",0.3,9,100-500,1.5-3.2,3-8,0,9,5
+rebound vdW V naive,34.90559090169794,"100 kHz, 1.5 atm, R0 9 um",0.15,1,100-100,1.5-1.5,9-9,0,0,0
+rebound vdW V naive,34.90559090169794,"100 kHz, 1.5 atm, R0 9 um",0.3,3,100-200,1.5-2,5-9,0,2,0
+rebound ideale naive,27.474031384911683,"100 kHz, 1.5 atm, R0 9 um",0.15,1,100-100,1.5-1.5,9-9,0,0,0
+rebound ideale naive,27.474031384911683,"100 kHz, 1.5 atm, R0 9 um",0.3,3,100-300,1.5-2,3-9,0,2,0

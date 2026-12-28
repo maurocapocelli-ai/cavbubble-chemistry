@@ -1,0 +1,32 @@
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp8_gas_vdw\data\harada_table.csv
+| PA (atm) | trattamento | variante | Tmax (K) a y=0.2 | y(CO2 consumata, max) [griglia / parabola] | y(CO, max) [griglia / parabola] | y(frazione CO2 convertita, max) | frazione massima | CO2 consumata a y=0.5 / max | frazione convertita a y=0.5 | n*b a y=0.5 | flag a y=0.5 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | frozen | ideal | 6523 | 0.25 / 0.24 | 0.25 / 0.24 | 0.005 | 1 | 0.339 | 0.115 | 3.94 | NONFIS |
+| 2 | frozen | vdwV | 6426 | 0.25 / 0.24 | 0.25 / 0.24 | 0.005 | 1 | 0.323 | 0.115 | 0.73 | DENSE |
+| 2 | frozen | vdwP | 6426 | 0.2 / 0.22 | 0.2 / 0.22 | 0.005 | 1 | 0.245 | 0.078 | 0.73 | DENSE |
+| 2 | rebound | ideal | 6523 | 0.2 / 0.22 | 0.2 / 0.22 | 0.005 | 0.917 | 0.0218 | 0.00486 | 3.94 | NONFIS |
+| 2 | rebound | vdwV | 6426 | 0.2 / 0.18 | 0.2 / 0.18 | 0.005 | 0.92 | 0.00106 | 0.00023 | 0.73 | DENSE |
+| 2 | rebound | vdwP | 6426 | 0.2 / 0.19 | 0.2 / 0.19 | 0.005 | 0.896 | 0.00527 | 0.00103 | 0.73 | DENSE |
+| 3.2 | frozen | ideal | 9497 | 0.3 / 0.30 | 0.3 / 0.30 | 0.1 | 1 | 0.629 | 0.293 | 9.09 | NONFIS MACH>1 |
+| 3.2 | frozen | vdwV | 8575 | 0.35 / 0.33 | 0.35 / 0.33 | 0.05 | 1 | 0.68 | 0.343 | 0.83 | NONFIS DENSE MACH>1 |
+| 3.2 | frozen | vdwP | 8575 | 0.3 / 0.28 | 0.3 / 0.29 | 0.07 | 1 | 0.501 | 0.214 | 0.83 | NONFIS DENSE MACH>1 |
+| 3.2 | rebound | ideal | 9497 | 0.3 / 0.29 | 0.3 / 0.29 | 0.1 | 0.703 | 0.72 | 0.173 | 9.09 | NONFIS MACH>1 |
+| 3.2 | rebound | vdwV | 8575 | 0.3 / 0.32 | 0.3 / 0.32 | 0.05 | 0.797 | 0.111 | 0.0316 | 0.83 | NONFIS DENSE MACH>1 |
+| 3.2 | rebound | vdwP | 8575 | 0.25 / 0.24 | 0.25 / 0.24 | 0.07 | 0.641 | 0.558 | 0.0902 | 0.83 | NONFIS DENSE MACH>1 |
+
+### Profilo CO2 consumata / massimo (frozen) per y: ideal | vdW(V) | vdW(P)
+
+
+PA = 2 atm
+
+| y | ideal | vdW(V) | vdW(P) | n*b ideal | n*b vdW | CO ideal (mol) | CO vdW(V) | conv. ideal | conv. vdW(V) |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.005 | 0.030 | 0.028 | 0.031 | 0.33 | 0.25 | 4.05e-17 | 3.65e-17 | 1 | 1 |
+| 0.01 | 0.059 | 0.056 | 0.063 | 0.34 | 0.25 | 1.05e-16 | 9.67e-17 | 1 | 1 |
+| 0.02 | 0.118 | 0.112 | 0.125 | 0.37 | 0.27 | 3.07e-16 | 2.95e-16 | 1 | 1 |
+| 0.03 | 0.177 | 0.168 | 0.188 | 0.41 | 0.28 | 5.88e-16 | 5.82e-16 | 0.999 | 0.999 |
+| 0.05 | 0.295 | 0.279 | 0.313 | 0.48 | 0.31 | 1.26e-15 | 1.27e-15 | 0.997 | 0.997 |
+| 0.07 | 0.412 | 0.389 | 0.435 | 0.55 | 0.34 | 1.93e-15 | 1.95e-15 | 0.993 | 0.993 |
+| 0.1 | 0.579 | 0.549 | 0.610 | 0.67 | 0.38 | 2.84e-15 | 2.86e-15 | 0.978 | 0.98 |
+| 0.15 | 0.816 | 0.776 | 0.845 | 0.88 | 0.43 | 4.04e-15 | 4.08e-15 | 0.919 | 0.924 |
+| 0.2 | 0.947 | 0.951 | 1.000 | 1.08 | 0.50 | 4.70e-15 | 5.00e-15 | 0.8 | 0.848 |

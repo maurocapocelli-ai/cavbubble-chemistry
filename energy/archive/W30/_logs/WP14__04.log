@@ -1,0 +1,16 @@
+floor_mech_extra.csv: 5 job, 0 gia' fatti, 5 da fare
+[CO2|y0.2|vdw|150|1.5|6|full] dinamica 3.5 s; W5-7 = [9.842520021551162e-09, 1.2866741771776276e-08, 9.688681447206055e-09]
+[CO2|y0.2|vdw|150|1.5|6|full] fatto in 60 s
+  1/5 CO2|y0.2|vdw|150|1.5|6|full: 12 righe, errori 0
+[CO2|y0.2|ideal|500|2|3|full] dinamica 2.1 s; W5-7 = [1.9538290409704056e-09, 1.9553774771606867e-09, 1.959457758837705e-09]
+[CO2|y0.2|ideal|500|2|3|full] fatto in 32 s
+  2/5 CO2|y0.2|ideal|500|2|3|full: 6 righe, errori 0
+[CO2|y0.2|vdw|300|2|6|full] dinamica 1.0 s; W5-7 = [4.9641426024503635e-09, 7.840317811164935e-09, 5.649343840799665e-09]
+[CO2|y0.2|vdw|300|2|6|full] fatto in 57 s
+  3/5 CO2|y0.2|vdw|300|2|6|full: 12 righe, errori 0
+[H2|y0|vdw|200|3.2|16|full] dinamica 2.0 s; W5-7 = [2.9277057192550004e-08, 8.1175792560311e-08, 4.542333705325102e-09]
+[H2|y0|vdw|200|3.2|16|full] fatto in 59 s
+  4/5 H2|y0|vdw|200|3.2|16|full: 12 righe, errori 0
+[H2|y0|ideal|200|3.2|16|full] dinamica 1.5 s; W5-7 = [2.6185873889168578e-08, 8.140214754709122e-08, 2.3425862763137447e-09]
+[H2|y0|ideal|200|3.2|16|full] fatto in 32 s
+  5/5 H2|y0|ideal|200|3.2|16|full: 6 righe, errori 0

@@ -1,0 +1,26 @@
+{
+ "00 run_wp14.py co2 2": {
+  "rc": 0,
+  "minutes": 19.85
+ },
+ "01 run_wp14.py reb 2": {
+  "rc": 0,
+  "minutes": 13.01
+ },
+ "02 run_wp14.py eq 2": {
+  "rc": 0,
+  "minutes": 0.72
+ },
+ "03 run_wp14.py h2 2": {
+  "rc": 0,
+  "minutes": 4.09
+ },
+ "04 run_wp14.py full 1": {
+  "rc": 0,
+  "minutes": 4.04
+ },
+ "05 analyze_wp14.py": {
+  "rc": 0,
+  "minutes": 0.01
+ }
+}

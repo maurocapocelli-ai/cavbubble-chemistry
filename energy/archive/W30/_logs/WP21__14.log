@@ -1,0 +1,13 @@
+CO gri30_highT frozen (per collapse)     0:  -18.363 1:  -15.212 d=  +3.152dex | T:  +0.37 B:  +2.43 L:  +2.81 K:  -2.44 S:  -0.03
+H2 gri30_highT frozen (per collapse)     0:  -16.571 1:  -14.926 d=  +1.645dex | T:  +0.27 B:  +0.95 L:  +2.62 K:  -2.16 S:  -0.03
+CO gri30_highT rebound (per collapse)    0:  -19.165 1:  -16.155 d=  +3.010dex | T:  +0.35 B:  +2.36 L:  +2.87 K:  -2.54 S:  -0.03
+H2 gri30_highT rebound (per collapse)    0:  -17.366 1:  -15.725 d=  +1.642dex | T:  +0.26 B:  +1.03 L:  +2.77 K:  -2.38 S:  -0.03
+CO a31 frozen (per collapse)             0:  -17.558 1:  -14.605 d=  +2.953dex | T:  +0.42 B:  +2.13 L:  +2.87 K:  -2.45 S:  -0.02
+H2 a31 frozen (per collapse)             0:  -15.783 1:  -14.498 d=  +1.285dex | T:  +0.25 B:  +0.59 L:  +2.57 K:  -2.10 S:  -0.03
+CO a31 rebound (per collapse)            0:  -18.369 1:  -15.671 d=  +2.698dex | T:  +0.35 B:  +2.06 L:  +2.92 K:  -2.61 S:  -0.03
+H2 a31 rebound (per collapse)            0:  -16.578 1:  -15.238 d=  +1.339dex | T:  +0.24 B:  +0.72 L:  +2.74 K:  -2.34 S:  -0.03
+Tmax (K)                                 0: 2199.137 1: 3324.929 d=+1125.792 | T: +96.76 B:+1016.91 L:+685.40 K:-670.15 S:  -3.12
+yH2O at collapse                         0:    0.271 1:    0.022 d=  -0.249 | T:  -0.04 B:  -0.20 L:  +0.00 K:  -0.01 S:  -0.00
+CO coupled cumulative                    0:  -18.605 1:  -14.839 d=  +3.766dex | T:  +0.42 B:  +2.83 L:  +2.73 K:  -2.25 S:  +0.02
+H2 coupled cumulative                    0:  -16.820 1:  -14.809 d=  +2.011dex | T:  +0.28 B:  +1.23 L:  +2.42 K:  -1.94 S:  +0.02
+Tmax coupled (K)                         0: 2182.623 1: 3309.352 d=+1126.729 | T:+109.04 B:+1032.24 L:+645.98 K:-669.49 S:  +8.96

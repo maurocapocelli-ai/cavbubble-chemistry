@@ -1,0 +1,103 @@
+== 1. Coerenza interna delle EOS (CS, PR)
+dZ_CS/deta formula vs differenza finita: rel. max 6.383404915766278e-11
+Z_CS(eta=0.001) = 1.004010018  serie 1 + 4 eta + 10 eta^2 + 18 eta^3 = 1.004010018
+ell(x) (x = 1e-12, 1e-6, 1e-3, 0.3): [1.         0.999999   0.99900166 0.79843082]  ell'(x): [-1.         -0.99999667 -0.99667564 -0.45393054]
+ell' formula vs FD (x = 0.3): -0.45393053947196654 -0.4539305395456772
+
+Costanti PR (Tc K, Pc MPa, omega, b PR [L/mol], b vdW [L/mol], a_c PR [Pa m6/mol2]):
+  AR   Tc  150.86 Pc   4.898 omega  -0.002 kappa 0.3716 b_PR 0.0199 b_vdW 0.0320 a_c 0.1469
+  N2   Tc  126.20 Pc   3.390 omega   0.040 kappa 0.4359 b_PR 0.0241 b_vdW 0.0387 a_c 0.1485
+  H2O  Tc  647.10 Pc  22.064 omega   0.344 kappa 0.8732 b_PR 0.0190 b_vdW 0.0305 a_c 0.5999
+  CO2  Tc  304.20 Pc   7.390 omega   0.225 kappa 0.7080 b_PR 0.0266 b_vdW 0.0428 a_c 0.3958
+continuita' a Trc: max |s+/s- - 1| 2.80e-09, max |s'+/s'- - 1| 3.90e-09, salto della derivata seconda (relativo) [[ 1.749e+00 -3.000e-09 -4.749e-09 -4.749e-09]
+ [-4.923e-09  1.923e+00 -4.923e-09 -4.923e-09]
+ [-3.000e-09 -3.000e-09  3.803e+00 -3.000e-09]
+ [-3.000e-09 -3.000e-09 -5.902e-09  2.902e+00]]
+  T =    500 K: ds/dT rel err FD 6.0e-09; d2s/dT2 rel err FD 1.4e-08
+  T =   3000 K: ds/dT rel err FD 1.4e-08; d2s/dT2 rel err FD 2.5e-08
+  T =   8000 K: ds/dT rel err FD 1.4e-08; d2s/dT2 rel err FD 2.5e-08
+sqrt(alpha) per specie a T = 300, 1000, 3000, 5000, 10000, 15000 K (estensione monotona):
+  AR   [0.848 0.544 0.361 0.298 0.23  0.197]
+  N2   [0.764 0.438 0.264 0.209 0.151 0.126]
+  H2O  [1.279 0.788 0.207 0.101 0.038 0.022]
+  CO2  [1.005 0.454 0.16  0.098 0.051 0.035]
+sqrt(alpha) di Soave puro (non fisico ad alta T):
+  AR   [ 0.848  0.415 -0.285 -0.767 -1.654 -2.333]
+  N2   [ 0.764  0.209 -0.689 -1.308 -2.444 -3.316]
+  H2O  [ 1.279  0.788 -0.007 -0.554 -1.56  -2.331]
+  CO2  [ 1.005  0.424 -0.515 -1.162 -2.351 -3.264]
+PR phi_vdW 0.3 T 300 K (B_PR/V 0.19): dU/dV 2.02572e+07 vs T dP/dT - P 2.02572e+07 (rel 5.9e-11); dU/dT formula 1.01679e-13 vs FD 1.01679e-13 (rel 2.5e-11); sorgente energia formula -5.93972e-02 vs FD -5.93972e-02 (rel 3.1e-10)
+PR phi_vdW 0.8 T 3000 K (B_PR/V 0.50): dU/dV 1.08126e+07 vs T dP/dT - P 1.08126e+07 (rel 4.3e-10); dU/dT formula 2.69577e-14 vs FD 2.69577e-14 (rel 1.8e-10); sorgente energia formula -3.17041e-02 vs FD -3.17041e-02 (rel 1.6e-10)
+PR phi_vdW 1.5 T 6000 K (B_PR/V 0.93): dU/dV 1.34269e+07 vs T dP/dT - P 1.34269e+07 (rel 1.1e-08); dU/dT formula 1.43940e-14 vs FD 1.43940e-14 (rel 1.6e-10); sorgente energia formula -3.93699e-02 vs FD -3.93699e-02 (rel 3.5e-11)
+
+== 2. dPb/dt analitico contro differenza finita lungo il flusso dell'ODE (scambio di vapore attivo)
+dPb einstein vdw   n*b 0.3 T 3000 K: formula 7.842665e+16  FD 7.842665e+16  rel 1.33e-09
+dPb einstein vdw   n*b 0.8 T 4500 K: formula -4.895076e+17  FD -4.894694e+17  rel 7.81e-05
+dPb einstein vdw   n*b 0.5 T 6500 K: formula 3.233858e+17  FD 3.233858e+17  rel 2.55e-10
+dPb einstein cs    n*b 0.3 T 3000 K: formula 6.911851e+16  FD 6.911851e+16  rel 1.11e-09
+dPb einstein cs    n*b 0.8 T 4500 K: formula -9.470959e+16  FD -9.470774e+16  rel 1.95e-05
+dPb einstein cs    n*b 0.5 T 6500 K: formula 2.146305e+17  FD 2.146305e+17  rel 3.98e-10
+dPb einstein pr    n*b 0.3 T 3000 K: formula 6.186904e+16  FD 6.186904e+16  rel 2.47e-10
+dPb einstein pr    n*b 0.8 T 4500 K: formula -7.990019e+16  FD -7.990154e+16  rel 1.70e-05
+dPb einstein pr    n*b 0.5 T 6500 K: formula 1.737979e+17  FD 1.737979e+17  rel 5.18e-10
+dPb coupled  vdw   n*b 0.3 T 3000 K: formula 7.798190e+16  FD 7.798190e+16  rel 3.64e-10
+dPb coupled  vdw   n*b 0.8 T 4500 K: formula -1.074796e+18  FD -1.074733e+18  rel 5.87e-05
+dPb coupled  vdw   n*b 0.5 T 6500 K: formula 1.277895e+17  FD 1.277895e+17  rel 3.00e-08
+dPb coupled  cs    n*b 0.3 T 3000 K: formula 6.871055e+16  FD 6.871055e+16  rel 1.29e-09
+dPb coupled  cs    n*b 0.8 T 4500 K: formula -3.417526e+17  FD -3.417558e+17  rel 9.40e-06
+dPb coupled  cs    n*b 0.5 T 6500 K: formula 5.343804e+16  FD 5.343804e+16  rel 3.00e-08
+dPb coupled  pr    n*b 0.3 T 3000 K: formula 6.153234e+16  FD 6.153234e+16  rel 9.17e-10
+dPb coupled  pr    n*b 0.8 T 4500 K: formula -2.870715e+17  FD -2.870718e+17  rel 8.72e-07
+dPb coupled  pr    n*b 0.5 T 6500 K: formula 3.398410e+16  FD 3.398410e+16  rel 3.36e-09
+dPb einstein pr (alpha Soave puro) T 6500 K: rel 9.82e-10
+dPb einstein pr (A = 0) T 6500 K: rel 4.38e-10
+
+== 3. Consistenza energetica: compressione adiabatica senza scambi ((dU - W)/dU)
+adiabatica Rf 0.90 um ideal   : T finale   1633.9 K, dU 6.7687e-10 J, W 6.7687e-10 J, (dU - W)/dU = 1.31e-11   (phi vdW finale 0.24)
+adiabatica Rf 0.90 um hardcore: T finale   1775.0 K, dU 7.5503e-10 J, W 7.5503e-10 J, (dU - W)/dU = 1.81e-11   (phi vdW finale 0.24)
+adiabatica Rf 0.90 um vdw     : T finale   1775.8 K, dU 7.2984e-10 J, W 7.2984e-10 J, (dU - W)/dU = 7.06e-12   (phi vdW finale 0.24)
+adiabatica Rf 0.90 um cs      : T finale   1767.5 K, dU 7.2515e-10 J, W 7.2515e-10 J, (dU - W)/dU = 9.87e-12   (phi vdW finale 0.24)
+adiabatica Rf 0.90 um pr      : T finale   1722.1 K, dU 7.2150e-10 J, W 7.2150e-10 J, (dU - W)/dU = -4.19e-11   (phi vdW finale 0.24)
+adiabatica Rf 0.65 um ideal   : T finale   2185.8 K, dU 9.9112e-10 J, W 9.9112e-10 J, (dU - W)/dU = 1.33e-11   (phi vdW finale 0.64)
+adiabatica Rf 0.65 um hardcore: T finale   2954.0 K, dU 1.4336e-09 J, W 1.4336e-09 J, (dU - W)/dU = 7.34e-12   (phi vdW finale 0.64)
+adiabatica Rf 0.65 um vdw     : T finale   2961.1 K, dU 1.3667e-09 J, W 1.3667e-09 J, (dU - W)/dU = -1.36e-10   (phi vdW finale 0.65)
+adiabatica Rf 0.65 um cs      : T finale   2768.3 K, dU 1.2541e-09 J, W 1.2541e-09 J, (dU - W)/dU = 1.85e-11   (phi vdW finale 0.65)
+adiabatica Rf 0.65 um pr      : T finale   2549.5 K, dU 1.1945e-09 J, W 1.1945e-09 J, (dU - W)/dU = -9.22e-12   (phi vdW finale 0.65)
+adiabatica Rf 0.55 um ideal   : T finale   2532.5 K, dU 1.1913e-09 J, W 1.1913e-09 J, (dU - W)/dU = 2.57e-11   (phi vdW finale 1.06)
+adiabatica Rf 0.55 um cs      : T finale   4012.2 K, dU 1.9334e-09 J, W 1.9334e-09 J, (dU - W)/dU = -1.27e-11   (phi vdW finale 1.07)
+adiabatica Rf 0.55 um pr      : T finale   3484.5 K, dU 1.7413e-09 J, W 1.7413e-09 J, (dU - W)/dU = -1.34e-10   (phi vdW finale 1.07)
+adiabatica Rf 0.55 um PR Soave puro : T finale   3304.0 K, (dU - W)/dU = 1.63e-11
+adiabatica Rf 0.55 um PR A = 0      : T finale   3469.0 K, (dU - W)/dU = -3.05e-12
+adiabatica Rf 0.55 um PR alpha = 1  : T finale   3478.9 K, (dU - W)/dU = -9.23e-11
+
+== 4. Limite diluito: confronto con il gas ideale
+ideale riferimento: Tmax 5122.8466 K, Pmax 2.10852 GPa, Rmin 0.49775 um
+  vdw  costanti x 0.001: Tmax rel -2.23e-05, Pmax rel -3.87e-04, Rmin rel +5.84e-04
+  vdw  costanti x 1e-06: Tmax rel -1.99e-07, Pmax rel -9.62e-07, Rmin rel +7.21e-07
+  cs   costanti x 0.001: Tmax rel -2.21e-05, Pmax rel -3.87e-04, Rmin rel +5.84e-04
+  cs   costanti x 1e-06: Tmax rel -1.41e-07, Pmax rel -7.45e-07, Rmin rel +6.81e-07
+  pr   costanti x 0.001: Tmax rel -6.04e-05, Pmax rel -2.93e-04, Rmin rel +4.18e-04
+  pr   costanti x 1e-06: Tmax rel -3.31e-07, Pmax rel -9.07e-07, Rmin rel +5.40e-07
+  vdw  PA = 0.3 atm (nessun collasso; costanti vere): Tmax rel +7.00e-05, Pmax rel +5.20e-05, Rmax rel +9.26e-05
+  cs   PA = 0.3 atm (nessun collasso; costanti vere): Tmax rel +7.00e-05, Pmax rel +4.17e-05, Rmax rel +9.33e-05
+  pr   PA = 0.3 atm (nessun collasso; costanti vere): Tmax rel +1.36e-04, Pmax rel +5.80e-05, Rmax rel +6.40e-05
+rapporto b_vdW/b_PR per specie: [1.6067 1.6067 1.6067 1.6067]
+PR con A = 0 e b = b_vdW contro 'hardcore': Tmax 4802.2240 vs 4802.2240 (rel +8.9e-16), Pmax rel -6.4e-15, Rmin rel +8.9e-16
+CS con a = 0 (solo repulsione) contro 'hardcore': Tmax 4934.8 vs 4802.2, Pmax 1.591 vs 1.581 GPa, Rmin 0.681 vs 0.710 um (differiscono: Z_CS < 1/(1 - phi) per phi > 0)
+
+== 5. Riproduzione bit a bit di 'ideal' e 'vdw' (copia contro originale, sola lettura)
+  Ar, y = 0.2        ideal : dinamica identica True (diff max 0.0e+00), chimica frozen/rebound (P e V) identica True, collapse_flags identici True
+  Ar, y = 0.2        vdw   : dinamica identica True (diff max 0.0e+00), chimica frozen/rebound (P e V) identica True, collapse_flags identici True
+  N2, y = 0.2        ideal : dinamica identica True (diff max 0.0e+00), chimica frozen/rebound (P e V) identica True, collapse_flags identici True
+  N2, y = 0.2        vdw   : dinamica identica True (diff max 0.0e+00), chimica frozen/rebound (P e V) identica True, collapse_flags identici True
+  CO2-rich, y = 0.9  ideal : dinamica identica True (diff max 0.0e+00), chimica frozen/rebound (P e V) identica True, collapse_flags identici True
+  CO2-rich, y = 0.9  vdw   : dinamica identica True (diff max 0.0e+00), chimica frozen/rebound (P e V) identica True, collapse_flags identici True
+  modo 'nasa' 1 ciclo ideal : identico True
+  modo 'nasa' 1 ciclo vdw   : identico True
+TUTTO IDENTICO: True
+
+== 6. Stabilita' numerica: rtol 1e-8 contro 1e-10 (Ar y = 0.2, caso di riferimento; confronto sui picchi)
+  ideal: Tmax 5122.847 vs 5122.839 (rel +1.5e-06); Pmax rel +5.8e-06; Rmin rel -1.3e-06; Rmax rel -2.5e-06  [20 s]
+  vdw  : Tmax 4879.342 vs 4879.355 (rel -2.8e-06); Pmax rel -4.4e-06; Rmin rel +3.7e-07; Rmax rel +9.3e-06  [30 s]
+  cs   : Tmax 5043.903 vs 5043.896 (rel +1.3e-06); Pmax rel +4.5e-06; Rmin rel -4.2e-07; Rmax rel -1.4e-05  [18 s]
+  pr   : Tmax 4896.987 vs 4896.981 (rel +1.1e-06); Pmax rel +4.8e-06; Rmin rel -4.6e-07; Rmax rel +7.0e-06  [45 s]

@@ -1,0 +1,10 @@
+1b manuscript (our code, 00000)                               Tmax=2.2e+03 Rmax=2.82 Pmax=200 CO=2.48e-19 H2=1.51e-17 CO=6.84e-20 H2=4.3e-18 CO=4.33e-19 H2=2.68e-17
+1b our code, Authier-like (11111)                             Tmax=3.32e+03 Rmax=2.72 Pmax=215 CO=1.45e-15 H2=1.55e-15 CO=7e-17 H2=1.88e-16 CO=6.14e-16 H2=1.18e-15
+1b replica of Authier et al. (31-reaction mechanism, coupled) Tmax=3.31e+03 Rmax=2.72 Pmax=215 CO=4.27e-15 H2=2.76e-15
+1b replica with GRI-Mech 3.0 (coupled)                        Tmax=3.31e+03 Rmax=2.72 Pmax=215 CO=1.47e-15 H2=1.56e-15
+1b Authier et al. published                                   Tmax=3.2e+03 Rmax=2.7 Pmax=189 CO=2.6e-16 H2=2.3e-15
+2b manuscript (our code, 00000)                               Tmax=6.17e+03 Rmax=5.95 Pmax=1.18e+04 CO=2.85e-16 H2=5.24e-16 CO=3.25e-16 H2=6.03e-16 CO=4.45e-16 H2=2.55e-15
+2b our code, Authier-like (11111)                             Tmax=1.26e+04 Rmax=5.74 Pmax=9.41e+03 CO=4.68e-16 H2=9.71e-17 CO=5.45e-16 H2=8.59e-17 CO=1.43e-16 H2=1.16e-17
+2b replica of Authier et al. (31-reaction mechanism, coupled) Tmax=1.3e+04 Rmax=5.72 Pmax=8.84e+03 CO=5.38e-16 H2=9.35e-17
+2b replica with GRI-Mech 3.0 (coupled)                        Tmax=1.32e+04 Rmax=5.7 Pmax=8.23e+03 CO=4.85e-16 H2=6.05e-17
+2b Authier et al. published                                   Tmax=1.32e+04 Rmax=5.6 CO=5.2e-16 H2=8.8e-17

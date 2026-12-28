@@ -1,0 +1,5 @@
+eos,n,phi_vdw_gt05,phi_vdw_ge1,eta_gt0494,phi_pr_gt07,phi_pr_ge1,mach_gt1,rho_gt_rhoL,nonphys,beyond
+ideal,68,63,49,28,46,36,0,53,53,63
+vdw,68,46,0,0,0,0,0,0,0,46
+cs,68,53,12,0,6,0,0,15,15,0
+pr,68,58,16,0,9,0,0,19,19,9

@@ -1,0 +1,22 @@
+saved C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp27_hc_esplorativo\data\hc_pavimento.csv
+R0 eos | W (J) mediana | costo kWh/kg: min (mediana)  [energia di tutto il passaggio]  |  fino al collasso: min
+20 ideal W 2.91e-06 (fino al collasso 2.53e-06)
+    CO_frozen   min 3.2e+03 med 1.5e+04 (n 6) | fino al collasso min 2.6e+03
+    CO_rebound  min 2.5e+05 med 5.2e+05 (n 6) | fino al collasso min 2e+05
+    H2_frozen   min 2.7e+04 med 7e+04 (n 6) | fino al collasso min 2.2e+04
+    H2_rebound  min 4e+05 med 9.6e+05 (n 6) | fino al collasso min 3.3e+05
+20 vdw W 2.90e-06 (fino al collasso 2.54e-06)
+    CO_frozen   min 2.8e+03 med 1.3e+04 (n 6) | fino al collasso min 2.3e+03
+    CO_rebound  min 2.2e+05 med 4.6e+05 (n 6) | fino al collasso min 1.8e+05
+    H2_frozen   min 2.5e+04 med 6.3e+04 (n 6) | fino al collasso min 2e+04
+    H2_rebound  min 3.7e+05 med 8.7e+05 (n 6) | fino al collasso min 3e+05
+50 ideal W 1.92e-05 (fino al collasso 2.51e-05)
+    CO_frozen   min 8e+02 med 5.9e+04 (n 7) | fino al collasso min 8.3e+02
+    CO_rebound  min 4.1e+03 med 3.3e+05 (n 7) | fino al collasso min 4.2e+03
+    H2_frozen   min 5.3e+03 med 5.8e+04 (n 7) | fino al collasso min 5.5e+03
+    H2_rebound  min 1.1e+04 med 2.4e+05 (n 7) | fino al collasso min 1.2e+04
+50 vdw W 1.94e-05 (fino al collasso 2.54e-05)
+    CO_frozen   min 5.8e+02 med 3.1e+04 (n 7) | fino al collasso min 6e+02
+    CO_rebound  min 2.8e+03 med 2.1e+05 (n 7) | fino al collasso min 2.9e+03
+    H2_frozen   min 4.1e+03 med 3.8e+04 (n 7) | fino al collasso min 4.3e+03
+    H2_rebound  min 9e+03 med 1.7e+05 (n 7) | fino al collasso min 9.3e+03

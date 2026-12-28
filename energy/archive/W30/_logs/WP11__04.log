@@ -1,0 +1,7 @@
+mer: 6 job, 0 gia' fatti, 6 da fare
+  1/6 Merouani_140kHz ideal ambient ok=True cpu=4s Tmax=7459 t=7s 
+  2/6 Merouani_140kHz ideal gas ok=True cpu=4s Tmax=8023 t=8s 
+  3/6 Merouani_140kHz ideal mean ok=True cpu=6s Tmax=7724 t=13s 
+  4/6 Merouani_140kHz vdw ambient ok=True cpu=6s Tmax=7095 t=13s 
+  5/6 Merouani_140kHz vdw gas ok=True cpu=9s Tmax=7797 t=22s 
+  6/6 Merouani_140kHz vdw mean ok=True cpu=10s Tmax=7549 t=24s 

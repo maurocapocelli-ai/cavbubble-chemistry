@@ -1,0 +1,61 @@
+| mech | case | mode | T_collapse_K | T_final_K | CO_mol | H2_mol | thermo_extrap |
+|---|---|---|---|---|---|---|---|
+| gri30 | Ar, y=0.2 | frozen | 5.12e+03 | 5.12e+03 | 2.13e-15 | 4.45e-16 | True |
+| gri30 | Ar, y=0.2 | replay | 5.12e+03 | 221 | 1.32e-15 | 8.21e-17 | True |
+| gri30 | N2, y=0.2 | frozen | 3.4e+03 | 3.4e+03 | 3.83e-16 | 6.12e-17 | True |
+| gri30 | N2, y=0.2 | replay | 3.4e+03 | 244 | 1.56e-17 | 2.19e-17 | True |
+| gri30 | CO2-rich, y=0.9 | frozen | 2.38e+03 | 2.38e+03 | 5.24e-17 | 3.79e-18 | False |
+| gri30 | CO2-rich, y=0.9 | replay | 2.38e+03 | 273 | 5.28e-20 | 7.42e-20 | False |
+| gri30_highT | Ar, y=0.2 | frozen | 5.12e+03 | 5.12e+03 | 2.13e-15 | 4.47e-16 | True |
+| gri30_highT | Ar, y=0.2 | replay | 5.12e+03 | 221 | 1.32e-15 | 8.21e-17 | True |
+| gri30_highT | N2, y=0.2 | frozen | 3.4e+03 | 3.4e+03 | 3.83e-16 | 6.12e-17 | False |
+| gri30_highT | N2, y=0.2 | replay | 3.4e+03 | 244 | 1.56e-17 | 2.19e-17 | False |
+| gri30_highT | CO2-rich, y=0.9 | frozen | 2.38e+03 | 2.38e+03 | 5.25e-17 | 3.78e-18 | False |
+| gri30_highT | CO2-rich, y=0.9 | replay | 2.38e+03 | 273 | 5.28e-20 | 7.42e-20 | False |
+| usc2 | Ar, y=0.2 | frozen | 5.12e+03 | 5.12e+03 | 2.13e-15 | 4.45e-16 | True |
+| usc2 | Ar, y=0.2 | replay | 5.12e+03 | 221 | 1.37e-15 | 9.85e-17 | True |
+| usc2 | N2, y=0.2 | frozen | 3.4e+03 | 3.4e+03 | 3.23e-16 | 5.07e-17 | True |
+| usc2 | N2, y=0.2 | replay | 3.4e+03 | 244 | 2.83e-17 | 2.02e-17 | True |
+| usc2 | CO2-rich, y=0.9 | frozen | 2.38e+03 | 2.38e+03 | 5.31e-17 | 3.79e-18 | True |
+| usc2 | CO2-rich, y=0.9 | replay | 2.38e+03 | 273 | 2.8e-19 | 3.08e-19 | True |
+| aramco3_C0C1 | Ar, y=0.2 | frozen | 5.12e+03 | 5.12e+03 | 2.13e-15 | 4.46e-16 | True |
+| aramco3_C0C1 | Ar, y=0.2 | replay | 5.12e+03 | 221 | 1.33e-15 | 1.06e-16 | True |
+| aramco3_C0C1 | N2, y=0.2 | frozen | 3.4e+03 | 3.4e+03 | 3.23e-16 | 5.07e-17 | False |
+| aramco3_C0C1 | N2, y=0.2 | replay | 3.4e+03 | 244 | 2.46e-17 | 1.56e-17 | False |
+| aramco3_C0C1 | CO2-rich, y=0.9 | frozen | 2.38e+03 | 2.38e+03 | 4.58e-17 | 3.42e-18 | False |
+| aramco3_C0C1 | CO2-rich, y=0.9 | replay | 2.38e+03 | 273 | 1.07e-19 | 1.15e-19 | False |
+| gri30 | Ar, y=0.2 | coupled c1 | 4.69e+03 | - | 8.92e-16 | 6.15e-17 |  |
+| gri30 | Ar, y=0.2 | coupled c5 | 4.69e+03 | - | 1.25e-15 | 7.95e-17 |  |
+| gri30 | N2, y=0.2 | coupled c1 | 3.34e+03 | - | 2.01e-17 | 2.23e-17 |  |
+| gri30 | N2, y=0.2 | coupled c5 | 3.34e+03 | - | 9.9e-17 | 2.83e-17 |  |
+| gri30 | CO2-rich, y=0.9 | coupled c1 | 2.35e+03 | - | 7.03e-20 | 9.87e-20 |  |
+| gri30 | CO2-rich, y=0.9 | coupled c5 | 2.35e+03 | - | 4.23e-19 | 5.63e-19 |  |
+| gri30_highT | Ar, y=0.2 | coupled c1 | 4.69e+03 | - | 8.92e-16 | 6.15e-17 |  |
+| gri30_highT | Ar, y=0.2 | coupled c5 | 4.69e+03 | - | 1.25e-15 | 7.95e-17 |  |
+| gri30_highT | N2, y=0.2 | coupled c1 | 3.34e+03 | - | 2.02e-17 | 2.23e-17 |  |
+| gri30_highT | N2, y=0.2 | coupled c5 | 3.34e+03 | - | 9.91e-17 | 2.82e-17 |  |
+| gri30_highT | CO2-rich, y=0.9 | coupled c1 | 2.35e+03 | - | 7.11e-20 | 9.97e-20 |  |
+| gri30_highT | CO2-rich, y=0.9 | coupled c5 | 2.35e+03 | - | 4.28e-19 | 5.69e-19 |  |
+| usc2 | Ar, y=0.2 | coupled c1 | 4.68e+03 | - | 9.03e-16 | 6.55e-17 |  |
+| usc2 | Ar, y=0.2 | coupled c5 | 4.68e+03 | - | 1.23e-15 | 9.55e-17 |  |
+| usc2 | N2, y=0.2 | coupled c1 | 3.34e+03 | - | 3.17e-17 | 1.91e-17 |  |
+| usc2 | N2, y=0.2 | coupled c5 | 3.34e+03 | - | 1.24e-16 | 2.38e-17 |  |
+| usc2 | CO2-rich, y=0.9 | coupled c1 | 2.35e+03 | - | 3.55e-19 | 3.9e-19 |  |
+| usc2 | CO2-rich, y=0.9 | coupled c5 | 2.35e+03 | - | 1.5e-18 | 1.46e-18 |  |
+| aramco3_C0C1 | Ar, y=0.2 | coupled c1 | 4.67e+03 | - | 8.69e-16 | 6.65e-17 |  |
+| aramco3_C0C1 | Ar, y=0.2 | coupled c5 | 4.67e+03 | - | 1.19e-15 | 9.32e-17 |  |
+| aramco3_C0C1 | N2, y=0.2 | coupled c1 | 3.34e+03 | - | 2.79e-17 | 1.4e-17 |  |
+| aramco3_C0C1 | N2, y=0.2 | coupled c5 | 3.34e+03 | - | 1.13e-16 | 2.19e-17 |  |
+| aramco3_C0C1 | CO2-rich, y=0.9 | coupled c1 | 2.35e+03 | - | 1.42e-19 | 1.54e-19 |  |
+| aramco3_C0C1 | CO2-rich, y=0.9 | coupled c5 | 2.35e+03 | - | 6.96e-19 | 7.13e-19 |  |
+
+| mech | mode | CO_max_mol | y_max_parabolic | H2_y0_mol | ratio_CO_max_over_H2_y0 | T_collapse_at_CO_max_K | T_final_at_CO_max_K | y_H2_half |
+|---|---|---|---|---|---|---|---|---|
+| gri30 | frozen | 3.7e-15 | 0.229 | 2.38e-15 | 1.55 | 5.3e+03 | 5.3e+03 | 0.115 |
+| gri30 | replay | 2.38e-15 | 0.214 | 8.46e-16 | 2.81 | 5.72e+03 | 229 | 0.053 |
+| gri30_highT | frozen | 3.7e-15 | 0.231 | 2.29e-15 | 1.61 | 5.3e+03 | 5.3e+03 | 0.123 |
+| gri30_highT | replay | 2.38e-15 | 0.214 | 8.46e-16 | 2.81 | 5.72e+03 | 229 | 0.053 |
+| usc2 | frozen | 3.71e-15 | 0.23 | 2.43e-15 | 1.53 | 5.3e+03 | 5.3e+03 | 0.132 |
+| usc2 | replay | 2.36e-15 | 0.229 | 7.64e-16 | 3.09 | 5.3e+03 | 235 | 0.119 |
+| aramco3_C0C1 | frozen | 3.69e-15 | 0.232 | 2.29e-15 | 1.61 | 5.3e+03 | 5.3e+03 | 0.122 |
+| aramco3_C0C1 | replay | 2.29e-15 | 0.228 | 7.89e-16 | 2.9 | 5.3e+03 | 235 | 0.0588 |

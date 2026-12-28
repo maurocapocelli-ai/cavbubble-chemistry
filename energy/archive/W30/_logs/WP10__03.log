@@ -1,0 +1,16 @@
+[sweep] 28 run
+[sweep] fatto in 128 s, errori: 0
+g_floor.csv: 12 job, 0 gia' fatti, 12 da fare
+  1/12 km|ideal|ArCO2_y0.2|26.5|1.2|4.5 
+  2/12 km|vdw|ArCO2_y0.2|26.5|1.2|4.5 
+  3/12 gilmore|ideal|ArCO2_y0.2|26.5|1.2|4.5 
+  4/12 gilmore|vdw|ArCO2_y0.2|26.5|1.2|4.5 
+  5/12 km|ideal|ArCO2_y0.1|300|2|6 
+  6/12 km|vdw|ArCO2_y0.1|300|2|6 
+  7/12 gilmore|ideal|ArCO2_y0.1|300|2|6 
+  8/12 gilmore|vdw|ArCO2_y0.1|300|2|6 
+  9/12 km|ideal|ArCO2_y0.2|500|2|3 
+  10/12 km|vdw|ArCO2_y0.2|500|2|3 
+  11/12 gilmore|ideal|ArCO2_y0.2|500|2|3 
+  12/12 gilmore|vdw|ArCO2_y0.2|500|2|3 
+[floor] fatto in 391 s

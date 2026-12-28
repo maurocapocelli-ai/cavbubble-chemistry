@@ -1,0 +1,19 @@
+scenario,n_radii,model,item,value,n,extra
+3000,6,ideal,Fig9b median at 30 kHz,203.24753264190434,6,min of median 203.2 at 30 kHz
+3000,6,vdW_V,Fig9b median at 30 kHz,184.4726622933863,6,min of median 184.5 at 30 kHz
+3000,6,vdW_P,Fig9b median at 30 kHz,214.04868135603655,6,min of median 214 at 30 kHz
+3000,12,ideal,Fig9b median at 30 kHz,196.8658974059804,11,min of median 196.9 at 30 kHz
+3000,12,vdW_V,Fig9b median at 30 kHz,178.55683745056947,11,min of median 178.6 at 30 kHz
+3000,12,vdW_P,Fig9b median at 30 kHz,207.19796840530796,11,min of median 207.2 at 30 kHz
+3000,14,ideal,Fig9b median at 30 kHz,196.8658974059804,13,min of median 196.9 at 30 kHz
+3000,14,vdW_V,Fig9b median at 30 kHz,178.55683745056947,13,min of median 67.29 at 80 kHz
+3000,14,vdW_P,Fig9b median at 30 kHz,207.19796840530796,13,min of median 69.92 at 80 kHz
+2700,6,ideal,Fig9b median at 30 kHz,203.24753264190434,6,min of median 203.2 at 30 kHz
+2700,6,vdW_V,Fig9b median at 30 kHz,184.4726622933863,6,min of median 184.5 at 30 kHz
+2700,6,vdW_P,Fig9b median at 30 kHz,214.04868135603655,6,min of median 214 at 30 kHz
+2700,12,ideal,Fig9b median at 30 kHz,196.8658974059804,11,min of median 196.9 at 30 kHz
+2700,12,vdW_V,Fig9b median at 30 kHz,178.55683745056947,11,min of median 137.8 at 100 kHz
+2700,12,vdW_P,Fig9b median at 30 kHz,207.19796840530796,11,min of median 134.7 at 100 kHz
+2700,14,ideal,Fig9b median at 30 kHz,196.8658974059804,13,min of median 196.9 at 30 kHz
+2700,14,vdW_V,Fig9b median at 30 kHz,178.55683745056947,13,min of median 66.48 at 150 kHz
+2700,14,vdW_P,Fig9b median at 30 kHz,207.19796840530796,13,min of median 69.88 at 150 kHz

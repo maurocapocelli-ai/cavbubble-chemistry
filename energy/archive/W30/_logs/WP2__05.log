@@ -1,0 +1,8 @@
+task1_raw.jsonl: 108 casi, 391 in cache, 0 da fare
+task1_raw.jsonl: 6 casi, 391 in cache, 6 da fare
+  [1/6] t1_b1000_y0.175 wall 41s ok=True t_tot=41s
+  [2/6] t1_b1000_y0.225 wall 41s ok=True t_tot=41s
+  [3/6] t1_b1000_y0.275 wall 41s ok=True t_tot=41s
+  [4/6] t1_b1000_y0.325 wall 37s ok=True t_tot=78s
+  [5/6] t1_b1000_y0.35 wall 37s ok=True t_tot=78s
+  [6/6] t1_b1000_y0.4 wall 33s ok=True t_tot=78s

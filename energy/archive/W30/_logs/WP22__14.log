@@ -1,0 +1,30 @@
+authier.jsonl: 84 job, 84 gia' fatti, 0 da fare
+cpl.jsonl: 60 job, 60 gia' fatti, 0 da fare
+floor_fig10.jsonl: 628 job, 528 gia' fatti, 100 da fare
+  [05:43:46] 10 fatti, 86 in coda, 4 in corso (0.8 min) 
+  [05:44:22] 20 fatti, 76 in coda, 4 in corso (1.4 min) 
+  [05:44:43] 30 fatti, 66 in coda, 4 in corso (1.7 min) 
+  [05:45:15] 40 fatti, 56 in coda, 4 in corso (2.3 min) 
+  [05:45:38] 50 fatti, 48 in coda, 2 in corso (2.6 min) 
+  [05:46:07] 60 fatti, 36 in coda, 4 in corso (3.1 min) 
+  [05:46:33] 70 fatti, 26 in coda, 4 in corso (3.6 min) 
+  [05:47:06] 80 fatti, 16 in coda, 4 in corso (4.1 min) 
+  [05:47:31] 90 fatti, 6 in coda, 4 in corso (4.5 min) 
+  [06:02:51] 100 fatti, 0 in coda, 0 in corso (19.8 min) 
+floor_fig10extra.jsonl: 192 job, 192 gia' fatti, 0 da fare
+floor_fig10near.jsonl: 288 job, 288 gia' fatti, 0 da fare
+floor_h2.jsonl: 60 job, 60 gia' fatti, 0 da fare
+floor_h2b.jsonl: 30 job, 30 gia' fatti, 0 da fare
+floor_top12.jsonl: 300 job, 300 gia' fatti, 50 da fare
+  [06:03:05] 10 fatti, 36 in coda, 4 in corso (0.2 min) 
+  [06:03:15] 20 fatti, 26 in coda, 4 in corso (0.4 min) 
+  [06:03:21] 30 fatti, 19 in coda, 1 in corso (0.5 min) 
+  [06:03:33] 40 fatti, 9 in coda, 1 in corso (0.7 min) 
+  [06:03:47] 50 fatti, 0 in coda, 0 in corso (0.9 min) 
+floor_top12b.jsonl: 156 job, 156 gia' fatti, 26 da fare
+  [06:03:56] 10 fatti, 15 in coda, 1 in corso (0.2 min) 
+  [06:04:03] 20 fatti, 4 in coda, 2 in corso (0.3 min) 
+hen_ideal.jsonl: 480 job, 480 gia' fatti, 0 da fare
+hen_vdw.jsonl: 304 job, 304 gia' fatti, 0 da fare
+mero.jsonl: 264 job, 264 gia' fatti, 0 da fare
+ref.jsonl: 186 job, 186 gia' fatti, 0 da fare

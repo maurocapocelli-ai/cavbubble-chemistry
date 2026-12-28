@@ -1,0 +1,18 @@
+[ref] 9 run
+[ref] fatto in 115 s, errori: 0
+[ref_bscale] 12 run
+[ref_bscale] fatto in 113 s, errori: 0
+[ref_nasa] 27 run
+[ref_nasa] fatto in 203 s, errori: 0
+[ref_coupled] 27 run
+[ref_coupled] fatto in 589 s, errori: 0
+[henglein] 27 run
+[henglein] fatto in 200 s, errori: 0
+[henglein_coupled] 54 run
+[henglein_coupled] fatto in 459 s, errori: 0
+[authier] 12 run
+[authier] fatto in 39 s, errori: 0
+[merouani] 9 run
+[merouani] fatto in 28 s, errori: 0
+[tcap_test] 36 run
+[tcap_test] fatto in 195 s, errori: 0

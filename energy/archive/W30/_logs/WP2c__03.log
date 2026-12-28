@@ -1,0 +1,28 @@
+wp2c_raw.jsonl: 26 casi, 1501 in cache, 26 da fare
+  [1/26] vdw_PA3.22_T285_b0.1_y0_fr+re wall 7s ok=True t_tot=7s
+  [2/26] vdw_PA3.22_T285_b0.1_y0.05_fr+re wall 7s ok=True t_tot=7s
+  [3/26] vdw_PA3.22_T285_b0.1_y0.075_fr+re wall 7s ok=True t_tot=7s
+  [4/26] vdw_PA3.22_T285_b0.1_y0.1_fr+re wall 7s ok=True t_tot=7s
+  [5/26] vdw_PA3.22_T285_b0.1_y0.125_fr+re wall 10s ok=True t_tot=17s
+  [6/26] vdw_PA3.22_T285_b0.1_y0.15_fr+re wall 10s ok=True t_tot=17s
+  [7/26] vdw_PA3.22_T285_b0.1_y0.175_fr+re wall 10s ok=True t_tot=17s
+  [8/26] vdw_PA3.22_T285_b0.1_y0.2_fr+re wall 10s ok=True t_tot=17s
+  [9/26] vdw_PA3.22_T285_b0.1_y0.225_fr+re wall 12s ok=True t_tot=29s
+  [10/26] vdw_PA3.22_T285_b0.1_y0.25_fr+re wall 13s ok=True t_tot=29s
+  [11/26] vdw_PA3.22_T285_b0.1_y0.275_fr+re wall 12s ok=True t_tot=29s
+  [12/26] vdw_PA3.22_T285_b0.1_y0.3_fr+re wall 13s ok=True t_tot=29s
+  [13/26] vdw_PA3.22_T285_b0.1_y0.35_fr+re wall 11s ok=True t_tot=40s
+  [14/26] vdw_PA3.22_T285_b0.15_y0_fr+re wall 11s ok=True t_tot=40s
+  [15/26] vdw_PA3.22_T285_b0.15_y0.05_fr+re wall 11s ok=True t_tot=41s
+  [16/26] vdw_PA3.22_T285_b0.15_y0.075_fr+re wall 12s ok=True t_tot=41s
+  [17/26] vdw_PA3.22_T285_b0.15_y0.1_fr+re wall 6s ok=True t_tot=46s
+  [18/26] vdw_PA3.22_T285_b0.15_y0.125_fr+re wall 6s ok=True t_tot=46s
+  [19/26] vdw_PA3.22_T285_b0.15_y0.15_fr+re wall 6s ok=True t_tot=46s
+  [20/26] vdw_PA3.22_T285_b0.15_y0.175_fr+re wall 6s ok=True t_tot=47s
+  [21/26] vdw_PA3.22_T285_b0.15_y0.2_fr+re wall 5s ok=True t_tot=51s
+  [22/26] vdw_PA3.22_T285_b0.15_y0.225_fr+re wall 5s ok=True t_tot=51s
+  [23/26] vdw_PA3.22_T285_b0.15_y0.25_fr+re wall 5s ok=True t_tot=51s
+  [24/26] vdw_PA3.22_T285_b0.15_y0.275_fr+re wall 5s ok=True t_tot=51s
+  [25/26] vdw_PA3.22_T285_b0.15_y0.3_fr+re wall 4s ok=True t_tot=55s
+  [26/26] vdw_PA3.22_T285_b0.15_y0.35_fr+re wall 5s ok=True t_tot=56s
+wp2c_raw.jsonl: 150 casi, 1527 in cache, 0 da fare

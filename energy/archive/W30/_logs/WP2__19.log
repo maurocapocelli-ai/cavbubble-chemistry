@@ -1,0 +1,25 @@
+H2   frozen | base: 20 mL, conc. misurata in 20 mL                                   | rate 6.35e+06 /s | nb 1.06 /mL | x1 rispetto a base
+H2   frozen | A: conc. misurata, volume 135 mL (moli = conc x V), bolle contate nei  | rate 4.29e+07 /s | nb 1.06 /mL | x1 rispetto a base
+H2   frozen | B: conc. misurata, volume 135 mL, bolle confinate nei 20 mL irradiati  | rate 4.29e+07 /s | nb 7.14 /mL | x6.75 rispetto a base
+H2   frozen | C: moli totali fissi (come base), volume 135 mL                        | rate 6.35e+06 /s | nb 0.157 /mL | x0.148 rispetto a base
+H2  rebound | base: 20 mL, conc. misurata in 20 mL                                   | rate 1.79e+07 /s | nb 2.99 /mL | x1 rispetto a base
+H2  rebound | A: conc. misurata, volume 135 mL (moli = conc x V), bolle contate nei  | rate 1.21e+08 /s | nb 2.99 /mL | x1 rispetto a base
+H2  rebound | B: conc. misurata, volume 135 mL, bolle confinate nei 20 mL irradiati  | rate 1.21e+08 /s | nb 20.2 /mL | x6.75 rispetto a base
+H2  rebound | C: moli totali fissi (come base), volume 135 mL                        | rate 1.79e+07 /s | nb 0.443 /mL | x0.148 rispetto a base
+H2  coupled | base: 20 mL, conc. misurata in 20 mL                                   | rate 2.16e+07 /s | nb 3.6 /mL | x1 rispetto a base
+H2  coupled | A: conc. misurata, volume 135 mL (moli = conc x V), bolle contate nei  | rate 1.46e+08 /s | nb 3.6 /mL | x1 rispetto a base
+H2  coupled | B: conc. misurata, volume 135 mL, bolle confinate nei 20 mL irradiati  | rate 1.46e+08 /s | nb 24.3 /mL | x6.75 rispetto a base
+H2  coupled | C: moli totali fissi (come base), volume 135 mL                        | rate 2.16e+07 /s | nb 0.533 /mL | x0.148 rispetto a base
+CO   frozen | base: 20 mL, conc. misurata in 20 mL                                   | rate 7.14e+06 /s | nb 1.19 /mL | x1 rispetto a base
+CO   frozen | A: conc. misurata, volume 135 mL (moli = conc x V), bolle contate nei  | rate 4.82e+07 /s | nb 1.19 /mL | x1 rispetto a base
+CO   frozen | B: conc. misurata, volume 135 mL, bolle confinate nei 20 mL irradiati  | rate 4.82e+07 /s | nb 8.04 /mL | x6.75 rispetto a base
+CO   frozen | C: moli totali fissi (come base), volume 135 mL                        | rate 7.14e+06 /s | nb 0.176 /mL | x0.148 rispetto a base
+CO  rebound | base: 20 mL, conc. misurata in 20 mL                                   | rate 1.10e+07 /s | nb 1.84 /mL | x1 rispetto a base
+CO  rebound | A: conc. misurata, volume 135 mL (moli = conc x V), bolle contate nei  | rate 7.44e+07 /s | nb 1.84 /mL | x1 rispetto a base
+CO  rebound | B: conc. misurata, volume 135 mL, bolle confinate nei 20 mL irradiati  | rate 7.44e+07 /s | nb 12.4 /mL | x6.75 rispetto a base
+CO  rebound | C: moli totali fissi (come base), volume 135 mL                        | rate 1.10e+07 /s | nb 0.272 /mL | x0.148 rispetto a base
+CO  coupled | base: 20 mL, conc. misurata in 20 mL                                   | rate 1.17e+07 /s | nb 1.95 /mL | x1 rispetto a base
+CO  coupled | A: conc. misurata, volume 135 mL (moli = conc x V), bolle contate nei  | rate 7.91e+07 /s | nb 1.95 /mL | x1 rispetto a base
+CO  coupled | B: conc. misurata, volume 135 mL, bolle confinate nei 20 mL irradiati  | rate 7.91e+07 /s | nb 13.2 /mL | x6.75 rispetto a base
+CO  coupled | C: moli totali fissi (come base), volume 135 mL                        | rate 1.17e+07 /s | nb 0.289 /mL | x0.148 rispetto a base
+costo misurato scalato con le moli (lettura A: x1/6.75): 370.3703703703704 1259.2592592592594 kWh/kg; rapporto modello/esperimento 11.117647058823529 - 62.1

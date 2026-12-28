@@ -1,0 +1,7 @@
+{'case': 'Ar, y=0.2', 'eos': 'ideal', 'T_einstein': '5123', 'T_nasa': '5003', 'T_coupled': '4691', 'CO_c1': '8.919e-16', 'CO_c5': '1.245e-15', 'H2_c1': '6.149e-17', 'H2_c5': '7.948e-17'}
+{'case': 'Ar, y=0.2', 'eos': 'vdw', 'T_einstein': '4879', 'T_nasa': '4765', 'T_coupled': '4530', 'CO_c1': '5.292e-16', 'CO_c5': '1.279e-15', 'H2_c1': '8.876e-17', 'H2_c5': '9.934e-17'}
+{'case': 'N2, y=0.2', 'eos': 'ideal', 'T_einstein': '3403', 'T_nasa': '3351', 'T_coupled': '3342', 'CO_c1': '2.013e-17', 'CO_c5': '9.895e-17', 'H2_c1': '2.227e-17', 'H2_c5': '2.826e-17'}
+{'case': 'N2, y=0.2', 'eos': 'vdw', 'T_einstein': '3135', 'T_nasa': '3089', 'T_coupled': '3088', 'CO_c1': '9.51e-19', 'CO_c5': '5.894e-18', 'H2_c1': '3.419e-18', 'H2_c5': '1.431e-17'}
+{'case': 'CO2-rich, y=0.9', 'eos': 'ideal', 'T_einstein': '2376', 'T_nasa': '2348', 'T_coupled': '2348', 'CO_c1': '7.029e-20', 'CO_c5': '4.231e-19', 'H2_c1': '9.868e-20', 'H2_c5': '5.633e-19'}
+{'case': 'CO2-rich, y=0.9', 'eos': 'vdw', 'T_einstein': '2185', 'T_nasa': '2160', 'T_coupled': '2160', 'CO_c1': '1.415e-21', 'CO_c5': '7.102e-21', 'H2_c1': '2.097e-21', 'H2_c5': '1.051e-20'}
+saved C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp26_tab5_vdw_c1\data\tab_coupled_c1.csv

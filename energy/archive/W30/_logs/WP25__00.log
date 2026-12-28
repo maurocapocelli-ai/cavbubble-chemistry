@@ -1,0 +1,206 @@
+== 0. Riproduzione con 15% contro i file esistenti ==
+windows_recomputed.csv di wp15: 68 finestre; differenze con la ricostruzione di wp25 (u15): 0
+S_per_group.csv di wp15: 30 righe; differenze: 3
+figS6_panel_a/b di wp15: differenze pannello a 0, pannello b 0
+
+== 1. Finestre di beta al caso base (20 C, 3.18 atm): vecchio (15%) -> nuovo (7%) ==
+banda vecchia 1.462-1.978; banda nuova 1.600-1.840
+ideal frozen    P=V : r(b=1)=1.569 (-9% da 1.72)  old 0.947-1.18 [ok]  new 1.01-1.12 [ok, 1 int.]  b=1 in: old 1 new 0
+vdw   frozen    P   : r(b=1)=1.474 (-14% da 1.72)  old 0.994-1.22 [ok]  new 1.06-1.16 [ok, 1 int.]  b=1 in: old 1 new 0
+vdw   frozen    V   : r(b=1)=1.723 (+0% da 1.72)  old 0.895-1.09 [ok]  new 0.951-1.04 [ok, 1 int.]  b=1 in: old 1 new 1
+ideal rebound   P=V : r(b=1)=2.835 (+65% da 1.72)  old 0.475-0.589 [ok]  new 0.498-0.556 [ok, 1 int.]  b=1 in: old 0 new 0
+vdw   rebound   P   : r(b=1)=2.936 (+71% da 1.72)  old 0.389-0.572 [ok]  new 0.442-0.54 [ok, 1 int.]  b=1 in: old 0 new 0
+vdw   rebound   V   : r(b=1)=2.567 (+49% da 1.72)  old 0.588-0.726 [ok]  new 0.62-0.683 [ok, 1 int.]  b=1 in: old 0 new 0
+ideal coupled5  -   : r(b=1)=3.190 (+85% da 1.72)  old 0.362-0.507 [ok]  new 0.389-0.461 [ok, 1 int.]  b=1 in: old 0 new 0
+vdw   coupled5  -   : r(b=1)=3.076 (+79% da 1.72)  old 0.486-0.617 [ok]  new 0.52-0.581 [ok, 1 int.]  b=1 in: old 0 new 0
+ideal coupled1  -   : r(b=1)=2.546 (+48% da 1.72)  old 0.484-0.683 [ok]  new 0.53-0.622 [ok, 1 int.]  b=1 in: old 0 new 0
+vdw   coupled1  -   : r(b=1)=2.074 (+21% da 1.72)  old 0.673-0.938 [ok]  new 0.73-0.851 [ok, 1 int.]  b=1 in: old 0 new 0
+
+Unione per trattamento (ideale e vdW, stati P e V), base:
+  frozen   : old 0.895-1.22 (x1.36)   new 0.951-1.16 (x1.22)
+  rebound  : old 0.389-0.726 (x1.86)   new 0.442-0.683 (x1.55)
+  coupled5 : old 0.362-0.617 (x1.71)   new 0.389-0.581 (x1.49)
+  coupled1 : old 0.484-0.938 (x1.94)   new 0.53-0.851 (x1.61)
+  vdw      : old 0.389-1.22 (x3.13)   new 0.442-1.16 (x2.62)
+  ideal    : old 0.362-1.18 (x3.25)   new 0.389-1.12 (x2.87)
+  all      : old 0.362-1.22 (x3.36)   new 0.389-1.16 (x2.98)
+  [u15] intersezione dei 4 trattamenti (unioni ideale+vdW): 0.895-0.617 (vuota)
+  [u15] ideal: frozen 0.947-1.18, rebound 0.475-0.589, coupled5 0.362-0.507, coupled1 0.484-0.683; frozen vs rebound: disgiunti (gap 0.589-0.947)
+  [u15] vdw: frozen 0.895-1.22, rebound 0.389-0.726, coupled5 0.486-0.617, coupled1 0.673-0.938; frozen vs rebound: disgiunti (gap 0.726-0.895)
+  [u07] intersezione dei 4 trattamenti (unioni ideale+vdW): 0.951-0.581 (vuota)
+  [u07] ideal: frozen 1.01-1.12, rebound 0.498-0.556, coupled5 0.389-0.461, coupled1 0.53-0.622; frozen vs rebound: disgiunti (gap 0.556-1.01)
+  [u07] vdw: frozen 0.951-1.16, rebound 0.442-0.683, coupled5 0.52-0.581, coupled1 0.73-0.851; frozen vs rebound: disgiunti (gap 0.683-0.951)
+
+== 1b. Unione su 5-20 C e 1.9-3.2 atm ==
+[u15] bracketed windows: 0.1-1.22  factor 12.1; incl. open-low windows (lower edge as grid limit): 0.1-1.22 factor 12.2; n windows ok=65, open_low=2, none=1
+   T=293.15: 0.362-1.22 (n=26); with open: 0.362-1.22
+   T=285.0: 0.138-0.706 (n=16); with open: 0.138-0.706
+   T=278.15: 0.1-0.414 (n=23); with open: 0.1-0.414
+   vdW frozen T=293.15: 0.853-1.22
+   vdW frozen T=285.0: 0.485-0.706
+   vdW frozen T=278.15: 0.277-0.414
+   frozen: all conditions 0.277-1.22
+   rebound: all conditions 0.1-1.09
+   coupled5: all conditions 0.113-0.835
+   coupled1: all conditions 0.148-0.938
+   ideal 5 C 3.18 atm frozen: 0.308-0.399 [ok]
+   ideal 5 C 3.18 atm rebound: 0.111-0.176 [ok]
+[u07] bracketed windows: 0.125-1.16  factor 9.3; incl. open-low windows (lower edge as grid limit): 0.1-1.16 factor 11.6; n windows ok=65, open_low=2, none=1
+   T=293.15: 0.389-1.16 (n=26); with open: 0.389-1.16
+   T=285.0: 0.158-0.669 (n=16); with open: 0.158-0.669
+   T=278.15: 0.125-0.39 (n=23); with open: 0.1-0.39
+   vdW frozen T=293.15: 0.911-1.16
+   vdW frozen T=285.0: 0.522-0.669
+   vdW frozen T=278.15: 0.304-0.39
+   frozen: all conditions 0.304-1.16
+   rebound: all conditions 0.125-0.978
+   coupled5: all conditions 0.135-0.768
+   coupled1: all conditions 0.178-0.851
+   ideal 5 C 3.18 atm frozen: 0.333-0.375 [ok]
+   ideal 5 C 3.18 atm rebound: 0.127-0.158 [ok]
+
+Finestre il cui stato cambia:
+   vdw PA 3.22 T 278.15 P rebound: none_above - -> none_above 
+
+== 1c. Rapporti dei centri delle finestre (vdW) ==
+   {'tag': 'u15', 'eos': 'vdw', 'treatment': 'frozen', 'T5_over_T20': '0.325-0.343', 'PA1p9_over_PA3p22': '0.929-0.974'}
+   {'tag': 'u15', 'eos': 'vdw', 'treatment': 'rebound', 'T5_over_T20': '0.233-0.333', 'PA1p9_over_PA3p22': '1.4-2'}
+   {'tag': 'u15', 'eos': 'vdw', 'treatment': 'coupled5', 'T5_over_T20': '0.266-0.307', 'PA1p9_over_PA3p22': '1.31-1.52'}
+   {'tag': 'u15', 'eos': 'ideal', 'treatment': 'frozen', 'T5_over_T20': '0.332-0.344', 'PA1p9_over_PA3p22': '0.928-0.962'}
+   {'tag': 'u15', 'eos': 'ideal', 'treatment': 'rebound', 'T5_over_T20': '0.264-0.315', 'PA1p9_over_PA3p22': '1.35-1.61'}
+   {'tag': 'u15', 'eos': 'ideal', 'treatment': 'coupled5', 'T5_over_T20': '0.278-0.278', 'PA1p9_over_PA3p22': '1.35-1.35'}
+   {'tag': 'u15', 'eos': 'vdw', 'treatment': 'frozen', 'T12_over_T20': '0.57-0.583'}
+   {'tag': 'u15', 'eos': 'vdw', 'treatment': 'rebound', 'T12_over_T20': '0.439-0.579'}
+   {'tag': 'u07', 'eos': 'vdw', 'treatment': 'frozen', 'T5_over_T20': '0.326-0.34', 'PA1p9_over_PA3p22': '0.933-0.982'}
+   {'tag': 'u07', 'eos': 'vdw', 'treatment': 'rebound', 'T5_over_T20': '0.254-0.331', 'PA1p9_over_PA3p22': '1.38-2.17'}
+   {'tag': 'u07', 'eos': 'vdw', 'treatment': 'coupled5', 'T5_over_T20': '0.274-0.308', 'PA1p9_over_PA3p22': '1.3-1.46'}
+   {'tag': 'u07', 'eos': 'ideal', 'treatment': 'frozen', 'T5_over_T20': '0.332-0.343', 'PA1p9_over_PA3p22': '0.93-0.961'}
+   {'tag': 'u07', 'eos': 'ideal', 'treatment': 'rebound', 'T5_over_T20': '0.269-0.313', 'PA1p9_over_PA3p22': '1.35-1.57'}
+   {'tag': 'u07', 'eos': 'ideal', 'treatment': 'coupled5', 'T5_over_T20': '0.279-0.279', 'PA1p9_over_PA3p22': '1.38-1.38'}
+   {'tag': 'u07', 'eos': 'vdw', 'treatment': 'frozen', 'T12_over_T20': '0.569-0.578'}
+   {'tag': 'u07', 'eos': 'vdw', 'treatment': 'rebound', 'T12_over_T20': '0.372-0.575'}
+
+== 2. S necessario ==
+[u15]
+  ideal: base 20 C 3.18 atm: S(1.02) 17.0-30.0; union (0.5-2 mol%, any point) 8.6-61.4
+        all conditions: S(1.02) 12.9-30.0; union 6.5-61.4
+          frozen   : S(1.02) 23.1-29.4  union 11.6-60.3  strict 14.8-47.3  S26 in strict=1  n_cond S26 not at all pts=0/4
+          rebound  : S(1.02) 12.9-21.0  union 6.5-43.0  strict 10.6-26.4  S26 in strict=1  n_cond S26 not at all pts=0/4
+          coupled5 : S(1.02) 15.3-30.0  union 7.7-61.4  strict 15.1-31.4  S26 in strict=1  n_cond S26 not at all pts=0/3
+          coupled1 : S(1.02) 17.0-18.5  union 8.6-37.9  strict 9.3-34.8  S26 in strict=1  n_cond S26 not at all pts=0/1
+  vdw: base 20 C 3.18 atm: S(1.02) 13.5-30.9; union (0.5-2 mol%, any point) 6.8-63.4
+        all conditions: S(1.02) 11.0-30.9; union 5.5-63.4
+          frozen   : S(1.02) 22.1-30.9  union 11.1-63.4  strict 15.6-45.3  S26 in strict=1  n_cond S26 not at all pts=0/24
+          rebound  : S(1.02) 11.0-18.3  union 5.5-37.5  strict 9.2-22.5  S26 in strict=0  n_cond S26 not at all pts=9/23
+          coupled5 : S(1.02) 13.3-24.1  union 6.7-49.4  strict 12.2-27.4  S26 in strict=1  n_cond S26 not at all pts=0/4
+          coupled1 : S(1.02) 12.5-15.2  union 6.3-31.1  strict 7.7-25.6  S26 in strict=0  n_cond S26 not at all pts=1/2
+  common (strict) ideal: 15.1-26.4; union 6.5-61.4
+  common (strict) vdw: 15.6-22.5; union 5.5-63.4
+  common (strict) both: 15.6-22.5; union 5.5-63.4
+  ideal 20 C (all amplitudes): union 6.6-61.4
+  vdw 20 C (all amplitudes): union 5.5-63.4
+[u07]
+  ideal: base 20 C 3.18 atm: S(1.02) 17.4-29.2; union (0.5-2 mol%, any point) 8.8-59.9
+        all conditions: S(1.02) 13.2-29.2; union 6.7-59.9
+          frozen   : S(1.02) 23.2-29.2  union 11.7-59.9  strict 14.7-47.6  S26 in strict=1  n_cond S26 not at all pts=0/4
+          rebound  : S(1.02) 13.2-20.2  union 6.7-41.3  strict 10.2-27.1  S26 in strict=1  n_cond S26 not at all pts=0/4
+          coupled5 : S(1.02) 15.9-29.1  union 8.0-59.6  strict 14.7-32.7  S26 in strict=1  n_cond S26 not at all pts=0/3
+          coupled1 : S(1.02) 17.4-18.1  union 8.8-37.1  strict 9.1-35.6  S26 in strict=1  n_cond S26 not at all pts=0/1
+  vdw: base 20 C 3.18 atm: S(1.02) 13.8-30.7; union (0.5-2 mol%, any point) 7.0-63.0
+        all conditions: S(1.02) 11.4-30.7; union 5.7-63.0
+          frozen   : S(1.02) 22.2-30.7  union 11.2-63.0  strict 15.5-45.6  S26 in strict=1  n_cond S26 not at all pts=0/24
+          rebound  : S(1.02) 11.4-17.5  union 5.7-36.0  strict 8.9-23.3  S26 in strict=0  n_cond S26 not at all pts=6/23
+          coupled5 : S(1.02) 13.8-23.5  union 7.0-48.1  strict 11.9-28.3  S26 in strict=1  n_cond S26 not at all pts=0/4
+          coupled1 : S(1.02) 13.0-14.5  union 6.6-29.8  strict 7.3-26.7  S26 in strict=1  n_cond S26 not at all pts=0/2
+  common (strict) ideal: 14.7-27.1; union 6.7-59.9
+  common (strict) vdw: 15.5-23.3; union 5.7-63.0
+  common (strict) both: 15.5-23.3; union 5.7-63.0
+  ideal 20 C (all amplitudes): union 6.8-59.9
+  vdw 20 C (all amplitudes): union 5.7-63.0
+
+Posizione del massimo di CO (mol%, S = 26) ai bordi delle finestre:
+  [u15] ideal frozen   : x 0.91-1.15 (n=4)
+  [u15] ideal rebound  : x 0.51-0.82 (n=4)
+  [u15] ideal coupled5 : x 0.60-1.17 (n=3)
+  [u15] ideal coupled1 : x 0.67-0.73 (n=1)
+  [u15] vdw   frozen   : x 0.87-1.21 (n=24)
+  [u15] vdw   rebound  : x 0.43-0.72 (n=23)
+  [u15] vdw   coupled5 : x 0.53-0.95 (n=4)
+  [u15] vdw   coupled1 : x 0.49-0.60 (n=2)
+  [u07] ideal frozen   : x 0.91-1.14 (n=4)
+  [u07] ideal rebound  : x 0.52-0.79 (n=4)
+  [u07] ideal coupled5 : x 0.63-1.14 (n=3)
+  [u07] ideal coupled1 : x 0.68-0.71 (n=1)
+  [u07] vdw   frozen   : x 0.87-1.20 (n=24)
+  [u07] vdw   rebound  : x 0.45-0.69 (n=23)
+  [u07] vdw   coupled5 : x 0.54-0.92 (n=4)
+  [u07] vdw   coupled1 : x 0.51-0.57 (n=2)
+
+Analogo di '12-85' (ideale) calcolato dal picco nelle finestre: y_peak min-max nelle finestre ideali a 20 C 3.18 atm
+  [u15] y_peak 0.149-0.236 -> S(2%, y_lo)=8.6 .. S(0.5%, y_hi)=61.4  (documento: 12-85 da y = 0.2-0.3, indipendente dalla banda)
+  [u07] y_peak 0.152-0.231 -> S(2%, y_lo)=8.8 .. S(0.5%, y_hi)=59.9  (documento: 12-85 da y = 0.2-0.3, indipendente dalla banda)
+
+== 3. Costo specifico del CO dopo la ricalibrazione di beta (wp2b, base) ==
+[u15]
+  frozen   : F_tot (vdW recal vs ideal b=1) 0.893-1.068   F_recal ideal (ideal window vs ideal b=1) 0.938-1.029   vdW windows ['0.895-1.09/V', '0.994-1.22/P']
+  rebound  : F_tot (vdW recal vs ideal b=1) 1.348-2.883   F_recal ideal (ideal window vs ideal b=1) 1.501-2.128   vdW windows ['0.389-0.572/P', '0.588-0.726/V']
+  coupled5 : F_tot (vdW recal vs ideal b=1) 1.540-2.297   F_recal ideal (ideal window vs ideal b=1) 1.934-3.454   vdW windows ['0.486-0.617/-']
+  coupled1 : F_tot (vdW recal vs ideal b=1) 1.203-1.584   F_recal ideal (ideal window vs ideal b=1) 1.274-1.773   vdW windows ['0.673-0.938/-']
+  vapour-supply factor (Table S14): 0.893-3.454; spread 3.87
+  ideal windows against beta=1 (S19 note): 0.94-3.45
+  coupled (five cycles + first cycle) F_tot: 1.20-2.30
+[u07]
+  frozen   : F_tot (vdW recal vs ideal b=1) 0.908-1.039   F_recal ideal (ideal window vs ideal b=1) 0.957-0.995   vdW windows ['0.951-1.04/V', '1.06-1.16/P']
+  rebound  : F_tot (vdW recal vs ideal b=1) 1.447-2.580   F_recal ideal (ideal window vs ideal b=1) 1.632-1.921   vdW windows ['0.442-0.54/P', '0.62-0.683/V']
+  coupled5 : F_tot (vdW recal vs ideal b=1) 1.683-2.024   F_recal ideal (ideal window vs ideal b=1) 2.259-3.021   vdW windows ['0.52-0.581/-']
+  coupled1 : F_tot (vdW recal vs ideal b=1) 1.280-1.454   F_recal ideal (ideal window vs ideal b=1) 1.375-1.604   vdW windows ['0.73-0.851/-']
+  vapour-supply factor (Table S14): 0.908-3.021; spread 3.33
+  ideal windows against beta=1 (S19 note): 0.96-3.02
+  coupled (five cycles + first cycle) F_tot: 1.28-2.02
+
+Prodotto degli spread dei fattori a bolla singola (Tab. S14): composizione 6.9 x vapore V x chimica 1.6 x nuclei 5.0 | x ampiezza 1.3 x temperatura 0.9/0.7
+  [u15] V = 3.87: first four 214, six 357
+        (con composizione 6.94, chimica 1.64, nuclei 5.6 da a5_out.md: first four 247, six 412)
+  [u07] V = 3.33: first four 184, six 307
+        (con composizione 6.94, chimica 1.64, nuclei 5.6 da a5_out.md: first four 212, six 355)
+  V del documento 3.8 -> prodotti 210 / 351
+
+== 3b. wp2c: costo al centro di ogni finestra contro il centro del base (vdW) ==
+[u15]
+  frozen   P: T effect (3.22 bar) 278.15 K: 0.969, 285.0 K: 0.976;  PA effect (293 K) 1.9 bar: 1.241, 2.2 bar: 1.159, 2.6 bar: 1.054;  all-condition range 0.97-1.24
+  frozen   V: T effect (3.22 bar) 278.15 K: 0.972, 285.0 K: 0.980;  PA effect (293 K) 1.9 bar: 1.271, 2.2 bar: 1.179, 2.6 bar: 1.059;  all-condition range 0.97-1.27
+  rebound  P: T effect (3.22 bar) 285.0 K: 0.862;  PA effect (293 K) 1.9 bar: 0.826, 2.2 bar: 0.859, 2.6 bar: 0.895;  all-condition range 0.76-1.00
+  rebound  V: T effect (3.22 bar) 278.15 K: 0.971, 285.0 K: 0.975;  PA effect (293 K) 1.9 bar: 1.055, 2.2 bar: 1.056, 2.6 bar: 0.971;  all-condition range 0.94-1.06
+  coupled5 -: T effect (3.22 bar) 278.15 K: 0.982;  PA effect (293 K) 1.9 bar: 0.958;  all-condition range 0.90-1.00
+[u07]
+  frozen   P: T effect (3.22 bar) 278.15 K: 0.969, 285.0 K: 0.976;  PA effect (293 K) 1.9 bar: 1.238, 2.2 bar: 1.156, 2.6 bar: 1.053;  all-condition range 0.97-1.24
+  frozen   V: T effect (3.22 bar) 278.15 K: 0.972, 285.0 K: 0.982;  PA effect (293 K) 1.9 bar: 1.270, 2.2 bar: 1.175, 2.6 bar: 1.057;  all-condition range 0.97-1.27
+  rebound  P: T effect (3.22 bar) 285.0 K: 0.953;  PA effect (293 K) 1.9 bar: 0.846, 2.2 bar: 0.869, 2.6 bar: 0.923;  all-condition range 0.79-1.00
+  rebound  V: T effect (3.22 bar) 278.15 K: 0.938, 285.0 K: 0.962;  PA effect (293 K) 1.9 bar: 1.066, 2.2 bar: 1.044, 2.6 bar: 0.992;  all-condition range 0.94-1.07
+  coupled5 -: T effect (3.22 bar) 278.15 K: 0.961;  PA effect (293 K) 1.9 bar: 0.966;  all-condition range 0.91-1.00
+
+== 4. Seconda soluzione a beta < 0.3 (dati fig4b, ideale, griglia 0.01-3) ==
+  [u15] frozen   : 0.0111-0.0122; 0.947-1.18
+  [u15] rebound  : 0.0135-0.0151; 0.475-0.589
+  [u15] coupled5 : 0.01-0.0159; 0.362-0.507
+  [u15] coupled1 : 0.01-0.0118; 0.484-0.683
+  [u07] frozen   : 0.0114-0.0119; 1.01-1.12
+  [u07] rebound  : 0.0139-0.0146; 0.498-0.556
+  [u07] coupled5 : 0.01-0.013; 0.389-0.461
+  [u07] coupled1 : 0.01-0.0107; 0.53-0.622
+
+== 5. H2O2: RMS della curva normalizzata (non dipende dalla banda) ==
+  beta=1.0 frozen   : RMS tabella 0.262; ricalcolato dalle curve 0.262
+  beta=1.0 rebound  : RMS tabella 0.281; ricalcolato dalle curve 0.281
+  beta=1.0 coupled5 : RMS tabella 0.236; ricalcolato dalle curve 0.236
+  beta=1.0 coupled1 : RMS tabella 0.242; ricalcolato dalle curve 0.242
+  beta=0.3 frozen   : RMS tabella 0.150; ricalcolato dalle curve 0.150
+  beta=0.3 rebound  : RMS tabella 0.156; ricalcolato dalle curve 0.156
+  RMS atteso dalla sola digitalizzazione con errore relativo 15% su ogni valore normalizzato (valori sperimentali [0.72, 0.87, 1.0, 0.92, 0.64, 0.46, 0.18, 0.04]): 0.103; limite superiore 0.15
+  RMS atteso dalla sola digitalizzazione con errore relativo 10% su ogni valore normalizzato (valori sperimentali [0.72, 0.87, 1.0, 0.92, 0.64, 0.46, 0.18, 0.04]): 0.069; limite superiore 0.10
+  RMS atteso dalla sola digitalizzazione con errore relativo 7% su ogni valore normalizzato (valori sperimentali [0.72, 0.87, 1.0, 0.92, 0.64, 0.46, 0.18, 0.04]): 0.048; limite superiore 0.07
+  RMS atteso dalla sola digitalizzazione con errore relativo 5% su ogni valore normalizzato (valori sperimentali [0.72, 0.87, 1.0, 0.92, 0.64, 0.46, 0.18, 0.04]): 0.034; limite superiore 0.05
+  rapporto RMS 0.26 / 0.05 = 5.2
+  rapporto 0.28/0.05 = 5.6
+  rapporto 0.24/0.05 = 4.8
+  rapporto 0.15/0.05 = 3.0

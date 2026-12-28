@@ -1,0 +1,19 @@
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 4.79356104085417e-32 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 4.79356104085417e-32 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 2.69941248843359e-32 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 2.69941248843359e-32 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 1.49954229492838e-32 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 1.49954229492838e-32 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 8.21731700176585e-33 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 8.21731700176585e-33 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 4.44267604847323e-33 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.72815282309067e-16 and h = 4.44267604847323e-33 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3538][CVode] The above warning has been issued mxhnil times and will not be issued again for this problem.
+{'beta': '0', 'Tmax_K': '1.4e+04', 'yH2O_collapse': '0.018', 'err_fz': '\n*************************************************', 'err_rb': '\n*************************************************'}
+{'beta': '0.003', 'Tmax_K': '8.02e+03', 'yH2O_collapse': '0.5', 'H2_fz': '1.39e-15', 'CO_fz': '1.83e-16', 'H2_rb': '5.73e-16', 'CO_rb': '6.3e-17'}
+{'beta': '0.01', 'Tmax_K': '5.43e+03', 'yH2O_collapse': '0.319', 'H2_fz': '2.42e-15', 'CO_fz': '4.05e-16', 'H2_rb': '6.35e-16', 'CO_rb': '3e-16'}
+{'beta': '0.03', 'Tmax_K': '4.01e+03', 'yH2O_collapse': '0.468', 'H2_fz': '1.28e-15', 'CO_fz': '1.89e-16', 'H2_rb': '5.43e-16', 'CO_rb': '5.86e-17'}
+{'beta': '0.1', 'Tmax_K': '3.41e+03', 'yH2O_collapse': '0.553', 'H2_fz': '7.44e-16', 'CO_fz': '8.67e-17', 'H2_rb': '2.72e-16', 'CO_rb': '6.64e-18'}
+{'beta': '0.3', 'Tmax_K': '3.77e+03', 'yH2O_collapse': '0.494', 'H2_fz': '1.02e-15', 'CO_fz': '1.44e-16', 'H2_rb': '4.42e-16', 'CO_rb': '2.75e-17'}
+{'beta': '1', 'Tmax_K': '6.17e+03', 'yH2O_collapse': '0.277', 'H2_fz': '2.53e-15', 'CO_fz': '4.48e-16', 'H2_rb': '6.02e-16', 'CO_rb': '3.25e-16'}
+{'beta': '1e+03', 'Tmax_K': '1.36e+04', 'yH2O_collapse': '0.000217', 'err_fz': '\n*************************************************', 'err_rb': '\n*************************************************'}

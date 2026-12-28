@@ -1,0 +1,51 @@
+Reaction Gibbs energy difference NASA(GRI) - JANAF (kJ/mol, standard state 1 bar), spline of JANAF at the listed T
+H2O -> H2 + 1/2 O2       T=  2000  JANAF   135.528  NASA   135.428  NASA-highT   135.429   d(NASA-JANAF)  -0.100  d(highT-JANAF)  -0.099
+H2O -> OH + 1/2 H2       T=  2000  JANAF   144.725  NASA   144.996  NASA-highT   144.985   d(NASA-JANAF)   0.271  d(highT-JANAF)   0.260
+H2 -> 2 H                T=  2000  JANAF   213.520  NASA   213.321  NASA-highT   213.347   d(NASA-JANAF)  -0.199  d(highT-JANAF)  -0.173
+O2 -> 2 O                T=  2000  JANAF   243.104  NASA   242.906  NASA-highT   242.882   d(NASA-JANAF)  -0.198  d(highT-JANAF)  -0.222
+CO + 1/2 O2 -> CO2       T=  2000  JANAF  -110.299  NASA  -110.129  NASA-highT  -110.112   d(NASA-JANAF)   0.170  d(highT-JANAF)   0.187
+CO2 + H2 -> CO + H2O     T=  2000  JANAF   -25.229  NASA   -25.298  NASA-highT   -25.317   d(NASA-JANAF)  -0.069  d(highT-JANAF)  -0.088
+1/2 N2 + 1/2 O2 -> NO    T=  2000  JANAF    65.060  NASA    65.991  NASA-highT    65.980   d(NASA-JANAF)   0.931  d(highT-JANAF)   0.920
+H2O + 1/2 O2 -> 2 OH     T=  2000  JANAF   153.922  NASA   154.564  NASA-highT   154.540   d(NASA-JANAF)   0.642  d(highT-JANAF)   0.618
+H2 + O2 -> 2 OH          T=  2000  JANAF    18.394  NASA    19.136  NASA-highT    19.111   d(NASA-JANAF)   0.742  d(highT-JANAF)   0.717
+H + O2 -> HO2            T=  2000  JANAF   -11.333  NASA    -0.568  NASA-highT    -0.586   d(NASA-JANAF)  10.765  d(highT-JANAF)  10.747
+H2O -> H2 + 1/2 O2       T=  4000  JANAF    18.334  NASA    19.036  NASA-highT    19.032   d(NASA-JANAF)   0.702  d(highT-JANAF)   0.698
+H2O -> OH + 1/2 H2       T=  4000  JANAF     1.241  NASA     2.161  NASA-highT     2.139   d(NASA-JANAF)   0.920  d(highT-JANAF)   0.898
+H2 -> 2 H                T=  4000  JANAF   -31.082  NASA   -31.485  NASA-highT   -31.450   d(NASA-JANAF)  -0.403  d(highT-JANAF)  -0.368
+O2 -> 2 O                T=  4000  JANAF   -26.540  NASA   -26.852  NASA-highT   -26.889   d(NASA-JANAF)  -0.312  d(highT-JANAF)  -0.349
+CO + 1/2 O2 -> CO2       T=  4000  JANAF    53.302  NASA    53.681  NASA-highT    53.707   d(NASA-JANAF)   0.379  d(highT-JANAF)   0.405
+CO2 + H2 -> CO + H2O     T=  4000  JANAF   -71.636  NASA   -72.716  NASA-highT   -72.739   d(NASA-JANAF)  -1.080  d(highT-JANAF)  -1.103
+1/2 N2 + 1/2 O2 -> NO    T=  4000  JANAF    40.132  NASA    41.009  NASA-highT    40.992   d(NASA-JANAF)   0.877  d(highT-JANAF)   0.860
+H2O + 1/2 O2 -> 2 OH     T=  4000  JANAF   -15.852  NASA   -14.713  NASA-highT   -14.755   d(NASA-JANAF)   1.139  d(highT-JANAF)   1.097
+H2 + O2 -> 2 OH          T=  4000  JANAF   -34.186  NASA   -33.748  NASA-highT   -33.788   d(NASA-JANAF)   0.438  d(highT-JANAF)   0.398
+H + O2 -> HO2            T=  4000  JANAF   207.964  NASA   218.381  NASA-highT   218.342   d(NASA-JANAF)  10.417  d(highT-JANAF)  10.378
+H2O -> H2 + 1/2 O2       T=  6000  JANAF  -100.780  NASA   -96.789  NASA-highT   -98.031   d(NASA-JANAF)   3.991  d(highT-JANAF)   2.749
+H2O -> OH + 1/2 H2       T=  6000  JANAF  -141.777  NASA  -139.690  NASA-highT  -139.495   d(NASA-JANAF)   2.087  d(highT-JANAF)   2.282
+H2 -> 2 H                T=  6000  JANAF  -278.736  NASA  -277.540  NASA-highT  -279.325   d(NASA-JANAF)   1.196  d(highT-JANAF)  -0.589
+O2 -> 2 O                T=  6000  JANAF  -297.738  NASA  -300.275  NASA-highT  -297.985   d(NASA-JANAF)  -2.537  d(highT-JANAF)  -0.247
+CO + 1/2 O2 -> CO2       T=  6000  JANAF   211.791  NASA   213.360  NASA-highT   212.446   d(NASA-JANAF)   1.569  d(highT-JANAF)   0.655
+CO2 + H2 -> CO + H2O     T=  6000  JANAF  -111.011  NASA  -116.571  NASA-highT  -114.414   d(NASA-JANAF)  -5.560  d(highT-JANAF)  -3.403
+1/2 N2 + 1/2 O2 -> NO    T=  6000  JANAF    16.724  NASA    16.489  NASA-highT    17.435   d(NASA-JANAF)  -0.235  d(highT-JANAF)   0.711
+H2O + 1/2 O2 -> 2 OH     T=  6000  JANAF  -182.774  NASA  -182.591  NASA-highT  -180.958   d(NASA-JANAF)   0.183  d(highT-JANAF)   1.816
+H2 + O2 -> 2 OH          T=  6000  JANAF   -81.994  NASA   -85.802  NASA-highT   -82.927   d(NASA-JANAF)  -3.808  d(highT-JANAF)  -0.933
+H + O2 -> HO2            T=  6000  JANAF   429.207  NASA   437.712  NASA-highT   438.212   d(NASA-JANAF)   8.505  d(highT-JANAF)   9.005
+max |NASA - JANAF| over reactions, T <= 3500 K: 10.765298193516443 kJ/mol;  T = 4000-6000 K (gri30 polynomial extrapolated beyond its range): 10.416595612347606 ; gri30_highT: 10.377851048625303
+NASA polynomial ranges (K): {'H2O': (200.0, 3500.0), 'OH': (200.0, 3500.0), 'HO2': (200.0, 3500.0), 'CO': (200.0, 3500.0)} {'H2O': (200.0, 6000.0), 'OH': (200.0, 6000.0), 'HO2': (200.0, 6000.0), 'CO': (200.0, 6000.0)}
+JANAF extrapolation test (fit 4000-5000 K, predict 5500/6000 K): max |error in dfG| = 0.198 kJ/mol
+Ar, y = 0.2 [ideal]            T=  5123 ok=True P Cantera 2.2619e+09  mine 2.2619e+09   max rel diff main species 3.63e-09  CO 2.135e-15 vs 2.135e-15
+Ar, y = 0.2 [vdw]              T=  4879 ok=True P Cantera 7.6550e+08  mine 7.6550e+08   max rel diff main species 2.86e-09  CO 2.329e-15 vs 2.329e-15
+Ar, y = 0.2 [pr]               T=  4897 ok=True P Cantera 9.8700e+08  mine 9.8700e+08   max rel diff main species 2.28e-09  CO 2.241e-15 vs 2.241e-15
+N2, y = 0.2 [ideal]            T=  3403 ok=True P Cantera 3.3944e+09  mine 3.3944e+09   max rel diff main species 6.31e-12  CO 4.017e-16 vs 4.017e-16
+N2, y = 0.2 [vdw]              T=  3135 ok=True P Cantera 5.2592e+08  mine 5.2592e+08   max rel diff main species 6.20e-12  CO 4.061e-16 vs 4.061e-16
+N2, y = 0.2 [pr]               T=  3170 ok=True P Cantera 7.5375e+08  mine 7.5375e+08   max rel diff main species 6.25e-12  CO 3.937e-16 vs 3.937e-16
+CO2-rich, y = 0.9 [ideal]      T=  2376 ok=True P Cantera 4.2021e+09  mine 4.2021e+09   max rel diff main species 1.84e-11  CO 5.606e-17 vs 5.606e-17
+CO2-rich, y = 0.9 [vdw]        T=  2184 ok=True P Cantera 3.8896e+08  mine 3.8896e+08   max rel diff main species 1.18e-11  CO 5.384e-17 vs 5.384e-17
+CO2-rich, y = 0.9 [pr]         T=  2209 ok=True P Cantera 5.7488e+08  mine 5.7488e+08   max rel diff main species 1.37e-11  CO 5.323e-17 vs 5.323e-17
+Henglein y=0.00 [ideal]        T=  7780 ok=True P Cantera 1.4954e+09  mine 1.4954e+09   max rel diff main species 5.19e-09  CO 0.000e+00 vs 0.000e+00
+Henglein y=0.05 [ideal]        T=  7212 ok=True P Cantera 1.6746e+09  mine 1.6746e+09   max rel diff main species 1.77e-09  CO 1.294e-15 vs 1.294e-15
+Henglein y=0.10 [ideal]        T=  6679 ok=True P Cantera 1.8651e+09  mine 1.8651e+09   max rel diff main species 1.19e-09  CO 2.417e-15 vs 2.417e-15
+Henglein y=0.15 [ideal]        T=  6183 ok=True P Cantera 2.0674e+09  mine 2.0674e+09   max rel diff main species 4.36e-09  CO 3.247e-15 vs 3.247e-15
+Henglein y=0.20 [ideal]        T=  5725 ok=True P Cantera 2.2783e+09  mine 2.2783e+09   max rel diff main species 4.18e-09  CO 3.684e-15 vs 3.684e-15
+Henglein y=0.30 [ideal]        T=  4918 ok=True P Cantera 2.7085e+09  mine 2.7085e+09   max rel diff main species 2.98e-09  CO 3.401e-15 vs 3.401e-15
+Henglein y=0.50 [ideal]        T=  3718 ok=True P Cantera 3.5504e+09  mine 3.5504e+09   max rel diff main species 5.68e-10  CO 1.342e-15 vs 1.342e-15
+max relative difference minimiser vs Cantera (same species, NASA data): 5.1946860146756535e-09

@@ -1,0 +1,19 @@
+gri30 ref fatto
+gri30 Henglein fatto
+gri30_highT ref fatto
+gri30_highT Henglein fatto
+aramco3_C0C1 ref fatto
+aramco3_C0C1 Henglein fatto
+usc2 ref fatto
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 3.52875111179055e-33 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 8.82187777947639e-34 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 2.2054694448691e-34 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 2.2054694448691e-34 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 5.51367361217274e-35 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 5.51367361217274e-35 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 5.51367361217274e-35 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 5.51367361217274e-35 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 5.51367361217274e-35 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3533][CVode] Internal t = 6.43122750497131e-17 and h = 1.24428635091486e-34 are such that t + h = t on the next step. The solver will continue anyway.
+[WARNING][rank 0][D:\bld\sundials-split_1763196343763\work\sundials\src\cvodes\cvodes.c:3538][CVode] The above warning has been issued mxhnil times and will not be issued again for this problem.
+usc2 Henglein fatto

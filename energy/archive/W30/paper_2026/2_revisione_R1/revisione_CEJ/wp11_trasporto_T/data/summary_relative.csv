@@ -1,0 +1,361 @@
+group,output,eos,tmode,value,rel_pct
+ref,Ar_y0.2: Tmax,ideal,ambient,5122.846554693191,0.0
+ref,Ar_y0.2: Tmax,ideal,gas,5394.531777022383,5.303403477511792
+ref,Ar_y0.2: Tmax,ideal,mean,5239.83255243699,2.283613153250208
+ref,Ar_y0.2: Pmax,ideal,ambient,2108522459.7497377,0.0
+ref,Ar_y0.2: Pmax,ideal,gas,2446181502.1184344,16.01401212528577
+ref,Ar_y0.2: Pmax,ideal,mean,2326214757.708197,10.324400243016507
+ref,Ar_y0.2: Rmin,ideal,ambient,0.4977474015574146,0.0
+ref,Ar_y0.2: Rmin,ideal,gas,0.46248223982722486,-7.084951447229592
+ref,Ar_y0.2: Rmin,ideal,mean,0.4733079812773726,-4.910004593408801
+ref,Ar_y0.2: vapour at Rmin,ideal,ambient,0.2021266679832739,0.0
+ref,Ar_y0.2: vapour at Rmin,ideal,gas,0.09716687983832913,-51.92772888020409
+ref,Ar_y0.2: vapour at Rmin,ideal,mean,0.1396723512116994,-30.898603036756445
+ref,Ar_y0.2: CO frozen,ideal,ambient,2.1322101236148576e-15,0.0
+ref,Ar_y0.2: CO frozen,ideal,gas,2.296454794401584e-15,7.703024620681975
+ref,Ar_y0.2: CO frozen,ideal,mean,2.1863571701582652e-15,2.539479854434279
+ref,Ar_y0.2: H2 frozen,ideal,ambient,4.454367802059339e-16,0.0
+ref,Ar_y0.2: H2 frozen,ideal,gas,1.9147082425874513e-16,-57.015039447298335
+ref,Ar_y0.2: H2 frozen,ideal,mean,2.8367286435235176e-16,-36.31579677340421
+ref,Ar_y0.2: CO rebound,ideal,ambient,1.3195638009177523e-15,0.0
+ref,Ar_y0.2: CO rebound,ideal,gas,1.3099521162341813e-15,-0.7283986327062064
+ref,Ar_y0.2: CO rebound,ideal,mean,1.289061018287575e-15,-2.311580736676977
+ref,Ar_y0.2: H2 rebound,ideal,ambient,8.212998113432482e-17,0.0
+ref,Ar_y0.2: H2 rebound,ideal,gas,3.551038607732426e-17,-56.76318734416061
+ref,Ar_y0.2: H2 rebound,ideal,mean,5.120913633503066e-17,-37.64866906364273
+ref,N2_y0.2: Tmax,ideal,ambient,3402.7877563267266,0.0
+ref,N2_y0.2: Tmax,ideal,gas,3336.1092296872166,-1.9595264651912525
+ref,N2_y0.2: Tmax,ideal,mean,3353.2825922399666,-1.4548413721871434
+ref,N2_y0.2: Pmax,ideal,ambient,3359496683.707272,0.0
+ref,N2_y0.2: Pmax,ideal,gas,3972398501.7500234,18.243858403408275
+ref,N2_y0.2: Pmax,ideal,mean,3721225531.125361,10.767352418366261
+ref,N2_y0.2: Rmin,ideal,ambient,0.3706279645984119,0.0
+ref,N2_y0.2: Rmin,ideal,gas,0.33640078429933484,-9.234915756063733
+ref,N2_y0.2: Rmin,ideal,mean,0.34923527881042077,-5.772010703825559
+ref,N2_y0.2: vapour at Rmin,ideal,ambient,0.19429887510482075,0.0
+ref,N2_y0.2: vapour at Rmin,ideal,gas,0.10660342053083866,-45.13430894886652
+ref,N2_y0.2: vapour at Rmin,ideal,mean,0.14324292805169384,-26.277016285134515
+ref,N2_y0.2: CO frozen,ideal,ambient,3.828997018300155e-16,0.0
+ref,N2_y0.2: CO frozen,ideal,gas,3.0645246908461067e-16,-19.96534141448426
+ref,N2_y0.2: CO frozen,ideal,mean,3.2897173505084734e-16,-14.084097355371906
+ref,N2_y0.2: H2 frozen,ideal,ambient,6.123305189665976e-17,0.0
+ref,N2_y0.2: H2 frozen,ideal,gas,2.411536277905896e-17,-60.617081735926924
+ref,N2_y0.2: H2 frozen,ideal,mean,3.63730006367515e-17,-40.59907270645833
+ref,N2_y0.2: CO rebound,ideal,ambient,1.5562465181045267e-17,0.0
+ref,N2_y0.2: CO rebound,ideal,gas,6.419071052050268e-18,-58.75286481046362
+ref,N2_y0.2: CO rebound,ideal,mean,9.042950878214357e-18,-41.8925551124865
+ref,N2_y0.2: H2 rebound,ideal,ambient,2.1927962971949493e-17,0.0
+ref,N2_y0.2: H2 rebound,ideal,gas,7.230442356425329e-18,-67.0263837745686
+ref,N2_y0.2: H2 rebound,ideal,mean,1.1893925130494101e-17,-45.75909697718411
+ref,CO2rich_y0.9: Tmax,ideal,ambient,2375.80604156891,0.0
+ref,CO2rich_y0.9: Tmax,ideal,gas,2280.817508442549,-3.99816026495301
+ref,CO2rich_y0.9: Tmax,ideal,mean,2317.5374299084924,-2.4525828557089957
+ref,CO2rich_y0.9: Pmax,ideal,ambient,4197255889.5082355,0.0
+ref,CO2rich_y0.9: Pmax,ideal,gas,5151981297.277116,22.74641891992768
+ref,CO2rich_y0.9: Pmax,ideal,mean,4729437984.204734,12.679286388680255
+ref,CO2rich_y0.9: Rmin,ideal,ambient,0.3154379668346568,0.0
+ref,CO2rich_y0.9: Rmin,ideal,gas,0.27869082189081723,-11.649563086076231
+ref,CO2rich_y0.9: Rmin,ideal,mean,0.29351219349459445,-6.9508986378786775
+ref,CO2rich_y0.9: vapour at Rmin,ideal,ambient,0.2696491824831127,0.0
+ref,CO2rich_y0.9: vapour at Rmin,ideal,gas,0.17172199007013442,-36.31651745100736
+ref,CO2rich_y0.9: vapour at Rmin,ideal,mean,0.2151861580262523,-20.197733942794827
+ref,CO2rich_y0.9: CO frozen,ideal,ambient,5.244939118753848e-17,0.0
+ref,CO2rich_y0.9: CO frozen,ideal,gas,2.7111212199523234e-17,-48.309767595615824
+ref,CO2rich_y0.9: CO frozen,ideal,mean,3.662056711472896e-17,-30.179233189212518
+ref,CO2rich_y0.9: H2 frozen,ideal,ambient,3.785374334486842e-18,0.0
+ref,CO2rich_y0.9: H2 frozen,ideal,gas,1.3221870342758894e-18,-65.07116820045937
+ref,CO2rich_y0.9: H2 frozen,ideal,mean,2.1370928494731912e-18,-43.54342105606042
+ref,CO2rich_y0.9: CO rebound,ideal,ambient,5.277431235648348e-20,0.0
+ref,CO2rich_y0.9: CO rebound,ideal,gas,1.2987155224099865e-20,-75.3911426900774
+ref,CO2rich_y0.9: CO rebound,ideal,mean,2.3670847405381224e-20,-55.1470282635086
+ref,CO2rich_y0.9: H2 rebound,ideal,ambient,7.423954417910277e-20,0.0
+ref,CO2rich_y0.9: H2 rebound,ideal,gas,1.0427430310150877e-20,-85.95434491758904
+ref,CO2rich_y0.9: H2 rebound,ideal,mean,2.4978932319910322e-20,-66.35360225320257
+ref,Ar_y0.2: Tmax,vdw,ambient,4879.341798096454,0.0
+ref,Ar_y0.2: Tmax,vdw,gas,5087.310497566151,4.262228556130876
+ref,Ar_y0.2: Tmax,vdw,mean,4961.395855238197,1.6816624154871507
+ref,Ar_y0.2: Pmax,vdw,ambient,1619901924.1286492,0.0
+ref,Ar_y0.2: Pmax,vdw,gas,1813029022.6163146,11.922147607272526
+ref,Ar_y0.2: Pmax,vdw,mean,1742573476.9911385,7.572776538831172
+ref,Ar_y0.2: Rmin,vdw,ambient,0.7057888176583574,0.0
+ref,Ar_y0.2: Rmin,vdw,gas,0.6736053283479903,-4.559931881202717
+ref,Ar_y0.2: Rmin,vdw,mean,0.6848029414620119,-2.9733931271356373
+ref,Ar_y0.2: vapour at Rmin,vdw,ambient,0.2028311813984726,0.0
+ref,Ar_y0.2: vapour at Rmin,vdw,gas,0.10025068180134192,-50.57432436662973
+ref,Ar_y0.2: vapour at Rmin,vdw,mean,0.14217652766850541,-29.90400850193141
+ref,Ar_y0.2: CO frozen,vdw,ambient,2.327286922059327e-15,0.0
+ref,Ar_y0.2: CO frozen,vdw,gas,2.4981343420239254e-15,7.341055301141042
+ref,Ar_y0.2: CO frozen,vdw,mean,2.3874309264434475e-15,2.5842969259201265
+ref,Ar_y0.2: H2 frozen,vdw,ambient,5.268949161727428e-16,0.0
+ref,Ar_y0.2: H2 frozen,vdw,gas,2.3395385727322954e-16,-55.59762485988238
+ref,Ar_y0.2: H2 frozen,vdw,mean,3.4237464379939165e-16,-35.02031746931035
+ref,Ar_y0.2: CO rebound,vdw,ambient,8.17815942549643e-16,0.0
+ref,Ar_y0.2: CO rebound,vdw,gas,5.562712564720401e-16,-31.98087399252756
+ref,Ar_y0.2: CO rebound,vdw,mean,6.403582057695326e-16,-21.69898231952582
+ref,Ar_y0.2: H2 rebound,vdw,ambient,1.0972414859346757e-16,0.0
+ref,Ar_y0.2: H2 rebound,vdw,gas,4.7787333105231844e-17,-56.44775218781979
+ref,Ar_y0.2: H2 rebound,vdw,mean,6.989446677770285e-17,-36.299832194037165
+ref,N2_y0.2: Tmax,vdw,ambient,3134.9711373970545,0.0
+ref,N2_y0.2: Tmax,vdw,gas,3036.607996295782,-3.137609145038023
+ref,N2_y0.2: Tmax,vdw,mean,3068.3764039566668,-2.1242534786358735
+ref,N2_y0.2: Pmax,vdw,ambient,2018231032.0213382,0.0
+ref,N2_y0.2: Pmax,vdw,gas,2215340163.5115643,9.766430520732472
+ref,N2_y0.2: Pmax,vdw,mean,2135853543.867749,5.828000361713159
+ref,N2_y0.2: Rmin,vdw,ambient,0.6722700191229921,0.0
+ref,N2_y0.2: Rmin,vdw,gas,0.6475007917440045,-3.684416480642727
+ref,N2_y0.2: Rmin,vdw,mean,0.6571913458486677,-2.242948940962042
+ref,N2_y0.2: vapour at Rmin,vdw,ambient,0.19532376275125587,0.0
+ref,N2_y0.2: vapour at Rmin,vdw,gas,0.11019995739360193,-43.580875239465264
+ref,N2_y0.2: vapour at Rmin,vdw,mean,0.1460877029732538,-25.207409013876113
+ref,N2_y0.2: CO frozen,vdw,ambient,3.466154974151103e-16,0.0
+ref,N2_y0.2: CO frozen,vdw,gas,2.6861407224225104e-16,-22.503732739752248
+ref,N2_y0.2: CO frozen,vdw,mean,2.9526617218664346e-16,-14.814492026872749
+ref,N2_y0.2: H2 frozen,vdw,ambient,5.856722658855377e-17,0.0
+ref,N2_y0.2: H2 frozen,vdw,gas,2.3632228373540015e-17,-59.64939822136185
+ref,N2_y0.2: H2 frozen,vdw,mean,3.542974858717393e-17,-39.50584541748092
+ref,N2_y0.2: CO rebound,vdw,ambient,8.636548087306526e-19,0.0
+ref,N2_y0.2: CO rebound,vdw,gas,3.013681727418186e-19,-65.10548315191444
+ref,N2_y0.2: CO rebound,vdw,mean,4.515275444115464e-19,-47.71897986937928
+ref,N2_y0.2: H2 rebound,vdw,ambient,3.198443616120699e-18,0.0
+ref,N2_y0.2: H2 rebound,vdw,gas,6.098569935244582e-19,-80.93269518803848
+ref,N2_y0.2: H2 rebound,vdw,mean,1.2404325504338206e-18,-61.21762021434958
+ref,CO2rich_y0.9: Tmax,vdw,ambient,2184.506736369804,0.0
+ref,CO2rich_y0.9: Tmax,vdw,gas,2069.538151175388,-5.262908247445819
+ref,CO2rich_y0.9: Tmax,vdw,mean,2115.2544225016622,-3.170157945277141
+ref,CO2rich_y0.9: Pmax,vdw,ambient,2142562971.7458446,0.0
+ref,CO2rich_y0.9: Pmax,vdw,gas,2358680926.2297897,10.086889269249522
+ref,CO2rich_y0.9: Pmax,vdw,mean,2266389488.0832715,5.7793641526684425
+ref,CO2rich_y0.9: Rmin,vdw,ambient,0.6795443733485781,0.0
+ref,CO2rich_y0.9: Rmin,vdw,gas,0.6527056914477776,-3.9495113127856585
+ref,CO2rich_y0.9: Rmin,vdw,mean,0.6638843675249527,-2.304486128912797
+ref,CO2rich_y0.9: vapour at Rmin,vdw,ambient,0.27056994790193056,0.0
+ref,CO2rich_y0.9: vapour at Rmin,vdw,gas,0.17539247055068422,-35.17666248202255
+ref,CO2rich_y0.9: vapour at Rmin,vdw,mean,0.2178632682490709,-19.47987204845213
+ref,CO2rich_y0.9: CO frozen,vdw,ambient,1.7772513633628986e-18,0.0
+ref,CO2rich_y0.9: CO frozen,vdw,gas,1.7731246452360453e-19,-90.02321966499463
+ref,CO2rich_y0.9: CO frozen,vdw,mean,4.475471047431509e-19,-74.81801876937057
+ref,CO2rich_y0.9: H2 frozen,vdw,ambient,1.1502697699386209e-18,0.0
+ref,CO2rich_y0.9: H2 frozen,vdw,gas,1.2823614958036985e-19,-88.85164568071605
+ref,CO2rich_y0.9: H2 frozen,vdw,mean,3.474793503004786e-19,-69.79149071099901
+ref,CO2rich_y0.9: CO rebound,vdw,ambient,1.3846248688429252e-21,0.0
+ref,CO2rich_y0.9: CO rebound,vdw,gas,1.7868541590077986e-22,-87.0950305803694
+ref,CO2rich_y0.9: CO rebound,vdw,mean,4.349223540475392e-22,-68.58915625204781
+ref,CO2rich_y0.9: H2 rebound,vdw,ambient,2.0509717036817027e-21,0.0
+ref,CO2rich_y0.9: H2 rebound,vdw,gas,1.5763501883289174e-22,-92.31413000238274
+ref,CO2rich_y0.9: H2 rebound,vdw,mean,4.940799029711712e-22,-75.90996004068474
+hen_b1,Henglein b=1 Tmax(y=0),ideal,ambient,7780.159445030882,0.0
+hen_b1,Henglein b=1 Tmax(y=0),ideal,gas,8706.435280322909,11.905615069156838
+hen_b1,Henglein b=1 Tmax(y=0),ideal,mean,8165.225953434351,4.9493395491966075
+hen_b1,Henglein b=1 Tmax(y=0.05),ideal,ambient,7211.741917011723,0.0
+hen_b1,Henglein b=1 Tmax(y=0.05),ideal,gas,7865.515275211001,9.065401476127377
+hen_b1,Henglein b=1 Tmax(y=0.05),ideal,mean,7485.64567971702,3.7980250244284086
+hen_b1,Henglein b=1 Tmax(y=0.1),ideal,ambient,6679.360735623127,0.0
+hen_b1,Henglein b=1 Tmax(y=0.1),ideal,gas,7133.811673803578,6.803808869862671
+hen_b1,Henglein b=1 Tmax(y=0.1),ideal,mean,6860.589993074729,2.7132724915582163
+hen_b1,Henglein b=1 Tmax(y=0.15),ideal,ambient,6183.480567932611,0.0
+hen_b1,Henglein b=1 Tmax(y=0.15),ideal,gas,6483.720466990254,4.855516173442509
+hen_b1,Henglein b=1 Tmax(y=0.15),ideal,mean,6290.985660773831,1.7385854400309597
+hen_b1,Henglein b=1 Tmax(y=0.2),ideal,ambient,5724.680512555209,0.0
+hen_b1,Henglein b=1 Tmax(y=0.2),ideal,gas,5908.560790529372,3.2120618359554154
+hen_b1,Henglein b=1 Tmax(y=0.2),ideal,mean,5775.881938695178,0.894397967321936
+hen_b1,Henglein b=1 Tmax(y=0.25),ideal,ambient,5303.11460388778,0.0
+hen_b1,Henglein b=1 Tmax(y=0.25),ideal,gas,5401.695346396225,1.8589215936644976
+hen_b1,Henglein b=1 Tmax(y=0.25),ideal,mean,5312.957262357146,0.18560146639392539
+hen_b1,Henglein b=1 Tmax(y=0.3),ideal,ambient,4918.340988341841,0.0
+hen_b1,Henglein b=1 Tmax(y=0.3),ideal,gas,4956.124681131822,0.7682202775192382
+hen_b1,Henglein b=1 Tmax(y=0.3),ideal,mean,4907.324400078907,-0.22398992442871357
+hen_b1,Henglein b=1 Tmax(y=0.4),ideal,ambient,4254.3176254472255,0.0
+hen_b1,Henglein b=1 Tmax(y=0.4),ideal,gas,4221.569049326361,-0.7697727110213548
+hen_b1,Henglein b=1 Tmax(y=0.4),ideal,mean,4219.6331138449505,-0.8152779048468228
+hen_b1,Henglein b=1 Tmax(y=0),vdw,ambient,7575.018920686929,0.0
+hen_b1,Henglein b=1 Tmax(y=0),vdw,gas,8437.778939589141,11.389542758052595
+hen_b1,Henglein b=1 Tmax(y=0),vdw,mean,7924.1868012051345,4.609465457104656
+hen_b1,Henglein b=1 Tmax(y=0.05),vdw,ambient,6988.472423353599,0.0
+hen_b1,Henglein b=1 Tmax(y=0.05),vdw,gas,7589.805004133775,8.604635524792004
+hen_b1,Henglein b=1 Tmax(y=0.05),vdw,mean,7225.715782142745,3.394781354453702
+hen_b1,Henglein b=1 Tmax(y=0.1),vdw,ambient,6438.806937110127,0.0
+hen_b1,Henglein b=1 Tmax(y=0.1),vdw,gas,6839.173259509133,6.218020299560312
+hen_b1,Henglein b=1 Tmax(y=0.1),vdw,mean,6583.711358493908,2.2504855759631903
+hen_b1,Henglein b=1 Tmax(y=0.15),vdw,ambient,5927.43136555066,0.0
+hen_b1,Henglein b=1 Tmax(y=0.15),vdw,gas,6172.59815329134,4.136138786280208
+hen_b1,Henglein b=1 Tmax(y=0.15),vdw,mean,5999.906833787463,1.2227129049189767
+hen_b1,Henglein b=1 Tmax(y=0.2),vdw,ambient,5455.6749728819805,0.0
+hen_b1,Henglein b=1 Tmax(y=0.2),vdw,gas,5585.193945645566,2.374022891894656
+hen_b1,Henglein b=1 Tmax(y=0.2),vdw,mean,5476.82648324951,0.38769740632762506
+hen_b1,Henglein b=1 Tmax(y=0.25),vdw,ambient,5024.233206566283,0.0
+hen_b1,Henglein b=1 Tmax(y=0.25),vdw,gas,5070.577138267615,0.9224080530490397
+hen_b1,Henglein b=1 Tmax(y=0.25),vdw,mean,5015.727833971456,-0.1692869786321105
+hen_b1,Henglein b=1 Tmax(y=0.3),vdw,ambient,4632.894140038615,0.0
+hen_b1,Henglein b=1 Tmax(y=0.3),vdw,gas,4621.561108309221,-0.2446209947136735
+hen_b1,Henglein b=1 Tmax(y=0.3),vdw,mean,4603.257904484367,-0.6396916195024693
+hen_b1,Henglein b=1 Tmax(y=0.4),vdw,ambient,3965.3309890031437,0.0
+hen_b1,Henglein b=1 Tmax(y=0.4),vdw,gas,3890.9374276444596,-1.8760996639371585
+hen_b1,Henglein b=1 Tmax(y=0.4),vdw,mean,3912.555760674165,-1.3309160944026566
+hen_b1,Henglein b=1 CO_max frozen,ideal,ambient,3.733294212691313e-15,0.0
+hen_b1,Henglein b=1 CO_max frozen,ideal,gas,3.753744882781475e-15,0.5477915461535199
+hen_b1,Henglein b=1 CO_max frozen,ideal,mean,3.669174711790159e-15,-1.717504628571187
+hen_b1,Henglein b=1 H2(0) frozen,ideal,ambient,2.3818950506027773e-15,0.0
+hen_b1,Henglein b=1 H2(0) frozen,ideal,gas,1.115870899401069e-15,-53.15197035576023
+hen_b1,Henglein b=1 H2(0) frozen,ideal,mean,1.6086095517841434e-15,-32.46513731253362
+hen_b1,Henglein b=1 CO_max/H2(0) frozen,ideal,ambient,1.5673630170004937,0.0
+hen_b1,Henglein b=1 CO_max/H2(0) frozen,ideal,gas,3.363959831550634,114.62544382272957
+hen_b1,Henglein b=1 CO_max/H2(0) frozen,ideal,mean,2.280960415608995,45.52853364973053
+hen_b1,Henglein b=1 y peak CO frozen,ideal,ambient,0.2293235323636576,0.0
+hen_b1,Henglein b=1 y peak CO frozen,ideal,gas,0.21762447964357307,-5.101549151760132
+hen_b1,Henglein b=1 y peak CO frozen,ideal,mean,0.22125546808196236,-3.5182016422549367
+hen_b1,Henglein b=1 y(H2/2) frozen,ideal,ambient,0.11621280705985289,0.0
+hen_b1,Henglein b=1 y(H2/2) frozen,ideal,gas,0.09559190267280226,-17.744089406970676
+hen_b1,Henglein b=1 y(H2/2) frozen,ideal,mean,0.10367750245696036,-10.786508750654722
+window,window centre beta frozen,ideal,ambient,1.0555725418136532,0.0
+window,window centre beta frozen,ideal,gas,0.7181317736262659,-31.96755834588182
+window,window centre beta frozen,ideal,mean,0.8449448639781786,-19.95387995538236
+hen_b1,Henglein b=1 CO_max rebound,ideal,ambient,2.396286267275705e-15,0.0
+hen_b1,Henglein b=1 CO_max rebound,ideal,gas,2.435214747025325e-15,1.6245337746677802
+hen_b1,Henglein b=1 CO_max rebound,ideal,mean,2.3580932569545988e-15,-1.5938417226138535
+hen_b1,Henglein b=1 H2(0) rebound,ideal,ambient,8.460411983069471e-16,0.0
+hen_b1,Henglein b=1 H2(0) rebound,ideal,gas,5.69725678653789e-16,-32.65981848237487
+hen_b1,Henglein b=1 H2(0) rebound,ideal,mean,6.601814899882465e-16,-21.96816286141068
+hen_b1,Henglein b=1 CO_max/H2(0) rebound,ideal,ambient,2.832351748438523,0.0
+hen_b1,Henglein b=1 CO_max/H2(0) rebound,ideal,gas,4.2743636775851845,50.912176778242426
+hen_b1,Henglein b=1 CO_max/H2(0) rebound,ideal,mean,3.571886356578372,26.110267149818323
+hen_b1,Henglein b=1 y peak CO rebound,ideal,ambient,0.21442873297783505,0.0
+hen_b1,Henglein b=1 y peak CO rebound,ideal,gas,0.1870246567587206,-12.780039241264895
+hen_b1,Henglein b=1 y peak CO rebound,ideal,mean,0.19578125871201402,-8.696350534211561
+hen_b1,Henglein b=1 y(H2/2) rebound,ideal,ambient,0.05367689420989094,0.0
+hen_b1,Henglein b=1 y(H2/2) rebound,ideal,gas,0.04135050749771598,-22.96404606416964
+hen_b1,Henglein b=1 y(H2/2) rebound,ideal,mean,0.044833592249911805,-16.475062669236173
+window,window centre beta rebound,ideal,ambient,0.5349586765938146,0.0
+window,window centre beta rebound,ideal,gas,0.4648796549157579,-13.099894392640454
+window,window centre beta rebound,ideal,mean,0.4906274928821112,-8.286842638756431
+hen_b1,Henglein b=1 CO_max frozen,vdw,ambient,4.061362075407859e-15,0.0
+hen_b1,Henglein b=1 CO_max frozen,vdw,gas,4.079980843476195e-15,0.4584365472134255
+hen_b1,Henglein b=1 CO_max frozen,vdw,mean,4.005674031819788e-15,-1.371166681376923
+hen_b1,Henglein b=1 H2(0) frozen,vdw,ambient,2.3525004031793838e-15,0.0
+hen_b1,Henglein b=1 H2(0) frozen,vdw,gas,1.031198228029126e-15,-56.16586391928049
+hen_b1,Henglein b=1 H2(0) frozen,vdw,mean,1.6016218106132929e-15,-31.918319399702767
+hen_b1,Henglein b=1 CO_max/H2(0) frozen,vdw,ambient,1.7264022866559188,0.0
+hen_b1,Henglein b=1 CO_max/H2(0) frozen,vdw,gas,3.9565436911912113,129.17854788382655
+hen_b1,Henglein b=1 CO_max/H2(0) frozen,vdw,mean,2.501011165854401,44.86838816107672
+hen_b1,Henglein b=1 y peak CO frozen,vdw,ambient,0.2404696389138891,0.0
+hen_b1,Henglein b=1 y peak CO frozen,vdw,gas,0.22789840862489316,-5.227782744539167
+hen_b1,Henglein b=1 y peak CO frozen,vdw,mean,0.2324964149615446,-3.315688412207274
+hen_b1,Henglein b=1 y(H2/2) frozen,vdw,ambient,0.13189141204085186,0.0
+hen_b1,Henglein b=1 y(H2/2) frozen,vdw,gas,0.11964588696533528,-9.284550742184539
+hen_b1,Henglein b=1 y(H2/2) frozen,vdw,mean,0.12211895652089859,-7.409470691637122
+window,window centre beta frozen,vdw,ambient,0.9827242806423795,0.0
+window,window centre beta frozen,vdw,gas,0.6913720380289943,-29.647404501182805
+window,window centre beta frozen,vdw,mean,0.8127937248484148,-17.291783579712284
+hen_b1,Henglein b=1 CO_max rebound,vdw,ambient,2.296591331821769e-15,0.0
+hen_b1,Henglein b=1 CO_max rebound,vdw,gas,2.204837151934317e-15,-3.995233223085781
+hen_b1,Henglein b=1 CO_max rebound,vdw,mean,2.1869835541904075e-15,-4.772628726435846
+hen_b1,Henglein b=1 H2(0) rebound,vdw,ambient,9.013194246742296e-16,0.0
+hen_b1,Henglein b=1 H2(0) rebound,vdw,gas,6.410033246666565e-16,-28.881669792222773
+hen_b1,Henglein b=1 H2(0) rebound,vdw,mean,7.271060275818225e-16,-19.328707705969418
+hen_b1,Henglein b=1 CO_max/H2(0) rebound,vdw,ambient,2.5480326607316184,0.0
+hen_b1,Henglein b=1 CO_max/H2(0) rebound,vdw,gas,3.4396657038883647,34.99299898694122
+hen_b1,Henglein b=1 CO_max/H2(0) rebound,vdw,mean,3.00779180921355,18.043691337532564
+hen_b1,Henglein b=1 y peak CO rebound,vdw,ambient,0.16907668502552226,0.0
+hen_b1,Henglein b=1 y peak CO rebound,vdw,gas,0.13982430920575123,-17.301247546552833
+hen_b1,Henglein b=1 y peak CO rebound,vdw,mean,0.14893715026365215,-11.911479550731684
+hen_b1,Henglein b=1 y(H2/2) rebound,vdw,ambient,0.057832963360647485,0.0
+hen_b1,Henglein b=1 y(H2/2) rebound,vdw,gas,0.044187791194865864,-23.594108572113214
+hen_b1,Henglein b=1 y(H2/2) rebound,vdw,mean,0.04760756207949211,-17.68092224046963
+window,window centre beta rebound,vdw,ambient,0.6659329959510807,0.0
+window,window centre beta rebound,vdw,gas,0.5770670573343935,-13.34457658007613
+window,window centre beta rebound,vdw,mean,0.6278660018639627,-5.716339979933116
+at_beta_cal,CO_max frozen,ideal,gas,3.175266824411219e-15,-16.60398820525438
+at_beta_cal,H2(0) frozen,ideal,gas,1.9211216607729646e-15,-14.678244095238624
+at_beta_cal,Tmax(y=0.2) frozen,ideal,gas,5415.763679273067,-6.55959237709447
+at_beta_cal,CO_max frozen,ideal,mean,3.304570298183874e-15,-13.207929032858534
+at_beta_cal,H2(0) frozen,ideal,mean,1.9432477123696153e-15,-13.695571518059936
+at_beta_cal,Tmax(y=0.2) frozen,ideal,mean,5520.161582317856,-4.758372236560016
+at_beta_cal,CO_max frozen,vdw,gas,3.423929402071991e-15,-14.875245355234357
+at_beta_cal,H2(0) frozen,vdw,gas,2.097935367246333e-15,-12.1028161057391
+at_beta_cal,Tmax(y=0.2) frozen,vdw,gas,5066.595039982685,-6.696796345221411
+at_beta_cal,CO_max frozen,vdw,mean,3.592293694722365e-15,-10.689420409740558
+at_beta_cal,H2(0) frozen,vdw,mean,2.1124430332940693e-15,-11.494988519444982
+at_beta_cal,Tmax(y=0.2) frozen,vdw,mean,5179.864295146897,-4.610901518614607
+at_beta_cal,CO_max frozen,vdw,gas,3.025371493142334e-15,-17.21636431778607
+at_beta_cal,H2(0) frozen,vdw,gas,1.7790652649598935e-15,-17.31800989816643
+at_beta_cal,Tmax(y=0.2) frozen,vdw,gas,5191.675681655982,-6.829998475833232
+at_beta_cal,CO_max frozen,vdw,mean,3.208339025951573e-15,-12.209799797664523
+at_beta_cal,H2(0) frozen,vdw,mean,1.8866590540116412e-15,-12.317592669742872
+at_beta_cal,Tmax(y=0.2) frozen,vdw,mean,5300.1092665353635,-4.8840453986447985
+at_beta_cal,CO_max rebound,ideal,gas,9.825393697202115e-16,-28.57516122032736
+at_beta_cal,H2(0) rebound,ideal,gas,5.777808338866954e-16,-26.893357822280805
+at_beta_cal,Tmax(y=0.2) rebound,ideal,gas,4673.718842857364,-2.229164956029428
+at_beta_cal,CO_max rebound,ideal,mean,1.1455945403918056e-15,-16.72200842429539
+at_beta_cal,H2(0) rebound,ideal,mean,6.510970220730059e-16,-17.61665630984882
+at_beta_cal,Tmax(y=0.2) rebound,ideal,mean,4649.11712939823,-2.743815098514568
+at_beta_cal,CO_max rebound,vdw,gas,1.205517502593785e-15,-22.986605617034005
+at_beta_cal,H2(0) rebound,vdw,gas,7.089027975662509e-16,-21.194141415954316
+at_beta_cal,Tmax(y=0.2) rebound,vdw,gas,4774.57919309158,-2.0168215487968655
+at_beta_cal,CO_max rebound,vdw,mean,1.3077750092166134e-15,-16.453977372965877
+at_beta_cal,H2(0) rebound,vdw,mean,7.690351742103963e-16,-14.50946816256906
+at_beta_cal,Tmax(y=0.2) rebound,vdw,mean,4809.874431377777,-1.2924981075859376
+at_beta_cal,CO_max rebound,vdw,gas,7.622037059938348e-16,-20.8469069703072
+at_beta_cal,H2(0) rebound,vdw,gas,4.482127703097051e-16,-24.231940478075398
+at_beta_cal,Tmax(y=0.2) rebound,vdw,gas,4405.337170808874,-1.056051158777127
+at_beta_cal,CO_max rebound,vdw,mean,8.133116518775744e-16,-15.5394649265593
+at_beta_cal,H2(0) rebound,vdw,mean,4.840136851136191e-16,-18.179980285312514
+at_beta_cal,Tmax(y=0.2) rebound,vdw,mean,4307.805862733593,-3.246606020403364
+merouani,Merouani 140 kHz first collapse: Tmax,ideal,ambient,7195.933254277289,0.0
+merouani,Merouani 140 kHz first collapse: Tmax,ideal,gas,7583.855859997497,5.39085886447912
+merouani,Merouani 140 kHz first collapse: Tmax,ideal,mean,7320.6198532399685,1.7327370134869513
+merouani,Merouani 140 kHz first collapse: vapour,ideal,ambient,0.14980296436525378,0.0
+merouani,Merouani 140 kHz first collapse: vapour,ideal,gas,0.07246225296829426,-51.628291686127945
+merouani,Merouani 140 kHz first collapse: vapour,ideal,mean,0.10294796554981925,-31.277751420987478
+merouani,Merouani 140 kHz first collapse: Pmax,ideal,ambient,7525.670324335492,0.0
+merouani,Merouani 140 kHz first collapse: Pmax,ideal,gas,8687.966924540124,15.44442621205655
+merouani,Merouani 140 kHz first collapse: Pmax,ideal,mean,8334.517252597958,10.747838975179747
+merouani,Merouani 140 kHz first collapse: Rmin,ideal,ambient,0.8508026538504632,0.0
+merouani,Merouani 140 kHz first collapse: Rmin,ideal,gas,0.801739231212915,-5.766721861468415
+merouani,Merouani 140 kHz first collapse: Rmin,ideal,mean,0.8124005134175096,-4.513636653477471
+merouani,Merouani 140 kHz first collapse: Tmax,vdw,ambient,7095.242746102557,0.0
+merouani,Merouani 140 kHz first collapse: Tmax,vdw,gas,7457.73036014427,5.108882486660926
+merouani,Merouani 140 kHz first collapse: Tmax,vdw,mean,7207.640334975899,1.5841260531231693
+merouani,Merouani 140 kHz first collapse: vapour,vdw,ambient,0.15004462401467283,0.0
+merouani,Merouani 140 kHz first collapse: vapour,vdw,gas,0.07385951464026301,-50.77496769691642
+merouani,Merouani 140 kHz first collapse: vapour,vdw,mean,0.10407245200591114,-30.63899977133875
+merouani,Merouani 140 kHz first collapse: Pmax,vdw,ambient,6989.579682566711,0.0
+merouani,Merouani 140 kHz first collapse: Pmax,vdw,gas,7961.522902014809,13.905603249252628
+merouani,Merouani 140 kHz first collapse: Pmax,vdw,mean,7661.370993618184,9.61132631089454
+merouani,Merouani 140 kHz first collapse: Rmin,vdw,ambient,0.9626560431389769,0.0
+merouani,Merouani 140 kHz first collapse: Rmin,vdw,gas,0.9187883103656866,-4.556947737038941
+merouani,Merouani 140 kHz first collapse: Rmin,vdw,mean,0.929466179155108,-3.447738599930794
+floor,floor point: W,ideal,ambient,5.547985190021577e-09,0.0
+floor,floor point: W,ideal,gas,7.233971598463723e-09,30.38916562853313
+floor,floor point: W,ideal,mean,6.7662310600164144e-09,21.958347549051393
+floor,floor point: CO per cycle frozen,ideal,ambient,1.6753528357197251e-15,0.0
+floor,floor point: CO per cycle frozen,ideal,gas,2.161947344569882e-15,29.04430030949974
+floor,floor point: CO per cycle frozen,ideal,mean,1.9203445637841286e-15,14.623291454850818
+floor,floor point: E_floor frozen,ideal,ambient,20.90162601183173,0.0
+floor,floor point: E_floor frozen,ideal,gas,21.11945718970863,1.0421733589223825
+floor,floor point: E_floor frozen,ideal,mean,22.23917789427071,6.399271911581583
+floor,floor point: CO per cycle rebound,ideal,ambient,9.069353954186239e-17,0.0
+floor,floor point: CO per cycle rebound,ideal,gas,1.495117259310622e-16,64.85377755275555
+floor,floor point: CO per cycle rebound,ideal,mean,1.2569131008996393e-16,38.58904473779772
+floor,floor point: E_floor rebound,ideal,ambient,386.1090722334418,0.0
+floor,floor point: E_floor rebound,ideal,gas,305.38845101086366,-20.906170568759485
+floor,floor point: E_floor rebound,ideal,mean,339.77595063432267,-12.000008528964601
+floor,floor point: Tmax,ideal,ambient,4375.170248086295,0.0
+floor,floor point: Tmax,ideal,gas,4559.815705438807,4.220303368383793
+floor,floor point: Tmax,ideal,mean,4451.5686057948915,1.7461802256040881
+floor,floor point: W,vdw,ambient,5.765151441449769e-09,0.0
+floor,floor point: W,vdw,gas,7.3631129259915814e-09,27.7175977209017
+floor,floor point: W,vdw,mean,6.9189139756856815e-09,20.01270124390304
+floor,floor point: CO per cycle frozen,vdw,ambient,1.8414516200542816e-15,0.0
+floor,floor point: CO per cycle frozen,vdw,gas,2.3437364345407614e-15,27.276568605786867
+floor,floor point: CO per cycle frozen,vdw,mean,2.0991622343767655e-15,13.994970680516028
+floor,floor point: E_floor frozen,vdw,ambient,19.760661170010028,0.0
+floor,floor point: E_floor frozen,vdw,gas,19.82913431479512,0.3465124177576051
+floor,floor point: E_floor frozen,vdw,mean,20.80381538958324,5.278943910826039
+floor,floor point: CO per cycle rebound,vdw,ambient,6.731254163249188e-17,0.0
+floor,floor point: CO per cycle rebound,vdw,gas,9.206565530114068e-17,36.77340517580519
+floor,floor point: CO per cycle rebound,vdw,mean,8.155896996309869e-17,21.164597243093898
+floor,floor point: E_floor rebound,vdw,ambient,540.5872463341067,0.0
+floor,floor point: E_floor rebound,vdw,gas,504.79480547847646,-6.62102946348625
+floor,floor point: E_floor rebound,vdw,mean,535.4479539959618,-0.9506869377692517
+floor,floor point: Tmax,vdw,ambient,4359.496706359074,0.0
+floor,floor point: Tmax,vdw,gas,4522.364091715015,3.73592174340609
+floor,floor point: Tmax,vdw,mean,4424.462689893727,1.4902175161616515

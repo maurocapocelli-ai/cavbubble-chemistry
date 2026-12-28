@@ -1,0 +1,30 @@
+Henglein CO              W=1.50e-08 J  Rmax=28.7 um  Tmax=5726 K
+Henglein H2              W=1.42e-08 J  Rmax=29.8 um  Tmax=7786 K
+MH 140 kHz               W=3.00e-08 J  Rmax=57.9 um  Tmax=4275 K
+MH 355 kHz               W=3.65e-09 J  Rmax=20.5 um  Tmax=5616 K
+Kerboua 20 kHz           W=2.69e-07 J  Rmax=79.2 um  Tmax=4171 K
+Reference 26.5 kHz       W=1.16e-08 J  Rmax=31.2 um  Tmax=5123 K
+curve f=20 PA=2          W=3.41e-06 J  Rmax=143.7 um  Tmax=4137 K
+curve f=26.5 PA=2        W=1.51e-06 J  Rmax=109.5 um  Tmax=5056 K
+curve f=30 PA=2          W=1.07e-06 J  Rmax=97.3 um  Tmax=5518 K
+curve f=40 PA=2          W=4.74e-07 J  Rmax=74.1 um  Tmax=5362 K
+curve f=50 PA=2          W=2.52e-07 J  Rmax=60.3 um  Tmax=4217 K
+curve f=60 PA=2          W=1.63e-07 J  Rmax=51.8 um  Tmax=4377 K
+curve f=80 PA=2          W=7.89e-08 J  Rmax=40.7 um  Tmax=5190 K
+curve f=100 PA=2         W=5.15e-08 J  Rmax=34.9 um  Tmax=5620 K
+curve f=150 PA=2         W=2.50e-08 J  Rmax=27.7 um  Tmax=5690 K
+curve f=200 PA=2         W=9.80e-09 J  Rmax=22.5 um  Tmax=5378 K
+curve f=250 PA=2         W=9.35e-09 J  Rmax=21.2 um  Tmax=5156 K
+curve f=300 PA=2         W=8.64e-09 J  Rmax=22.8 um  Tmax=4967 K
+curve f=20 PA=3.2        W=3.45e-05 J  Rmax=470.3 um  Tmax=3639 K
+curve f=26.5 PA=3.2      W=8.32e-06 J  Rmax=349.6 um  Tmax=3579 K
+curve f=30 PA=3.2        W=6.56e-06 J  Rmax=305.8 um  Tmax=3563 K
+curve f=40 PA=3.2        W=3.12e-06 J  Rmax=221.6 um  Tmax=3551 K
+curve f=50 PA=3.2        W=2.46e-06 J  Rmax=169.8 um  Tmax=3575 K
+curve f=60 PA=3.2        W=1.65e-06 J  Rmax=141.2 um  Tmax=3625 K
+curve f=80 PA=3.2        W=7.48e-07 J  Rmax=103.4 um  Tmax=3796 K
+curve f=100 PA=3.2       W=4.01e-07 J  Rmax=79.2 um  Tmax=4084 K
+curve f=150 PA=3.2       W=1.28e-07 J  Rmax=49.3 um  Tmax=5136 K
+curve f=200 PA=3.2       W=5.44e-08 J  Rmax=37.8 um  Tmax=5679 K
+curve f=250 PA=3.2       W=2.72e-08 J  Rmax=31.5 um  Tmax=5630 K
+curve f=300 PA=3.2       W=1.53e-08 J  Rmax=27.4 um  Tmax=5345 K

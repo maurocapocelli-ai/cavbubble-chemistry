@@ -1,0 +1,6 @@
+ideal ambient 1.0556 True 12 
+ideal gas 0.7181 True 12 
+ideal mean 0.8449 True 6 
+vdw ambient 0.9827 True 11 
+vdw gas 0.6914 True 17 
+vdw mean 0.8128 True 22 

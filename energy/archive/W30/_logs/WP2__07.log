@@ -1,0 +1,13 @@
+task6_gases_raw.jsonl: 6 casi, 0 in cache, 6 da fare
+  [1/6] t6g_Ar_y0.2_b1 wall 10s ok=True t_tot=10s
+  [2/6] t6g_Ar_y0.2_b0.1 wall 11s ok=True t_tot=11s
+  [3/6] t6g_N2_y0.2_b1 wall 11s ok=True t_tot=11s
+  [4/6] t6g_N2_y0.2_b0.1 wall 17s ok=True t_tot=27s
+  [5/6] t6g_CO2rich_y0.9_b1 wall 18s ok=True t_tot=29s
+  [6/6] t6g_CO2rich_y0.9_b0.1 wall 18s ok=True t_tot=29s
+{'gas': 'Ar_y0.2', 'beta': 1.0, 'Tmin_K': np.float64(210.533), 't_over_per': np.float64(0.571), 'R_at_Tmin_um': np.float64(5.581), 't_Rmin_over_per': np.float64(0.516), 'Rmin_um': np.float64(0.498), 'Tcollapse_K': np.float64(5121.703), 't_Rmax_over_per': np.float64(0.424), 'Rmax_um': np.float64(31.175), 'T_at_Rmax_K': np.float64(300.207), 'Tmin_before_collapse_K': 295.756}
+{'gas': 'Ar_y0.2', 'beta': 0.1, 'Tmin_K': np.float64(217.526), 't_over_per': np.float64(0.635), 'R_at_Tmin_um': np.float64(6.088), 't_Rmin_over_per': np.float64(0.587), 'Rmin_um': np.float64(0.893), 'Tcollapse_K': np.float64(2084.86), 't_Rmax_over_per': np.float64(0.42), 'Rmax_um': np.float64(30.303), 'T_at_Rmax_K': np.float64(300.81), 'Tmin_before_collapse_K': 227.294}
+{'gas': 'N2_y0.2', 'beta': 1.0, 'Tmin_K': np.float64(227.791), 't_over_per': np.float64(0.569), 'R_at_Tmin_um': np.float64(5.562), 't_Rmin_over_per': np.float64(0.516), 'Rmin_um': np.float64(0.371), 'Tcollapse_K': np.float64(3401.703), 't_Rmax_over_per': np.float64(0.422), 'Rmax_um': np.float64(31.19), 'T_at_Rmax_K': np.float64(300.184), 'Tmin_before_collapse_K': 296.535}
+{'gas': 'N2_y0.2', 'beta': 0.1, 'Tmin_K': np.float64(228.702), 't_over_per': np.float64(0.634), 'R_at_Tmin_um': np.float64(6.081), 't_Rmin_over_per': np.float64(0.587), 'Rmin_um': np.float64(0.792), 'Tcollapse_K': np.float64(1827.617), 't_Rmax_over_per': np.float64(0.42), 'Rmax_um': np.float64(30.318), 'T_at_Rmax_K': np.float64(300.782), 'Tmin_before_collapse_K': 230.229}
+{'gas': 'CO2rich_y0.9', 'beta': 1.0, 'Tmin_K': np.float64(235.141), 't_over_per': np.float64(0.57), 'R_at_Tmin_um': np.float64(6.28), 't_Rmin_over_per': np.float64(0.515), 'Rmin_um': np.float64(0.316), 'Tcollapse_K': np.float64(2375.055), 't_Rmax_over_per': np.float64(0.424), 'Rmax_um': np.float64(31.114), 'T_at_Rmax_K': np.float64(300.256), 'Tmin_before_collapse_K': 295.101}
+{'gas': 'CO2rich_y0.9', 'beta': 0.1, 'Tmin_K': np.float64(231.993), 't_over_per': np.float64(0.518), 'R_at_Tmin_um': np.float64(11.409), 't_Rmin_over_per': np.float64(0.588), 'Rmin_um': np.float64(0.843), 'Tcollapse_K': np.float64(1530.543), 't_Rmax_over_per': np.float64(0.419), 'Rmax_um': np.float64(30.072), 'T_at_Rmax_K': np.float64(300.824), 'Tmin_before_collapse_K': 231.993}

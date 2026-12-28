@@ -1,0 +1,7 @@
+Scarto relativo massimo WP1 contro WP10(liq=km) su Tmax, Pmax, Rmin, Mach: ref (6 run) e Henglein (18 run): 0.000e+00
+| eos | trattamento | y(CO max) KM | y(CO max) Gilmore | odds y/(1-y) KM | odds G | variazione di S implicito (odds) | y(H2/2) KM -> G | rapporto CO_max/H2(0) KM -> G |
+|---|---|---|---|---|---|---|---|---|
+| ideal | frozen | 0.229 | 0.243 | 0.2978 | 0.3213 | +7.9% | 0.116 -> 0.123 (+5.6%) | 1.55 -> 1.76 (+13.3%) |
+| ideal | rebound | 0.214 | 0.232 | 0.2723 | 0.3013 | +10.6% | 0.054 -> 0.056 (+4.7%) | 2.81 -> 2.94 (+4.4%) |
+| vdw | frozen | 0.241 | 0.265 | 0.3169 | 0.3597 | +13.5% | 0.132 -> 0.144 (+9.4%) | 1.72 -> 2.02 (+17.0%) |
+| vdw | rebound | 0.168 | 0.180 | 0.2026 | 0.2198 | +8.5% | 0.058 -> 0.061 (+5.1%) | 2.49 -> 2.6 (+4.5%) |

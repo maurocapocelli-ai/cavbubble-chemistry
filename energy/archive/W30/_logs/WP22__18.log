@@ -1,0 +1,14 @@
+100/1.5/7: beta=1 floor 22.8, Tc 3841 K; alpha_eq(floor) 0.109; alpha_eq(Tc) 0.117
+150/1.5/3: beta=1 floor 21.6, Tc 4382 K; alpha_eq(floor) 0.186; alpha_eq(Tc) 0.183
+150/1.5/6: beta=1 floor 19.9, Tc 4139 K; alpha_eq(floor) 0.123; alpha_eq(Tc) 0.109
+150/2/7: beta=1 floor 22.6, Tc 4117 K; alpha_eq(floor) 0.149; alpha_eq(Tc) 0.101
+200/1.5/5: beta=1 floor 19.5, Tc 3778 K; alpha_eq(floor) 0.123; alpha_eq(Tc) 0.113
+200/1.5/8: beta=1 floor 21.8, Tc 3704 K; alpha_eq(floor) 0.097; alpha_eq(Tc) 0.087
+300/2/3: beta=1 floor 22.1, Tc 4573 K; alpha_eq(floor) 0.246; alpha_eq(Tc) 0.159
+300/2/5: beta=1 floor 21.6, Tc 4380 K; alpha_eq(floor) 0.147; alpha_eq(Tc) 0.138
+300/2/6: beta=1 floor 20.0, Tc 3565 K; alpha_eq(floor) 0.118; alpha_eq(Tc) 0.103
+500/2/2: beta=1 floor 22.0, Tc 4187 K; alpha_eq(floor) 0.215; alpha_eq(Tc) 0.203
+500/2/3: beta=1 floor 20.1, Tc 4455 K; alpha_eq(floor) 0.263; alpha_eq(Tc) 0.265
+500/2.5/3: beta=1 floor 22.3, Tc 4712 K; alpha_eq(floor) 0.209; alpha_eq(Tc) 0.194
+alpha_eq(floor): n 12, mediana 0.148, intervallo 0.097-0.263
+alpha_eq(Tc): n 12, mediana 0.127, intervallo 0.087-0.265

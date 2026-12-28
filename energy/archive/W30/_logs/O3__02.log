@@ -1,0 +1,12 @@
+Ar 20 20 0.48 n=4 frozen 6.5e-14 replay 2.53e-14 strongest 6.31e-14 | Kerboua 2.36e-17 | ratio 2.75e+03 / 1.07e+03 | Tmax 3925
+Ar 210 5 0.48 n=10 frozen 8.81e-22 replay 3.33e-24 strongest 8.78e-22 | Kerboua 4.8e-18 | ratio 0.000184 / 6.94e-07 | Tmax 2016
+Ar 326 3 0.48 n=16 frozen 1.57e-25 replay 8.66e-29 strongest 5.34e-26 | Kerboua 1.53e-26 | ratio 10.2 / 0.00566 | Tmax 1626
+Ar 488 2.7 0.48 n=24 frozen 3.3e-22 replay 1.74e-25 strongest 1.77e-23 | Kerboua 2.75e-23 | ratio 12 / 0.00632 | Tmax 1898
+Ar 20 20 0.333 n=3 frozen 9.44e-23 replay 1.19e-23 strongest 9.44e-23 | Kerboua 1.16e-21 | ratio 0.0813 / 0.0103 | Tmax 1658
+Ar 20 20 0.403 n=3 frozen 1.22e-15 replay 1.02e-16 strongest 1.22e-15 | Kerboua 4.59e-17 | ratio 26.6 / 2.23 | Tmax 2808
+N2 20 20 0.48 n=3 frozen 4.78e-15 replay 2.58e-16 strongest 4.78e-15 | Kerboua nan | ratio nan / nan | Tmax 2702
+N2 210 5 0.48 n=4 frozen 3.82e-27 replay 1.99e-30 strongest 1.98e-27 | Kerboua nan | ratio nan / nan | Tmax 1351
+N2 326 3 0.48 n=9 frozen 7.47e-32 replay 5.79e-36 strongest 2.79e-32 | Kerboua nan | ratio nan / nan | Tmax 1141
+N2 488 2.7 0.48 n=23 frozen 1.98e-27 replay 1.75e-31 strongest 3.76e-28 | Kerboua nan | ratio nan / nan | Tmax 1353
+N2 20 20 0.333 n=2 frozen 4.67e-28 replay 2.13e-29 strongest 4.67e-28 | Kerboua nan | ratio nan / nan | Tmax 1224
+N2 20 20 0.403 n=3 frozen 1.39e-18 replay 5.44e-20 strongest 1.39e-18 | Kerboua nan | ratio nan / nan | Tmax 1973

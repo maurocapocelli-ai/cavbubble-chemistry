@@ -1,0 +1,26 @@
+{
+ "05 thermolysis_scan.py gri30 gri30_highT aramco3_C0C1 usc2": {
+  "rc": 0,
+  "minutes": 0.53
+ },
+ "06 thermolysis_sensitivity.py gri30 gri30_highT aramco3_C0C1": {
+  "rc": 0,
+  "minutes": 12.99
+ },
+ "07 kdec_curve.py": {
+  "rc": 0,
+  "minutes": 0.05
+ },
+ "08 run_henglein_coupled.py gri30 gri30_highT aramco3_C0C1": {
+  "rc": 0,
+  "minutes": 10.65
+ },
+ "09 usc2_y0.py": {
+  "rc": 0,
+  "minutes": 1.08
+ },
+ "10 make_tables.py": {
+  "rc": 0,
+  "minutes": 0.01
+ }
+}

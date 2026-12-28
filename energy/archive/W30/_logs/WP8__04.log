@@ -1,0 +1,45 @@
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp8_gas_vdw\data\fig8_summary.csv
+| vdwP | 1.699e-17 | 9.198e-18 | 1.254e-17 | 2.385e-18 | 1.752e-18 | 2.034e-18 | 1.85 | 1.4 | 0.7 | 1.2 |
+
+### Flag del collasso scelto (finestra R <= 4 Rmin): n*b max, rho max (kg/m3), Mach max (flag WP1: NONFIS = Mach>1 o rho>1000 o n*b>=1; DENSE = n*b>0.5)
+
+| caso | ideal n*b | ideal rho | ideal Mach | flag ideal | vdW n*b | vdW rho | vdW Mach | flag vdW | Tmax ideal (K) | Tmax vdW (K) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ar y=0.0001 | 0.86 | 935 | 0.49 | ok | 0.44 | 478 | 0.44 | ok | 6386 | 6202 |
+| Ar y=0.001 | 0.86 | 938 | 0.49 | ok | 0.44 | 478 | 0.44 | ok | 6381 | 6196 |
+| Ar y=0.003 | 0.87 | 944 | 0.49 | ok | 0.44 | 480 | 0.44 | ok | 6369 | 6183 |
+| Ar y=0.01 | 0.89 | 965 | 0.49 | ok | 0.45 | 485 | 0.44 | ok | 6327 | 6139 |
+| Ar y=0.03 | 0.95 | 1028 | 0.50 | NONFIS | 0.46 | 501 | 0.45 | ok | 6206 | 6011 |
+| Ar y=0.05 | 1.01 | 1096 | 0.51 | NONFIS | 0.48 | 516 | 0.46 | ok | 6082 | 5880 |
+| Ar y=0.1 | 1.19 | 1290 | 0.54 | NONFIS | 0.51 | 555 | 0.48 | DENSE | 5764 | 5547 |
+| Ar y=0.2 | 1.66 | 1793 | 0.61 | NONFIS | 0.58 | 630 | 0.52 | DENSE | 5123 | 4879 |
+| Ar y=0.3 | 2.29 | 2466 | 0.67 | NONFIS | 0.65 | 695 | 0.55 | DENSE | 4516 | 4257 |
+| Ar y=0.4 | 3.12 | 3308 | 0.73 | NONFIS | 0.70 | 743 | 0.58 | DENSE | 3977 | 3714 |
+| Ar y=0.5 | 4.10 | 4275 | 0.79 | NONFIS | 0.74 | 776 | 0.61 | DENSE | 3519 | 3263 |
+| Ar y=0.6 | 5.17 | 5287 | 0.84 | NONFIS | 0.78 | 794 | 0.62 | DENSE | 3143 | 2900 |
+| Ar y=0.7 | 6.24 | 6239 | 0.87 | NONFIS | 0.80 | 800 | 0.63 | DENSE | 2840 | 2613 |
+| Ar y=0.8 | 7.21 | 7028 | 0.89 | NONFIS | 0.82 | 796 | 0.63 | DENSE | 2599 | 2389 |
+| Ar y=0.9 | 7.98 | 7574 | 0.90 | NONFIS | 0.83 | 786 | 0.63 | DENSE | 2407 | 2215 |
+| Ar y=0.95 | 8.28 | 7741 | 0.89 | NONFIS | 0.83 | 779 | 0.62 | DENSE | 2326 | 2143 |
+| Ar y=0.99 | 8.46 | 7822 | 0.89 | NONFIS | 0.84 | 773 | 0.62 | DENSE | 2268 | 2092 |
+| N2 y=0.0001 | 3.28 | 2281 | 0.71 | NONFIS | 0.71 | 492 | 0.56 | DENSE | 3719 | 3468 |
+| N2 y=0.001 | 3.28 | 2285 | 0.71 | NONFIS | 0.71 | 492 | 0.56 | DENSE | 3718 | 3467 |
+| N2 y=0.003 | 3.29 | 2295 | 0.71 | NONFIS | 0.71 | 493 | 0.56 | DENSE | 3716 | 3464 |
+| N2 y=0.01 | 3.33 | 2327 | 0.71 | NONFIS | 0.71 | 496 | 0.56 | DENSE | 3706 | 3453 |
+| N2 y=0.03 | 3.43 | 2423 | 0.72 | NONFIS | 0.71 | 504 | 0.56 | DENSE | 3678 | 3423 |
+| N2 y=0.05 | 3.54 | 2522 | 0.73 | NONFIS | 0.72 | 512 | 0.57 | DENSE | 3649 | 3391 |
+| N2 y=0.1 | 3.83 | 2790 | 0.75 | NONFIS | 0.73 | 532 | 0.58 | DENSE | 3572 | 3309 |
+| N2 y=0.2 | 4.49 | 3403 | 0.80 | NONFIS | 0.75 | 572 | 0.60 | DENSE | 3403 | 3135 |
+| N2 y=0.3 | 5.21 | 4113 | 0.84 | NONFIS | 0.77 | 611 | 0.62 | DENSE | 3224 | 2956 |
+| N2 y=0.4 | 5.98 | 4893 | 0.87 | NONFIS | 0.79 | 647 | 0.63 | DENSE | 3044 | 2783 |
+| N2 y=0.5 | 6.74 | 5692 | 0.90 | NONFIS | 0.81 | 680 | 0.64 | DENSE | 2873 | 2621 |
+| N2 y=0.6 | 7.43 | 6448 | 0.92 | NONFIS | 0.82 | 709 | 0.64 | DENSE | 2715 | 2476 |
+| N2 y=0.7 | 7.99 | 7091 | 0.92 | NONFIS | 0.83 | 733 | 0.64 | DENSE | 2575 | 2351 |
+| N2 y=0.8 | 8.37 | 7560 | 0.92 | NONFIS | 0.83 | 751 | 0.64 | DENSE | 2452 | 2244 |
+| N2 y=0.9 | 8.54 | 7813 | 0.91 | NONFIS | 0.84 | 764 | 0.63 | DENSE | 2345 | 2154 |
+| N2 y=0.95 | 8.54 | 7853 | 0.90 | NONFIS | 0.84 | 769 | 0.63 | DENSE | 2298 | 2115 |
+| N2 y=0.99 | 8.51 | 7843 | 0.89 | NONFIS | 0.84 | 771 | 0.62 | DENSE | 2263 | 2087 |
+| CO2rich y=0.9 | 8.27 | 7711 | 0.90 | NONFIS | 0.83 | 776 | 0.63 | DENSE | 2376 | 2184 |
+
+### Verifica
+Scarto relativo massimo, ideale (questo run) contro wp7_fig8_data.csv (dati del manoscritto), su 120 valori (Ar e N2, CO e H2, frozen e rebound): 0.00e+00

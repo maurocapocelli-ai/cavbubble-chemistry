@@ -1,0 +1,11 @@
+authier.jsonl: 84 job, 0 gia' fatti, 84 da fare
+  [04:45:01] 10 fatti, 70 in coda, 4 in corso (0.3 min) 
+  [04:45:13] 20 fatti, 60 in coda, 4 in corso (0.5 min) 
+  [04:45:26] 30 fatti, 50 in coda, 4 in corso (0.7 min) 
+  [04:45:35] 40 fatti, 40 in coda, 4 in corso (0.9 min) 
+  [04:45:41] 50 fatti, 30 in coda, 4 in corso (1.0 min) 
+  [04:45:51] 60 fatti, 20 in coda, 4 in corso (1.2 min) 
+  [04:46:03] 70 fatti, 10 in coda, 4 in corso (1.4 min) 
+  [04:46:05] 71 fatti, 9 in coda, 4 in corso (1.4 min) worker rc 0, no output
+  [04:46:15] 80 fatti, 1 in coda, 3 in corso (1.6 min) 
+  [04:46:15] 81 fatti, 0 in coda, 3 in corso (1.6 min) worker rc 0, no output

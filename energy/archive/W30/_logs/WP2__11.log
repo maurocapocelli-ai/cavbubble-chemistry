@@ -1,0 +1,32 @@
+task1_raw.jsonl: 543 casi, 535 in cache, 8 da fare
+  [1/8] t1_b0.4_y0 wall 24s ok=True t_tot=24s
+  [2/8] t1_b0.4_y0.05 wall 29s ok=True t_tot=29s
+  [3/8] t1_b0.4_y0.075 wall 28s ok=True t_tot=29s
+  [4/8] t1_b0.4_y0.1 wall 37s ok=True t_tot=61s
+  [5/8] t1_b0.4_y0.125 wall 37s ok=True t_tot=65s
+  [6/8] t1_b0.4_y0.15 wall 37s ok=True t_tot=66s
+  [7/8] t1_b0.4_y0.175 wall 22s ok=True t_tot=84s
+  [8/8] t1_b0.4_y0.2 wall 24s ok=True t_tot=89s
+task1_raw.jsonl casi 543 falliti 0
+task2_beta5C_raw.jsonl: 80 casi, 80 in cache, 0 da fare
+task2_beta5C_raw.jsonl casi 80 falliti 0
+task2_raw.jsonl: 168 casi, 168 in cache, 0 da fare
+task2_raw.jsonl casi 168 falliti 0
+task4_raw.jsonl: 83 casi, 83 in cache, 0 da fare
+task4_raw.jsonl casi 83 falliti 0
+task5_convergence_raw.jsonl: 12 casi, 12 in cache, 0 da fare
+task5_convergence_raw.jsonl casi 12 falliti 0
+task5_raw.jsonl: 52 casi, 50 in cache, 4 da fare
+  [1/4] t5_ref_b1_n10 wall 161s ok=True t_tot=161s
+  [2/4] t5_ref_b0.1_n10 wall 105s ok=True t_tot=161s
+  [3/4] t5_au2b_vap_b1000_n6 wall 49s ok=True t_tot=161s
+  [4/4] t5_au2a_vap_b1000_n6 wall 29s ok=True t_tot=161s
+task5_raw.jsonl casi 52 falliti 0
+task6_gases_raw.jsonl: 6 casi, 6 in cache, 6 da fare
+  [1/6] t6g_Ar_y0.2_b1 wall 13s ok=True t_tot=13s
+  [2/6] t6g_Ar_y0.2_b0.1 wall 13s ok=True t_tot=13s
+  [3/6] t6g_N2_y0.2_b1 wall 13s ok=True t_tot=13s
+  [4/6] t6g_N2_y0.2_b0.1 wall 22s ok=True t_tot=35s
+  [5/6] t6g_CO2rich_y0.9_b1 wall 24s ok=True t_tot=37s
+  [6/6] t6g_CO2rich_y0.9_b0.1 wall 21s ok=True t_tot=37s
+task6_gases_raw.jsonl casi 6 falliti 0

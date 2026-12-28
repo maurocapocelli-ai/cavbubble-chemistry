@@ -1,0 +1,18 @@
+log-normal Kerboua: n_ratio_ref range 0.9215913365333852 1.457085961259843 | per mode:
+           min       max
+mode                    
+fz    0.925662  1.457086
+rb    0.921591  1.402541
+W_mean/W20 range: 0.7389117352826803 1.0
+W/n ratio range: 0.6400561253946078 8.497189830197936
+W = 0.000137 J; P_ac = 53.7 W; cap nb = 0.0489 mL-1
+frozen yield 5.49e-12, rate 1.71e+03 /s, nb 0.000214 mL-1, eta 0.44 %
+rebound yield 6.46e-13, rate 1.46e+04 /s, nb 0.00182 mL-1, eta 3.73 %
+coupled yield 5.42e-13, rate 1.74e+04 /s, nb 0.00217 mL-1, eta 4.44 %
+matched E range 2.2e+05 - 3.5e+06 kWh/kg
+measured electric 1.27e+06, acoustic 7.86e+05 kWh/kg
+model/measured(acoustic): 0.28 - 4.45
+eps/W: PF 100, Jiang 64
+nb Merouani 3.6e-4; cap/implied: 23 - 228
+floor (cap) cost kWh/kg: [3446.8067943417745, 29288.16676310893, 34929.37190018546]
+scenario 3500 overprediction: 1.6e+06 - 1.6e+07

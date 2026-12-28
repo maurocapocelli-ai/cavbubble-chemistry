@@ -1,0 +1,94 @@
+== wp10_gilmore: 30 file; mancanti 0; diversi 2
+   data\g_merouani_collapses.csv: righe 209->213, in errore 0->0
+   data\g_sweep_collapses.csv: righe 481->480, in errore 0->0
+== wp11_trasporto_T: 14 file; mancanti 0; diversi 0
+== wp12_mappa_vdw: 34 file; mancanti 0; diversi 5
+   data\cand_ideal.csv: righe 25->21, in errore 0->0
+   data\cand_vdw.csv: righe 31->30, in errore 0->0
+   data\fig10b_vdw_plotted.csv: righe 22->23, in errore 0->0
+   data\h2_map_vdw_vs_ideal.csv: righe 140->141, in errore 0->0
+   data\h2_vdw.csv: righe 137->138, in errore 0->0
+== wp14_B1_meccanismi: 9 file; mancanti 1; diversi 1
+   manca data\floor_mech_co2b.csv
+   data\floor_mech_co2.csv: righe 648->1008, in errore 0->0
+== wp16_B4_gilmore_pavimento: 10 file; mancanti 0; diversi 0
+== wp17_vdw_esteso: 38 file; mancanti 0; diversi 11
+   data\b1_h2_map.csv: righe 646->595, in errore 0->0
+   data\b3_rb_vdw.csv: righe 299->301, in errore 0->0
+   data\b4_new_ideal.csv: righe 38->36, in errore 0->0
+   data\b4_new_vdw.csv: righe 32->30, in errore 0->0
+   data\b4_seed_ideal.csv: righe 25->21, in errore 0->0
+   data\b4_seed_vdw.csv: righe 31->30, in errore 0->0
+   data\b5_s10_cases.csv: righe 862->865, in errore 0->0
+   data\h2_idsel.csv: righe 25->22, in errore 0->0
+   data\h2_new_vdw.csv: righe 506->454, in errore 0->0
+   data\h2_rbsel.csv: righe 55->53, in errore 0->0
+   data\h2_seed_vdw.csv: righe 140->141, in errore 0->0
+== wp18a_fluttuazione: 10 file; mancanti 0; diversi 0
+== wp18b_stabilita_fig9b_10b: 19 file; mancanti 0; diversi 0
+== wp20_eos: 20 file; mancanti 1; diversi 0
+   manca data\b2_check.csv
+== wp22_evaporazione: 25 file; mancanti 1; diversi 5
+   manca data\test_evap22.csv
+   data\aeq_top12.csv: righe 12->14, in errore 0->0
+   data\fig10_cells.csv: righe 178->179, in errore 0->0
+   data\floor_table.csv: righe 456->532, in errore 0->0
+   data\floor_top12.jsonl: righe 300->350, in errore 0->0
+   data\floor_top12b.jsonl: righe 156->182, in errore 0->0
+== wp23_coupled_floor: 73 file; mancanti 3; diversi 2
+   manca data\results_main_resource_failures.jsonl
+   manca data\traj\bench_ideal_500.0_2.0_3.0_0.2.npz
+   manca data\traj\bench_vdw_150.0_1.5_6.0_0.2.npz
+   data\coupled_floor_table_highT.csv: righe 5->6, in errore 0->0
+   data\results_highT.jsonl: righe 5->6, in errore 0->0
+== wp24_equilibrio_aspen: 0 file; mancanti 0; diversi 0
+== wp26_tab5_vdw_c1: 1 file; mancanti 0; diversi 0
+== wp27_hc_esplorativo: 3 file; mancanti 0; diversi 0
+== wp2_calibrazione: 17 file; mancanti 0; diversi 3
+   data\task1_raw.jsonl: righe 547->543, in errore 4->0
+   data\task5_raw.jsonl: righe 53->55, in errore 0->0
+   data\task6_gases_raw.jsonl: righe 6->12, in errore 0->0
+== wp2b_beta_vdw: 11 file; mancanti 2; diversi 0
+   manca data\_base10_beta_table.csv
+   manca data\_base10_windows.csv
+== wp2c_beta_PA_T_vdw: 22 file; mancanti 11; diversi 0
+   manca data\analyze_stdout.txt
+   manca traj\tmp0cbdmrbw.json
+   manca traj\tmp0ispu821.json
+   manca traj\tmp2pp4bxgq.json
+   manca traj\tmp7xvfp3yz.json
+   manca traj\tmp9r3vny0e.json
+   manca traj\tmpev_p6g44.json
+   manca traj\tmphr2ijb81.json
+   manca traj\tmphxzdz9p_.json
+   manca traj\tmpu6ct940h.json
+   manca traj\tmpz8i1l8qf.json
+== wp3_energia: 33 file; mancanti 0; diversi 8
+   data\cap_check_fig10_cases.csv: righe 223->222, in errore 0->0
+   data\fig10_coherent_cases.csv: righe 417->418, in errore 0->0
+   data\floor_all.csv: righe 2092->1990, in errore 0->0
+   data\floor_h2.csv: righe 646->595, in errore 0->0
+   data\floor_refined.csv: righe 214->218, in errore 0->0
+   data\refine.csv: righe 108->109, in errore 0->0
+   data\s10.csv: righe 177->300, in errore 0->0
+   data\table_s10_coherent.csv: righe 3->5, in errore 0->0
+== wp3b_pavimento_vdw: 20 file; mancanti 0; diversi 2
+   data\flip_points.csv: righe 33->35, in errore 0->0
+   data\verify_ideal_vs_wp3.csv: righe 88->86, in errore 0->0
+== wp4_idrodinamica: 56 file; mancanti 0; diversi 2
+   data\figdata_fig12_coherent.csv: righe 16803->16836, in errore 0->0
+   data\figdata_fig12_old.csv: righe 12542->12600, in errore 0->0
+== wp5_meccanismi: 76 file; mancanti 0; diversi 2
+   results\postproc_hen_usc2.csv: righe 36->36, in errore 17->18
+   results\table_henglein_per_y.csv: righe 127->126, in errore 0->0
+== wp8_gas_vdw: 27 file; mancanti 9; diversi 1
+   manca data\err10.txt
+   manca data\err8.txt
+   manca data\err_h.txt
+   manca data\log_fig10b.txt
+   manca data\log_fig7.txt
+   manca data\log_fig8_gielen.txt
+   manca data\log_harada.txt
+   manca data\log_queue.txt
+   manca data\log_queue_done.txt
+   data\harada_runs.csv: righe 240->240, in errore 29->30

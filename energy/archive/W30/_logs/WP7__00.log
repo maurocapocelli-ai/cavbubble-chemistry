@@ -1,0 +1,20 @@
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_fig8_data.csv
+verifica contro i dati originali (CO_old, CO_new, H2_old, H2_new):
+  Ar_y0p0001_f26p5_R4p5_tol1e-08           1.7682e-18 1.7682e-18 (-2.22e-16)  2.0868e-15 2.0868e-15 (0.00e+00)
+  Ar_y0p0005_f26p5_R4p5_tol1e-08           8.8374e-18 8.8374e-18 (0.00e+00)  2.0818e-15 2.0818e-15 (0.00e+00)
+  Ar_y0p001_f26p5_R4p5_tol1e-08            1.7666e-17 1.7666e-17 (0.00e+00)  2.0756e-15 2.0756e-15 (-2.22e-16)
+  Ar_y0p005_f26p5_R4p5_tol1e-08            8.7956e-17 8.7956e-17 (0.00e+00)  2.0263e-15 2.0263e-15 (0.00e+00)
+  Ar_y0p01_f26p5_R4p5_tol1e-08             1.7494e-16 1.7494e-16 (0.00e+00)  1.9652e-15 1.9652e-15 (0.00e+00)
+  Ar_y0p05_f26p5_R4p5_tol1e-08             8.2821e-16 8.2821e-16 (0.00e+00)  1.5066e-15 1.5066e-15 (-1.11e-16)
+  Ar_y0p2_f26p5_R4p5_tol1e-08              2.1322e-15 2.1322e-15 (0.00e+00)  4.4544e-16 4.4544e-16 (0.00e+00)
+  Ar_y0p9_f26p5_R4p5_tol1e-08              6.0159e-17 6.0159e-17 (0.00e+00)  4.2556e-18 4.2556e-18 (-2.22e-16)
+  N2_y0p0001_f26p5_R4p5_tol1e-08           6.4784e-19 6.4784e-19 (-1.11e-16)  3.4257e-16 3.4257e-16 (0.00e+00)
+  N2_y0p0005_f26p5_R4p5_tol1e-08           3.2295e-18 3.2295e-18 (0.00e+00)  3.4093e-16 3.4093e-16 (0.00e+00)
+  N2_y0p001_f26p5_R4p5_tol1e-08            6.4351e-18 6.4351e-18 (-1.11e-16)  3.3890e-16 3.3890e-16 (0.00e+00)
+  N2_y0p005_f26p5_R4p5_tol1e-08            3.1239e-17 3.1239e-17 (0.00e+00)  3.2330e-16 3.2330e-16 (0.00e+00)
+  N2_y0p01_f26p5_R4p5_tol1e-08             6.0257e-17 6.0257e-17 (2.22e-16)  3.0531e-16 3.0531e-16 (0.00e+00)
+  N2_y0p05_f26p5_R4p5_tol1e-08             2.3093e-16 2.3093e-16 (2.22e-16)  2.0337e-16 2.0337e-16 (0.00e+00)
+  N2_y0p2_f26p5_R4p5_tol1e-08              3.8290e-16 3.8290e-16 (-1.11e-16)  6.1233e-17 6.1233e-17 (0.00e+00)
+  N2_y0p9_f26p5_R4p5_tol1e-08              4.5469e-17 4.5469e-17 (2.22e-16)  3.3970e-18 3.3970e-18 (0.00e+00)
+saved C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_fig8_more_points.png
+saved C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_fig8_more_points_linear_x.png

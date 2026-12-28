@@ -1,0 +1,44 @@
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp8_gas_vdw\data\gielen_table.csv
+| f (kHz) | PA (atm) | trattamento | variante | Tc Ar / N2 / CO2 (K) | OH Ar | OH N2 | OH CO2 | N2/Ar | CO2/Ar | n*b max Ar / N2 / CO2 | flag |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 47 | 1.2 | frozen | ideal | 5226 / 2808 / 1712 | 7.35e-16 mol | 1.76e-17 mol | 4.63e-21 mol | 0.024 | 6.29e-06 | 0.19 / 1.10 / 3.57 | N2:NONFIS CO2:NONFIS |
+| 47 | 1.2 | frozen | vdwV | 5226 / 2767 / 1681 | 7.52e-16 mol | 2.03e-17 mol | 5.42e-22 mol | 0.0271 | 7.21e-07 | 0.16 / 0.51 / 0.76 | N2:DENSE CO2:DENSE |
+| 47 | 1.2 | frozen | vdwP | 5226 / 2767 / 1681 | 7.40e-16 mol | 1.64e-17 mol | 1.95e-21 mol | 0.0221 | 2.64e-06 | 0.16 / 0.51 / 0.76 | N2:DENSE CO2:DENSE |
+| 47 | 1.2 | rebound | ideal | 5226 / 2808 / 1712 | 4.98e-17 mol | 8.21e-19 mol | 4.79e-24 mol (2.9 molecules)* | 0.0165 | 9.61e-08* | 0.19 / 1.10 / 3.57 | N2:NONFIS CO2:NONFIS |
+| 47 | 1.2 | rebound | vdwV | 5226 / 2767 / 1681 | 5.08e-17 mol | 3.07e-19 mol | <1 molecule (5.87e-25 mol) | 0.00606 | n.m. | 0.16 / 0.51 / 0.76 | N2:DENSE CO2:DENSE |
+| 47 | 1.2 | rebound | vdwP | 5226 / 2767 / 1681 | 4.29e-17 mol | 6.05e-19 mol | 2.73e-24 mol (1.6 molecules)* | 0.0141 | 6.36e-08* | 0.16 / 0.51 / 0.76 | N2:DENSE CO2:DENSE |
+| 47 | 2 | frozen | ideal | 5045 / 4460 / 1905 | 4.23e-15 mol | 2.09e-15 mol | 2.16e-19 mol | 0.495 | 5.12e-05 | 12.80 / 16.72 / 5.74 | Ar:NONFIS N2:NONFIS CO2:NONFIS |
+| 47 | 2 | frozen | vdwV | 4374 / 2631 / 1775 | 5.37e-15 mol | 1.22e-17 mol | 3.71e-21 mol | 0.00228 | 6.9e-07 | 0.86 / 0.47 / 0.79 | Ar:NONFIS CO2:DENSE |
+| 47 | 2 | frozen | vdwP | 4374 / 2631 / 1775 | 2.89e-15 mol | 9.99e-18 mol | 1.60e-20 mol | 0.00345 | 5.55e-06 | 0.86 / 0.47 / 0.79 | Ar:NONFIS CO2:DENSE |
+| 47 | 2 | rebound | ideal | 5045 / 4460 / 1905 | 5.28e-17 mol | 3.82e-17 mol | 2.06e-22 mol | 0.723 | 3.9e-06 | 12.80 / 16.72 / 5.74 | Ar:NONFIS N2:NONFIS CO2:NONFIS |
+| 47 | 2 | rebound | vdwV | 4374 / 2631 / 1775 | 4.24e-17 mol | 8.89e-20 mol | 4.02e-24 mol (2.4 molecules)* | 0.0021 | 9.48e-08* | 0.86 / 0.47 / 0.79 | Ar:NONFIS CO2:DENSE |
+| 47 | 2 | rebound | vdwP | 4374 / 2631 / 1775 | 4.19e-18 mol | 1.71e-19 mol | 2.16e-23 mol | 0.0407 | 5.15e-06 | 0.86 / 0.47 / 0.79 | Ar:NONFIS CO2:DENSE |
+| 248 | 1.2 | frozen | ideal | 3568 / 2176 / 1432 | 1.56e-16 mol | 4.22e-19 mol | 2.03e-24 mol (1.2 molecules)* | 0.00271 | 1.3e-08* | 0.09 / 0.54 / 1.68 | CO2:NONFIS |
+| 248 | 1.2 | frozen | vdwV | 3556 / 2182 / 1458 | 1.56e-16 mol | 2.95e-19 mol | <1 molecule (1.60e-24 mol) | 0.0019 | n.m. | 0.08 / 0.35 / 0.65 | CO2:DENSE |
+| 248 | 1.2 | frozen | vdwP | 3556 / 2182 / 1458 | 1.53e-16 mol | 4.27e-19 mol | 3.79e-24 mol (2.3 molecules)* | 0.00279 | 2.47e-08* | 0.08 / 0.35 / 0.65 | CO2:DENSE |
+| 248 | 1.2 | rebound | ideal | 3568 / 2176 / 1432 | 6.72e-18 mol | 1.20e-21 mol | <1 molecule (2.60e-27 mol) | 0.000179 | n.m. | 0.09 / 0.54 / 1.68 | CO2:NONFIS |
+| 248 | 1.2 | rebound | vdwV | 3556 / 2182 / 1458 | 5.88e-18 mol | 7.89e-22 mol | <1 molecule (1.92e-27 mol) | 0.000134 | n.m. | 0.08 / 0.35 / 0.65 | CO2:DENSE |
+| 248 | 1.2 | rebound | vdwP | 3556 / 2182 / 1458 | 6.30e-18 mol | 1.25e-21 mol | <1 molecule (5.20e-27 mol) | 0.000198 | n.m. | 0.08 / 0.35 / 0.65 | CO2:DENSE |
+| 248 | 2 | frozen | ideal | 8141 / 3786 / 2154 | 1.67e-15 mol | 1.14e-16 mol | 1.75e-18 mol | 0.0683 | 0.00105 | 0.60 / 2.67 / 9.06 | N2:NONFIS CO2:NONFIS |
+| 248 | 2 | frozen | vdwV | 7914 / 3542 / 1967 | 1.55e-15 mol | 1.32e-16 mol | 1.39e-19 mol | 0.0852 | 8.98e-05 | 0.36 / 0.67 / 0.84 | N2:DENSE CO2:DENSE |
+| 248 | 2 | frozen | vdwP | 7914 / 3542 / 1967 | 1.65e-15 mol | 8.70e-17 mol | 5.36e-19 mol | 0.0528 | 0.000325 | 0.36 / 0.67 / 0.84 | N2:DENSE CO2:DENSE |
+| 248 | 2 | rebound | ideal | 8141 / 3786 / 2154 | 7.03e-17 mol | 2.47e-17 mol | 1.11e-20 mol | 0.351 | 0.000158 | 0.60 / 2.67 / 9.06 | N2:NONFIS CO2:NONFIS |
+| 248 | 2 | rebound | vdwV | 7914 / 3542 / 1967 | 6.91e-17 mol | 2.15e-17 mol | 1.68e-22 mol | 0.311 | 2.43e-06 | 0.36 / 0.67 / 0.84 | N2:DENSE CO2:DENSE |
+| 248 | 2 | rebound | vdwP | 7914 / 3542 / 1967 | 5.00e-17 mol | 1.04e-17 mol | 1.03e-21 mol | 0.209 | 2.05e-05 | 0.36 / 0.67 / 0.84 | N2:DENSE CO2:DENSE |
+
+### Intervalli (solo righe con > 10 molecole di OH nella bolla CO2; rapporti N2/Ar su tutte le righe con N2 >= 1 molecola)
+
+| variante | trattamento | N2/Ar min | N2/Ar max | CO2/Ar min (CO2 > 10 mol.) | CO2/Ar max | n righe N2 | n righe CO2 valide |
+|---|---|---|---|---|---|---|---|
+| ideal | frozen | 0.0027 | 0.49 | 6.3e-06 | 0.001 | 4 | 3 |
+| ideal | rebound | 0.00018 | 0.72 | 3.9e-06 | 0.00016 | 4 | 2 |
+| ideal | both | 0.00018 | 0.72 | 3.9e-06 | 0.001 | 8 | 5 |
+| vdwV | frozen | 0.0019 | 0.085 | 6.9e-07 | 9e-05 | 4 | 3 |
+| vdwV | rebound | 0.00013 | 0.31 | 2.4e-06 | 2.4e-06 | 4 | 1 |
+| vdwV | both | 0.00013 | 0.31 | 6.9e-07 | 9e-05 | 8 | 4 |
+| vdwP | frozen | 0.0028 | 0.053 | 2.6e-06 | 0.00033 | 4 | 3 |
+| vdwP | rebound | 0.0002 | 0.21 | 5.1e-06 | 2.1e-05 | 4 | 2 |
+| vdwP | both | 0.0002 | 0.21 | 2.6e-06 | 0.00033 | 8 | 5 |
+
+### Verifica
+Scarto relativo massimo dell'OH ideale (questo run) contro wp7_tabS5_rows.csv (8 righe x 3 gas): 0.00e+00

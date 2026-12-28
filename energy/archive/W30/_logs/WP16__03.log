@@ -1,0 +1,22 @@
+g_h2.csv: 20 job, 0 gia' fatti, 20 da fare
+  1/20 km|vdw|ArH2O_y0|200|3.2|16 
+  2/20 gilmore|vdw|ArH2O_y0|200|3.2|16 
+  3/20 km|vdw|ArH2O_y0|150|3.2|20 
+  4/20 gilmore|vdw|ArH2O_y0|150|3.2|20 
+  5/20 km|vdw|ArH2O_y0|50|1.5|20 
+  6/20 gilmore|vdw|ArH2O_y0|50|1.5|20 
+  7/20 km|vdw|ArH2O_y0|200|3.2|12 
+  8/20 gilmore|vdw|ArH2O_y0|200|3.2|12 
+  9/20 km|vdw|ArH2O_y0|200|1.5|8 
+  10/20 gilmore|vdw|ArH2O_y0|200|1.5|8 
+  11/20 km|ideal|ArH2O_y0|200|3.2|16 
+  12/20 gilmore|ideal|ArH2O_y0|200|3.2|16 
+  13/20 km|ideal|ArH2O_y0|150|3.2|20 
+  14/20 gilmore|ideal|ArH2O_y0|150|3.2|20 
+  15/20 km|ideal|ArH2O_y0|50|1.5|20 
+  16/20 gilmore|ideal|ArH2O_y0|50|1.5|20 
+  17/20 km|ideal|ArH2O_y0|200|3.2|12 
+  18/20 gilmore|ideal|ArH2O_y0|200|3.2|12 
+  19/20 km|ideal|ArH2O_y0|200|1.5|8 
+  20/20 gilmore|ideal|ArH2O_y0|200|1.5|8 
+[h2] fatto in 19 s

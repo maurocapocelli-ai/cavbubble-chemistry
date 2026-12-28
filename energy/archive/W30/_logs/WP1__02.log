@@ -1,0 +1,21 @@
+Ar   a = 1.3551e-01 Pa m6/mol2 = 1.3551 bar L2/mol2   b = 0.0320 L/mol   1/b = 1248 kg/m3
+N2   a = 1.3702e-01 Pa m6/mol2 = 1.3702 bar L2/mol2   b = 0.0387 L/mol   1/b = 724 kg/m3
+H2O  a = 5.5349e-01 Pa m6/mol2 = 5.5349 bar L2/mol2   b = 0.0305 L/mol   1/b = 591 kg/m3
+CO2  a = 3.6520e-01 Pa m6/mol2 = 3.6520 bar L2/mol2   b = 0.0428 L/mol   1/b = 1029 kg/m3
+H2   a = 2.4533e-02 Pa m6/mol2 = 0.2453 bar L2/mol2   b = 0.0265 L/mol   1/b = 76 kg/m3
+GRI estimates: {'kappa_a': 1.086, 'kappa_b': 0.723, 'scatter_a': 0.182, 'scatter_b': 0.246, 'n_direct': 13, 'n_estimated': 40} stimate: 40
+dPb test einstein hardcore R=1.5um: formula 8.393166e+16  differenza finita 8.393166e+16  rel. 6.37e-10
+dPb test einstein hardcore R=0.8um: formula -1.607652e+16  differenza finita -1.607640e+16  rel. 7.35e-06
+dPb test einstein vdw      R=1.5um: formula 7.842665e+16  differenza finita 7.842665e+16  rel. 1.33e-09
+dPb test einstein vdw      R=0.8um: formula -1.542931e+16  differenza finita -1.542930e+16  rel. 3.47e-07
+dPb test coupled  hardcore R=1.5um: formula 8.348590e+16  differenza finita 8.348590e+16  rel. 6.00e-10
+dPb test coupled  hardcore R=0.8um: formula -3.690658e+16  differenza finita -3.690669e+16  rel. 2.96e-06
+dPb test coupled  vdw      R=1.5um: formula 7.798190e+16  differenza finita 7.798190e+16  rel. 3.64e-10
+dPb test coupled  vdw      R=0.8um: formula -3.598383e+16  differenza finita -3.598382e+16  rel. 3.07e-07
+adiabatica ideal   : Tfinale-max 1633.9 K, DeltaU 6.7687e-10 J, lavoro 6.7688e-10 J, residuo relativo (DeltaU - W)/DeltaU = -7.65e-07   Pmax 0.091 GPa
+adiabatica hardcore: Tfinale-max 1775.0 K, DeltaU 7.5503e-10 J, lavoro 7.5504e-10 J, residuo relativo (DeltaU - W)/DeltaU = -8.75e-07   Pmax 0.130 GPa
+adiabatica vdw     : Tfinale-max 1775.8 K, DeltaU 7.2984e-10 J, lavoro 7.2984e-10 J, residuo relativo (DeltaU - W)/DeltaU = -8.55e-07   Pmax 0.121 GPa
+vdw a=b=0: Tmax 5122.8457 (ideale 5122.8466), Pmax rel -2.85e-07, Rmin rel 5.44e-08, Rmax rel 2.89e-05
+hardcore b=0: Tmax 5122.8457 (ideale 5122.8466), Pmax rel -2.85e-07, Rmin rel 5.44e-08, Rmax rel 2.89e-05
+diluito (PA 0.3 atm) hardcore: Rmax rel -1.56e-04, Tmax rel 4.51e-06, Pmax rel -3.21e-05
+diluito (PA 0.3 atm) vdw: Rmax rel 9.11e-05, Tmax rel 7.00e-05, Pmax rel 5.50e-05

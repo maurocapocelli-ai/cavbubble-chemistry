@@ -1,0 +1,90 @@
+
+Authier case 1b (20 kHz): CO published 2.60e-16, H2 published 2.30e-15; Tc here 2199 K
+[check      ] Authier 1b CO ratio (frozen / rebound / coupled)
+    testo/tabella: S8: 0.0016 / 0.00025 / 0.00097
+    calcolato   : 0.0017 / 0.00026 / 0.00095  (CO 4.326e-19 / 6.831e-20 / 2.480e-19)   
+[check      ] Authier 1b H2 ratio (frozen / rebound / coupled)
+    testo/tabella: S8: 0.011 / 0.0018 / 0.0067
+    calcolato   : 0.0117 / 0.00187 / 0.00658  (H2 2.685e-17 / 4.304e-18 / 1.514e-17)   
+
+Authier case 2b (300 kHz): CO published 5.20e-16, H2 published 8.80e-17; Tc here 6057 K
+[check      ] Authier 2b CO ratio (frozen / rebound / coupled)
+    testo/tabella: S8: 0.86 / 0.62 / 0.55
+    calcolato   : 0.86 / 0.62 / 0.55  (CO 4.480e-16 / 3.247e-16 / 2.849e-16)   
+[check      ] Authier 2b H2 ratio (frozen / rebound / coupled)
+    testo/tabella: S8: 29 / 6.8 / 5.9
+    calcolato   : 28.8 / 6.85 / 5.95  (H2 2.532e-15 / 6.024e-16 / 5.234e-16)   
+[ERROR      ] Sez. 3.3: CO a 300 kHz 'frozen'
+    testo/tabella: 1.2 times theirs
+    calcolato   : 4.47e-16/5.2e-16 = 0.862   il rapporto frozen e' 0.86 (Tab. 5/S8: 0.86); 1.2 non corrisponde a nessun trattamento. Coupled 0.55 ok
+[ok         ] Sez. 3.3: H2 a 300 kHz
+    testo/tabella: factor 6 (coupled) to 29 (frozen)
+    calcolato   : 5.95 (coupled) - 28.8 (frozen)   
+[ok         ] Sez. 3.3: H2 'from beta=0.003 to 1 ... 8-29 times the 8.8e-17'
+    testo/tabella: 7e-16 .. 2.5e-15 -> 8-29
+    calcolato   : 7e-16/8.8e-17 = 8.0; 2.5e-15/8.8e-17 = 28.6   S8 dice 7.3e-16 (7.3e-16/8.8e-17 = 8.3)
+
+OH CO2/Ar (Tab. S5): ordini di grandezza sotto il misurato
+   47 kHz 1.2 atm frozen  : model ratio 6.3e-06 vs measured 0.02 -> 3.50 ordini; CO2 = 2.79e+03 molecole (ok)
+   47 kHz 1.2 atm rebound : model ratio 9.6e-08 vs measured 0.02 -> 5.32 ordini; CO2 = 2.88 molecole (FEW)
+   47 kHz 2.0 atm frozen  : model ratio 5.1e-05 vs measured 0.02 -> 2.59 ordini; CO2 = 1.3e+05 molecole (ok)
+   47 kHz 2.0 atm rebound : model ratio 3.9e-06 vs measured 0.02 -> 3.71 ordini; CO2 = 124 molecole (ok)
+   248 kHz 1.2 atm frozen  : model ratio 1.3e-08 vs measured 0.01 -> 5.89 ordini; CO2 = 1.22 molecole (FEW)
+   248 kHz 1.2 atm rebound : model ratio 3.9e-10 vs measured 0.01 -> 7.41 ordini; CO2 = 0.00156 molecole (SUB)
+   248 kHz 2.0 atm frozen  : model ratio 1.0e-03 vs measured 0.01 -> 0.98 ordini; CO2 = 1.05e+06 molecole (ok)
+   248 kHz 2.0 atm rebound : model ratio 1.6e-04 vs measured 0.01 -> 1.80 ordini; CO2 = 6.71e+03 molecole (ok)
+[ok         ] Tab. S5 / R2-11: OH CO2/Ar sotto il misurato
+    testo/tabella: da 1 a 8 ordini
+    calcolato   : 0.98 - 7.41 ordini (tutte le righe); 0.98 - 3.71 ordini (solo righe con >= 1 molecola di OH da CO2... vedi classe)   il limite superiore di 7.6 viene da una resa di 0.0011 molecole: va tolto
+[info       ] Tab. S5: OH CO2/Ar con piu' di 10 molecole di OH da CO2
+    testo/tabella: -
+    calcolato   : 0.98 - 3.71 ordini   per il testo: 'one to five orders of magnitude' se si tolgono le righe sotto 10 molecole
+[ERROR      ] Tab. 4/5: N2/Ar OH 'N2/Ar = 0.002-0.7 depending on amplitude'
+    testo/tabella: 0.002-0.7
+    calcolato   : 1.8e-04 - 0.72 (tutte le righe S5, frozen e rebound)   il minimo 1.8e-4 (248 kHz, 1.2 atm, rebound) e' 10 volte sotto 0.002; il minimo frozen e' 0.0027
+[info       ] Tmax a 300 kHz (Tab. S6)
+    testo/tabella: 6050-6160 K here vs 13200-13700 K Authier
+    calcolato   : 2a: 6156 vs 13700 (rapporto 0.45); 2b: 6047 vs about 13200 (0.46)   per il confronto del CO (caso 2b): 6047 K contro circa 13200 K (non 13700, che e' il caso 2a senza CO2)
+[ERROR/discrepancy] Henglein H2 dimezzato, dati digitalizzati (Tab. S3)
+    testo/tabella: 0.5 mol% (Sez. 1 e 3.2: testo di Henglein); 'about 0.3 mol%' (Fig. 1 di Henglein)
+    calcolato   : interpolazione lineare 0.36 mol%, in log(x) 0.34 mol%   i dati digitalizzati danno 0.36 mol%; 0.5 mol% e' il valore dichiarato nel testo di Henglein, 0.3 mol% quello letto sulla sua figura: la frase 'equal to the values stated in the text' va precisata
+[check      ] Henglein modello, H2 dimezzato / massimo di CO (frozen)
+    testo/tabella: y = 0.12 (frozen), 0.05 (rebound), 0.06 (coupled); CO max y = 0.2; S = 26: 0.5 mol% e 1.0 mol%
+    calcolato   : y_half = 0.116 -> x = 0.50 mol% (S=26; S=20: 0.65, S=32: 0.41); CO max a y = 0.20 -> x = 0.95 mol%   
+[check      ] Henglein modello, H2 dimezzato / massimo di CO (rebound)
+    testo/tabella: y = 0.12 (frozen), 0.05 (rebound), 0.06 (coupled); CO max y = 0.2; S = 26: 0.5 mol% e 1.0 mol%
+    calcolato   : y_half = 0.053 -> x = 0.21 mol% (S=26; S=20: 0.28, S=32: 0.17); CO max a y = 0.20 -> x = 0.95 mol%   
+[check      ] Henglein modello, H2 dimezzato / massimo di CO (coupled (5 cycles))
+    testo/tabella: y = 0.12 (frozen), 0.05 (rebound), 0.06 (coupled); CO max y = 0.2; S = 26: 0.5 mol% e 1.0 mol%
+    calcolato   : y_half = 0.062 -> x = 0.26 mol% (S=26; S=20: 0.33, S=32: 0.21); CO max a y = 0.25 -> x = 1.27 mol%   
+[check      ] Henglein modello, H2 dimezzato / massimo di CO (coupled (1st cycle))
+    testo/tabella: y = 0.12 (frozen), 0.05 (rebound), 0.06 (coupled); CO max y = 0.2; S = 26: 0.5 mol% e 1.0 mol%
+    calcolato   : y_half = 0.047 -> x = 0.19 mol% (S=26; S=20: 0.25, S=32: 0.15); CO max a y = 0.15 -> x = 0.67 mol%   
+[imprecise  ] Sez. 3.5: Ar/N2 per H2 e CO fino a y = 0.2
+    testo/tabella: H2 7.4-7.5, CO 3.6-5.7 (solo y = 0.05 e 0.2); 1.3 a y = 0.9
+    calcolato   : H2 6.09-7.79; CO 2.73-5.57; a y = 0.9: H2 1.25, CO 1.32   i rapporti 7.4-7.5 e 3.6-5.7 valgono per y = 0.05-0.2; per y <= 0.01 sono 6.2-6.5 (H2) e 2.8-2.9 (CO)
+[ok         ] Sez. 3.5: CO cala di un fattore 39 a y = 0.9
+    testo/tabella: 39
+    calcolato   : 35.4   
+[ok         ] Sez. 3.5: H2 piatto fino a y ~ 0.01
+    testo/tabella: flat up to y ~ 0.01
+    calcolato   : H2(0.01)/H2(1e-4) = 0.942   
+[minor (<1%)] Tab. 6 frozen CO, Ar y=0.2
+    testo/tabella: 2.11e-15
+    calcolato   : 2.132e-15   
+[minor (<1%)] Tab. 6 frozen H2, Ar y=0.2
+    testo/tabella: 4.36e-16
+    calcolato   : 4.454e-16   
+[minor (<1%)] Tab. 6 frozen CO, N2 y=0.2
+    testo/tabella: 3.7e-16
+    calcolato   : 3.829e-16   
+[minor (<1%)] Tab. 6 frozen H2, N2 y=0.2
+    testo/tabella: 5.89e-17
+    calcolato   : 6.123e-17   
+[minor (<1.5%)] Tab. 6 frozen CO, CO2-rich
+    testo/tabella: 4.68e-17
+    calcolato   : 5.245e-17   il rapporto frozen/coupled 850 del testo usa 4.64e-17/5.46e-20
+[minor (<1.5%)] Tab. 6 frozen H2, CO2-rich
+    testo/tabella: 3.43e-18
+    calcolato   : 3.785e-18   il rapporto frozen/coupled 850 del testo usa 4.64e-17/5.46e-20
+scritto C:\Users\mauro\Desktop\LAVORI in corso 2025\PROGETTO CAVITATION HYDROGENATION\W30\paper_2026\2_revisione_R1\revisione_CEJ\wp7_figure_dati\wp7_checks.csv

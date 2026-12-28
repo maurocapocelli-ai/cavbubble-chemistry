@@ -1,0 +1,19 @@
+S per y = 0.2-0.3 e x = 0.5-2%: min 12.2 (y=0.2, x=2%), max 85.3 (y=0.3, x=0.5%)
+a x = 1.02% (digitalizzato): y=0.2 -> S=24.3 ; y=0.3 -> S=41.6 ; y=0.225 -> S=28.2
+rapporto di Henry CO2/Ar a 293.15 K (cavbubble.properties): 25.9
+rapporto di Henry CO2/Ar a 278.15 K (cavbubble.properties): 31.7
+S=  2: picco di CO (y=0.2) a x = 11.11 mol%
+S=  3: picco di CO (y=0.2) a x = 7.69 mol%
+S=  4: picco di CO (y=0.2) a x = 5.88 mol%
+S=  6: picco di CO (y=0.2) a x = 4.00 mol%
+S=  8: picco di CO (y=0.2) a x = 3.03 mol%
+S= 10: picco di CO (y=0.2) a x = 2.44 mol%
+S= 12: picco di CO (y=0.2) a x = 2.04 mol%
+S= 20: picco di CO (y=0.2) a x = 1.23 mol%
+S= 26: picco di CO (y=0.2) a x = 0.95 mol%
+S= 33: picco di CO (y=0.2) a x = 0.75 mol%
+dynamics.py:133: dNw = self.beta * 4 * np.pi * R ** 2 * Di[2] * (Cint[2] - Cb[2]) / l_diff        # molecole/s
+dynamics.py:145: l_i = min(np.sqrt(R * g["D"][i] / absRd), R / np.pi)
+dynamics.py:146: dN[i] = g["beta"] * 4 * np.pi * R ** 2 * g["D"][i] * (g["c_inf"][i] - g["kH"][i] * p_i) / l_i * NA
+gasexchange.py:13: _D298 = {"Ar": 2.0e-9, "N2": 1.9e-9, "CO2": 1.9e-9, "H2": 4.5e-9, "H2O": 0.0}
+gasexchange.py:28: D[i] = _D298[s] * (T_liquid / 298.15) * (_eta_water(298.15) / _eta_water(T_liquid))
